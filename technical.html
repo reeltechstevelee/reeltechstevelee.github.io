@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Technical — Steve Lee · REEL TECH Lighting Lifter</title>
+<meta name="description" content="Technical information for REEL TECH lighting lifters — how to calculate the lowering distance from total height, working height and suspension distance. By Steve Lee, REEL TECH.">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+*{margin:0;box-sizing:border-box}
+body{font-family:Inter,Arial,sans-serif;color:#16233a;line-height:1.75;background:#fff;font-size:19px}
+nav{position:sticky;top:0;z-index:10;background:#10233f;color:#fff;padding:14px 6vw}
+.navrow{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.logo{font-weight:800;letter-spacing:.04em}.logo a{color:#fff;text-decoration:none}
+.menu{display:flex;flex-wrap:wrap;gap:4px 18px}.menu a{color:#d7dee8;text-decoration:none;font-size:15px;font-weight:600}
+.menu a:hover{color:#ffd34d}.menu a.active{color:#ffd34d;border-bottom:3px solid #ffd34d;padding-bottom:2px}
+.langs{display:flex;flex-wrap:wrap;gap:4px 0;margin-top:8px}.langs a{color:#aebdd2;text-decoration:none;margin-right:14px;font-size:13.5px}
+.langs a:hover{color:#ffd34d}.langs a.active{color:#fff;font-weight:800;border-bottom:3px solid #ffd34d;padding-bottom:2px}
+main{max-width:1100px;margin:0 auto;padding:56px 6vw 72px}
+.kicker{display:inline-block;background:#10233f;color:#ffd34d;padding:6px 16px;border-radius:999px;letter-spacing:.16em;text-transform:uppercase;font-size:14px;font-weight:900}
+h1{font-size:clamp(32px,5vw,52px);line-height:1.12;color:#10233f;margin:20px 0 12px}
+.subtitle{font-family:Caveat,cursive;font-size:clamp(24px,3vw,32px);color:#e0a800;line-height:1.4;margin-bottom:20px}
+.intro{color:#243a57;max-width:820px;margin-bottom:36px}
+section{margin-bottom:48px;scroll-margin-top:110px}
+section h2{font-size:clamp(24px,3.4vw,34px);color:#10233f;margin-bottom:8px}
+section .note{color:#46586f;font-size:16px;margin-bottom:22px}
+.diagram{background:#fff;border:1px solid #e1e9f2;border-top:5px solid #ffd34d;border-radius:14px;overflow:hidden;box-shadow:0 8px 22px rgba(16,35,63,.08);margin-bottom:28px}
+.diagram img{width:100%;height:auto;display:block}
+.diagram figcaption{padding:10px 14px;font-size:14px;font-weight:600;color:#243a57;background:linear-gradient(180deg,#fff,#f2f7fd)}
+.defs{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-bottom:28px}
+.def{background:#f2f7fd;border:1px solid #e1e9f2;border-radius:14px;padding:20px 22px}
+.def h3{font-size:18px;color:#10233f;margin-bottom:6px}
+.def p{color:#243a57;font-size:16.5px}
+.formula{background:#10233f;color:#fff;border-radius:16px;padding:28px;margin-bottom:28px}
+.formula .label{color:#ffd34d;font-size:14px;font-weight:900;letter-spacing:.14em;text-transform:uppercase;margin-bottom:8px}
+.formula .eq{font-size:clamp(20px,3.2vw,30px);font-weight:800;line-height:1.4}
+.formula .example{color:#d7dee8;margin-top:14px;font-size:17px}
+.formula .example strong{color:#ffd34d}
+.cta{margin-top:44px;padding:28px;background:#10233f;border-radius:16px;color:#fff}
+.cta p{color:#d7dee8;margin-bottom:14px}.cta a{color:#ffd34d;font-weight:700}
+footer{background:#fff;color:#46586f;padding:36px 6vw;font-size:14.5px;border-top:1px solid #e1e9f2}
+footer a{color:#0d5cab}
+@media(max-width:820px){body{font-size:17.5px}.menu{gap:4px 12px}}
+</style></head><body>
+
+<nav>
+<div class="navrow">
+<div class="logo"><a href="index.html">Steve Lee · REEL TECH</a></div>
+<div class="menu">
+<a href="index.html">Home</a><a href="index.html">Models</a><a href="articles.html">Articles</a><a href="videos.html">Videos</a><a href="photos.html">Photos</a><a href="technical.html" class="active" aria-current="page">Technical</a><a href="contact.html">Contact</a>
+</div>
+</div>
+<div class="langs"><a href="index.html" class="active" aria-current="page">English</a><a href="it.html">Italiano</a><a href="es.html">Español</a><a href="ar.html">العربية</a><a href="ja.html">日本語</a><a href="zh.html">中文</a></div>
+</nav>
+
+<main>
+<span class="kicker">Technical</span>
+<h1>Technical</h1>
+<p class="subtitle">The numbers behind a safe, easy installation.</p>
+<p class="intro">Practical technical information for planning a REEL TECH lighting lifter installation — starting with the one measurement every project needs: how far the light has to come down.</p>
+
+<section id="lowering-distance">
+<h2>How to calculate the lowering distance</h2>
+<p class="note">The lowering distance is not simply the ceiling height. Three measurements decide it.</p>
+
+<figure class="diagram">
+<a href="technical/lowering-distance-diagram.png"><img src="technical/lowering-distance-diagram.png" alt="Diagram showing total height, working height, suspension distance and lowering distance for a REEL TECH lighting lifter"></a>
+<figcaption>Lowering distance diagram — tap to see it larger.</figcaption>
+</figure>
+
+<div class="defs">
+<div class="def">
+<h3>(1) Total height</h3>
+<p>The full height from the <strong>ceiling to the floor</strong> at the installation point.</p>
+</div>
+<div class="def">
+<h3>(2) Working height</h3>
+<p>The height from the <strong>floor to the lowered light</strong> — the comfortable height at which your team will clean, repair or replace it while standing on the floor.</p>
+</div>
+<div class="def">
+<h3>(4) Suspension distance</h3>
+<p>The distance from the <strong>ceiling to the installed light</strong> in its normal, raised position — including any chain, rod or bracket above the fixture.</p>
+</div>
+</div>
+
+<div class="formula">
+<p class="label">Formula</p>
+<p class="eq">Lowering distance (3)<br>= Total height (1) − Working height (2) − Suspension distance (4)</p>
+<p class="example"><strong>Example:</strong> if the total height is 12&nbsp;m, the working height is 1.5&nbsp;m and the suspension distance is 0.5&nbsp;m, then the lowering distance is 12 − 1.5 − 0.5 = <strong>10&nbsp;m</strong>.</p>
+</div>
+
+<p>When you ask for a quotation, please tell us these values for your site — <strong>(1) total height, (2) working height and (4) suspension distance</strong>, all in metres — together with the fixture type and weight. With them, we can calculate the exact lowering distance and recommend the right lifter model for your project.</p>
+</section>
+
+<div class="cta">
+<p>Planning a project with high ceilings?</p>
+<p>Send us your total height, working height and suspension distance through the <a href="contact.html">Contact page</a>, or email <a href="mailto:steve@reeltech.co.kr">steve@reeltech.co.kr</a>, and we will help you find the right lifter for your space.</p>
+</div>
+</main>
+
+<footer>
+<p>Steve Lee · Overseas Sales Manager · REEL TECH CO., LTD. · <a href="mailto:steve@reeltech.co.kr">steve@reeltech.co.kr</a> · <a href="https://www.reeltech.co.kr/">www.reeltech.co.kr</a></p>
+<p>This is Steve Lee’s personal page, not the official REEL TECH homepage.</p>
+</footer>
+
+</body></html>
