@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>التنزيلات — Steve Lee · رافع الإضاءة من REEL TECH</title>
+<meta name="description" content="نزّل ملف تعريف شركة REEL TECH والكتالوج الكامل وأوراق البيانات والمقالات من Steve Lee، المبيعات الخارجية في REEL TECH.">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Inter:wght@400;600;800&family=Noto+Kufi+Arabic:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+*{margin:0;box-sizing:border-box}
+body{font-family:"Noto Kufi Arabic",Inter,Arial,sans-serif;color:#16233a;line-height:1.75;background:#fff;font-size:19px}
+nav{position:sticky;top:0;z-index:10;background:#10233f;color:#fff;padding:14px 6vw}
+.navrow{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.logo{font-weight:800;letter-spacing:.04em}.logo a{color:#fff;text-decoration:none}
+.menu{display:flex;flex-wrap:wrap;gap:4px 18px}.menu a{color:#d7dee8;text-decoration:none;font-size:15px;font-weight:600}
+.menu a:hover{color:#ffd34d}.menu a.active{color:#ffd34d;border-bottom:3px solid #ffd34d;padding-bottom:2px}
+.langs{display:flex;flex-wrap:wrap;gap:4px 0;margin-top:8px}.langs a{color:#aebdd2;text-decoration:none;margin-right:14px;font-size:13.5px}
+.langs a:hover{color:#ffd34d}.langs a.active{color:#fff;font-weight:800;border-bottom:3px solid #ffd34d;padding-bottom:2px}
+main{max-width:1100px;margin:0 auto;padding:56px 6vw 72px}
+.kicker{display:inline-block;background:#10233f;color:#ffd34d;padding:6px 16px;border-radius:999px;letter-spacing:.16em;text-transform:uppercase;font-size:14px;font-weight:900}
+h1{font-size:clamp(32px,5vw,52px);line-height:1.12;color:#10233f;margin:20px 0 12px}
+.subtitle{font-family:"Noto Kufi Arabic",Caveat,cursive;font-size:clamp(24px,3vw,32px);color:#e0a800;line-height:1.4;margin-bottom:20px}
+.intro{color:#243a57;max-width:820px;margin-bottom:36px}
+section{margin-bottom:48px;scroll-margin-top:110px}
+section h2{font-size:clamp(24px,3.4vw,34px);color:#10233f;margin-bottom:8px}
+section .note{color:#46586f;font-size:16px;margin-bottom:22px}
+.diagram{background:#fff;border:1px solid #e1e9f2;border-top:5px solid #ffd34d;border-radius:14px;overflow:hidden;box-shadow:0 8px 22px rgba(16,35,63,.08);margin-bottom:28px}
+.diagram img{width:100%;height:auto;display:block}
+.diagram figcaption{padding:10px 14px;font-size:14px;font-weight:600;color:#243a57;background:linear-gradient(180deg,#fff,#f2f7fd)}
+.defs{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-bottom:28px}
+.def{background:#f2f7fd;border:1px solid #e1e9f2;border-radius:14px;padding:20px 22px}
+.def h3{font-size:18px;color:#10233f;margin-bottom:6px}
+.def p{color:#243a57;font-size:16.5px}
+.formula{background:#10233f;color:#fff;border-radius:16px;padding:28px;margin-bottom:28px}
+.formula .label{color:#ffd34d;font-size:14px;font-weight:900;letter-spacing:.14em;text-transform:uppercase;margin-bottom:8px}
+.formula .eq{font-size:clamp(20px,3.2vw,30px);font-weight:800;line-height:1.4}
+.formula .example{color:#d7dee8;margin-top:14px;font-size:17px}
+.formula .example strong{color:#ffd34d}
+.brackets{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px;margin-bottom:24px}
+.bracket{background:#f2f7fd;border:1px solid #e1e9f2;border-radius:14px;overflow:hidden}
+.bracket img{width:100%;height:auto;display:block;background:#fff}
+.bracket figcaption{padding:12px 16px}
+.bracket h3{font-size:17px;color:#10233f;margin-bottom:4px}
+.bracket p{color:#243a57;font-size:15px;line-height:1.55}
+.install-types{display:grid;gap:22px;margin-bottom:36px}
+.install-type{background:#f2f7fd;border:1px solid #e1e9f2;border-radius:14px;overflow:hidden}
+.install-type img{width:100%;height:auto;display:block;background:#fff}
+.install-type figcaption{padding:14px 18px}
+.install-type h3{font-size:19px;color:#10233f}
+.install-type p{color:#46586f;font-size:15px}
+.subhead{font-size:22px;color:#10233f;margin:8px 0 16px}
+.disclaimer{background:#fff8e1;border:1px solid #f0d98c;border-radius:14px;padding:20px 24px;color:#243a57;font-size:16.5px}
+.safety{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.safety-card{background:#f2f7fd;border:1px solid #e1e9f2;border-radius:14px;overflow:hidden}
+.safety-card img{width:100%;height:auto;display:block;background:#fff}
+.safety-card figcaption{padding:14px 18px}
+.safety-card h3{font-size:17px;color:#10233f;margin-bottom:4px}
+.safety-card p{color:#243a57;font-size:15px;line-height:1.55}
+.safety-card.core{grid-column:span 2;background:#10233f;border-color:#10233f}
+.safety-card.core figcaption{padding:20px 24px}
+.safety-card.core h3{color:#ffd34d;font-size:22px}
+.safety-card.core p{color:#eef3fa;font-size:17px}
+@media(max-width:640px){.safety-card.core{grid-column:span 1}}
+.control{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.control-card{background:#f2f7fd;border:1px solid #e1e9f2;border-radius:14px;overflow:hidden}
+.control-card img{width:100%;height:260px;object-fit:contain;display:block;background:#fff;padding:14px}
+.control-card figcaption{padding:16px 18px}
+.control-card h3{font-size:18px;color:#10233f;margin-bottom:6px}
+.control-card p{color:#243a57;font-size:15.5px;line-height:1.6}
+.cta{margin-top:44px;padding:28px;background:#10233f;border-radius:16px;color:#fff}
+.cta p{color:#d7dee8;margin-bottom:14px}.cta a{color:#ffd34d;font-weight:700}
+footer{background:#fff;color:#46586f;padding:36px 6vw;font-size:14.5px;border-top:1px solid #e1e9f2}
+footer a{color:#0d5cab}
+@media(max-width:820px){body{font-size:17.5px}.menu{gap:4px 12px}}
+</style><style>
+.dl-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px;margin-bottom:28px}
+.dl-card{background:#f2f7fd;border:1px solid #d7e3f0;border-top:5px solid #ffd34d;border-radius:14px;padding:22px 24px}
+.dl-card h3{font-size:21px;color:#10233f;margin-bottom:8px}
+.dl-card p{color:#46586f;font-size:16px;margin-bottom:16px}
+.dl-links{display:flex;flex-wrap:wrap;gap:10px}
+.dl-btn{display:inline-block;background:#10233f;color:#ffd34d;text-decoration:none;font-weight:800;font-size:15px;padding:10px 18px;border-radius:999px}
+.dl-btn.alt{background:#fff;color:#10233f;border:1.5px solid #10233f}
+.dl-btn:hover{background:#ffd34d;color:#10233f}
+</style><style>/* nav-visibility-v1 */
+nav{position:sticky!important;top:0;left:auto;right:auto;z-index:1000;background:rgba(255,255,255,.97)!important;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:0 2px 16px rgba(16,35,63,.20);color:#10233f!important;padding:12px 6vw!important;display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center;justify-content:space-between}
+.navrow{flex:1 1 100%}
+.logo,.logo a{color:#10233f!important;font-size:16px;font-weight:800}
+.menu{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center}
+.menu a{color:#10233f!important;font-size:16px;font-weight:750;text-decoration:none;padding:4px 2px;border-bottom:3px solid transparent}
+.menu a:hover{color:#10233f!important;border-bottom-color:#ffd34d}
+.menu a.active{color:#10233f!important;border-bottom:3px solid #ffd34d}
+.langs{display:flex;flex-wrap:wrap;gap:4px 0;align-items:center}
+.langs a{color:#243a57!important;font-size:14px;font-weight:600;text-decoration:none}
+.langs a:hover{color:#8a6400!important}
+.langs a.active{color:#10233f!important;font-weight:800;border-bottom:3px solid #ffd34d}
+.hero{padding-top:56px!important;min-height:calc(100vh - 64px)}
+[id]{scroll-margin-top:120px}
+@media(max-width:820px){nav{padding:10px 4vw!important;gap:6px 14px}.menu{gap:4px 14px}.menu a{font-size:15px}.langs a{font-size:13px}.hero{padding-top:40px!important}[id]{scroll-margin-top:170px}}
+</style><style>.menu a[href$="contact.html"],.menu a[href*="contact-"]{background:#f5b301;color:#0a2540!important;font-weight:800;padding:6px 14px;border-radius:999px}.menu a[href$="contact.html"]:hover{background:#ffcf3f}</style></head><body>
+
+<nav>
+<div class="navrow">
+<div class="logo"><a href="ar.html">Steve Lee · REEL TECH</a></div>
+<div class="menu"><a href="ar.html">الرئيسية</a><a href="ar.html#models">الطرازات</a><a href="articles-ar.html">المقالات</a><a href="news-ar.html">الأخبار</a><a href="videos-ar.html">الفيديوهات</a><a href="photos-ar.html">المراجع</a><a href="technical-ar.html">المعلومات الفنية</a><a href="caution-ar.html">تنبيهات</a><a href="downloads-ar.html" class="active" aria-current="page">التنزيلات</a><a href="contact-ar.html">التواصل</a></div>
+</div>
+<div class="langs"><a href="downloads.html">English</a><a href="downloads-it.html">Italiano</a><a href="downloads-es.html">Español</a><a href="downloads-ar.html" class="active" aria-current="page">العربية</a><a href="downloads-ja.html">日本語</a><a href="downloads-zh.html">中文</a></div>
+</nav>
+
+<main>
+<span class="kicker">التنزيلات</span>
+<h1>التنزيلات</h1>
+<p class="subtitle">كل شيء عن REEL TECH، في مكان واحد.</p>
+<p class="intro">ملف تعريف الشركة والكتالوج الكامل وأوراق البيانات والمقالات — خذ ما تحتاجه لمشروعك، واسأل Steve إذا احتجت إلى أي شيء آخر.</p>
+
+<section id="company-profile">
+<h2>الشركة والكتالوج</h2>
+<p class="note">ابدأ من هنا للتعرف على REEL TECH ومجموعة المنتجات الكاملة.</p>
+<div class="dl-grid">
+<div class="dl-card"><h3>Company Profile 2026</h3><p>من هي REEL TECH، وماذا نصنع، وأين تعمل رافعاتنا حول العالم.</p><div class="dl-links"><a class="dl-btn" href="downloads/reel-tech-company-profile-2026.pdf" download target="_blank" rel="noopener">تنزيل PDF ↓</a><a class="dl-btn alt" href="https://www.slideshare.net/slideshow/reel-tech-company-profile-2026-official-company-profile/289603965" target="_blank" rel="noopener">العرض على SlideShare</a></div></div>
+<div class="dl-card"><h3>الكتالوج الكامل</h3><p>كتالوج REEL TECH الكامل — مجموعة المنتجات الكاملة في ملف PDF واحد.</p><div class="dl-links"><a class="dl-btn" href="downloads/reel-tech-catalogue-2026.pdf" download target="_blank" rel="noopener">تنزيل الكتالوج الكامل PDF ↓</a><a class="dl-btn alt" href="https://www.slideshare.net/slideshow/reel-tech-catalogue-2026-lighting-lifter-product-guide/289655891" target="_blank" rel="noopener">العرض على SlideShare</a></div></div>
+<div class="dl-card"><h3>دليل مستخدم Compact ‏(CSI-12)</h3><p>إرشادات التركيب والتشغيل والسلامة لرافع الإضاءة من نوع Compact.</p><div class="dl-links"><a class="dl-btn" href="downloads/reel-tech-compact-user-manual-csi-12.pdf" download target="_blank" rel="noopener">تنزيل الدليل PDF ↓</a></div></div>
+</div>
+</section>
+
+<section id="data-sheets">
+<h2>أوراق البيانات حسب نوع المنتج</h2>
+<p class="note">مواصفات تفصيلية لكل نوع منتج وطرازاته (PDF).</p>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px"><a href="downloads/reel-tech-data-sheet-mini.pdf" download target="_blank" rel="noopener" style="display:block;background:#f2f7fd;border:1px solid #d7e3f0;border-top:4px solid #ffd34d;border-radius:12px;padding:16px 18px;text-decoration:none;color:#10233f"><span style="display:block;font-weight:800;font-size:17px;line-height:1.35">Mini</span><span style="display:block;margin-top:6px;color:#8a6400;font-weight:700;font-size:14px">تنزيل PDF ↓</span></a><a href="downloads/reel-tech-data-sheet-compact.pdf" download target="_blank" rel="noopener" style="display:block;background:#f2f7fd;border:1px solid #d7e3f0;border-top:4px solid #ffd34d;border-radius:12px;padding:16px 18px;text-decoration:none;color:#10233f"><span style="display:block;font-weight:800;font-size:17px;line-height:1.35">Compact</span><span style="display:block;margin-top:6px;color:#8a6400;font-weight:700;font-size:14px">تنزيل PDF ↓</span></a><a href="downloads/reel-tech-data-sheet-hook-up.pdf" download target="_blank" rel="noopener" style="display:block;background:#f2f7fd;border:1px solid #d7e3f0;border-top:4px solid #ffd34d;border-radius:12px;padding:16px 18px;text-decoration:none;color:#10233f"><span style="display:block;font-weight:800;font-size:17px;line-height:1.35">Hook-up</span><span style="display:block;margin-top:6px;color:#8a6400;font-weight:700;font-size:14px">تنزيل PDF ↓</span></a><a href="downloads/reel-tech-data-sheet-heavy-duty-basic.pdf" download target="_blank" rel="noopener" style="display:block;background:#f2f7fd;border:1px solid #d7e3f0;border-top:4px solid #ffd34d;border-radius:12px;padding:16px 18px;text-decoration:none;color:#10233f"><span style="display:block;font-weight:800;font-size:17px;line-height:1.35">Heavy Duty Basic</span><span style="display:block;margin-top:6px;color:#8a6400;font-weight:700;font-size:14px">تنزيل PDF ↓</span></a><a href="downloads/reel-tech-data-sheet-heavy-duty-multi-contact.pdf" download target="_blank" rel="noopener" style="display:block;background:#f2f7fd;border:1px solid #d7e3f0;border-top:4px solid #ffd34d;border-radius:12px;padding:16px 18px;text-decoration:none;color:#10233f"><span style="display:block;font-weight:800;font-size:17px;line-height:1.35">Heavy Duty Multi-contact</span><span style="display:block;margin-top:6px;color:#8a6400;font-weight:700;font-size:14px">تنزيل PDF ↓</span></a><a href="downloads/reel-tech-data-sheet-super-heavy-duty.pdf" download target="_blank" rel="noopener" style="display:block;background:#f2f7fd;border:1px solid #d7e3f0;border-top:4px solid #ffd34d;border-radius:12px;padding:16px 18px;text-decoration:none;color:#10233f"><span style="display:block;font-weight:800;font-size:17px;line-height:1.35">Super Heavy Duty</span><span style="display:block;margin-top:6px;color:#8a6400;font-weight:700;font-size:14px">تنزيل PDF ↓</span></a></div>
+</section>
+
+<section id="articles">
+<h2>المقالات</h2>
+<p class="note">ملاحظات ميدانية ومقالات بقلم Steve Lee.</p>
+<div class="dl-grid">
+<div class="dl-card"><h3>لماذا يحتاج كل سقف عالٍ إلى رافع إضاءة</h3><p>التكلفة والمخاطر الخفية لصيانة إضاءة الأسقف العالية — وكيف يتغير كل شيء عند إنزال الإضاءة.</p><div class="dl-links"><a class="dl-btn" href="article-01-ar.html">قراءة المقال</a><a class="dl-btn alt" href="https://www.slideshare.net/slideshow/why-every-high-ceiling-needs-a-lighting-lifter-reel-tech/289601615" target="_blank" rel="noopener">العرض على SlideShare</a></div></div>
+</div>
+</section>
+
+<section id="other-data">
+<h2>بيانات أخرى — مكتبة SlideShare</h2>
+<p class="note">عروض ومواد مرجعية نُشرت على SlideShare عبر السنوات، مجمعة حسب الموضوع. انقر أي عنوان لعرضه بالتفصيل على SlideShare.</p>
+<p class="note"><strong>ملاحظة:</strong> كثير من هذه العروض من سنوات سابقة، لذا قد تختلف المواصفات ومجموعات الطرازات والأرقام عن المنتجات الحالية. لأحدث المواصفات، راجع الكتالوج وأوراق البيانات أعلاه، أو اسأل Steve Lee.</p>
+<h3 style="font-size:20px;color:#10233f;margin:26px 0 12px">رافع الإضاءة</h3>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px">
+<a href="https://www.slideshare.net/slideshow/reel-tech-lighting-lifter-presentation/241357509" target="_blank" rel="noopener" style="display:block;background:#fff;border:1px solid #d7e3f0;border-left:5px solid #ffd34d;border-radius:10px;padding:14px 16px;text-decoration:none;color:#10233f"><span style="display:block;font-weight:700;font-size:15px;line-height:1.4">REEL TECH LIGHTING LIFTER PRESENTATION</span><span style="display:block;margin-top:6px;color:#46586f;font-size:13px">30 شريحة · العرض على SlideShare ↗</span></a>
+<a href="https://www.slideshare.net/slideshow/all-about-reel-techs-remote-lighting-lifter-various-installation-place/140136146" target="_blank" rel="noopener" style="display:block;background:#fff;border:1px solid #d7e3f0;border-left:5px solid #ffd34d;border-radius:10px;padding:14px 16px;text-decoration:none;color:#10233f"><span style="display:block;font-weight:700;font-size:15px;line-height:1.4">All about REEL TECH&#x27;s Remote Lighting Lifter (Various Installation place)</span><span style="display:block;margin-top:6px;color:#46586f;font-size:13px">25 شريحة · العرض على SlideShare ↗</span></a>
+<a href="https://www.slideshare.net/slideshow/reel-tech-products-introduction-boma-2018-booth-no-1237/102764596" target="_blank" rel="noopener" style="display:block;background:#fff;border:1px solid #d7e3f0;border-left:5px solid #ffd34d;border-radius:10px;padding:14px 16px;text-decoration:none;color:#10233f"><span style="display:block;font-weight:700;font-size:15px;line-height:1.4">REMOTE LIGHTING LIFTER (REEL TECH INTRODUCTION)</span><span style="display:block;margin-top:6px;color:#46586f;font-size:13px">18 شريحة · العرض على SlideShare ↗</span></a>
+<a href="https://www.slideshare.net/slideshow/facility-managementsafety-lifting-system-reel-tech/109646510" target="_blank" rel="noopener" style="display:block;background:#fff;border:1px solid #d7e3f0;border-left:5px solid #ffd34d;border-radius:10px;padding:14px 16px;text-decoration:none;color:#10233f"><span style="display:block;font-weight:700;font-size:15px;line-height:1.4">Facility management Safety Lifting System  REEL TECH</span><span style="display:block;margin-top:6px;color:#46586f;font-size:13px">16 شريحة · العرض على SlideShare ↗</span></a>
+<a href="https://www.slideshare.net/slideshow/reel-tech-chandelier-lift-various-remote-lighting-lifts/73395843" target="_blank" rel="noopener" style="display:block;background:#fff;border:1px solid #d7e3f0;border-left:5px solid #ffd34d;border-radius:10px;padding:14px 16px;text-decoration:none;color:#10233f"><span style="display:block;font-weight:700;font-size:15px;line-height:1.4">REEL TECH   Chandelier lift &amp; Various Remote Lighting Lifts</span><span style="display:block;margin-top:6px;color:#46586f;font-size:13px">21 شريحة · العرض على SlideShare ↗</span></a>
+<a href="https://www.slideshare.net/slideshow/chandelier-lifts-banner-lifts-shopping-mall/76283679" target="_blank" rel="noopener" style="display:block;background:#fff;border:1px solid #d7e3f0;border-left:5px solid #ffd34d;border-radius:10px;padding:14px 16px;text-decoration:none;color:#10233f"><span style="display:block;font-weight:700;font-size:15px;line-height:1.4">Chandelier lifts &amp; Banner lifts (Shopping Mall)</span><span style="display:block;margin-top:6px;color:#46586f;font-size:13px">15 شريحة · العرض على SlideShare ↗</span></a>
+<a href="https://www.slideshare.net/slideshow/banner-lifts-using-auto-lifts-system/76552197" target="_blank" rel="noopener" style="display:block;background:#fff;border:1px solid #d7e3f0;border-left:5px solid #ffd34d;border-radius:10px;padding:14px 16px;text-decoration:none;color:#10233f"><span style="display:block;font-weight:700;font-size:15px;line-height:1.4">Banner lifts using auto lifts system</span><span style="display:block;margin-top:6px;color:#46586f;font-size:13px">11 شريحة · العرض على SlideShare ↗</span></a>
+<a href="https://www.slideshare.net/slideshow/stage-lighting-lifter-reel-tech/90354025" target="_blank" rel="noopener" style="display:block;background:#fff;border:1px solid #d7e3f0;border-left:5px solid #ffd34d;border-radius:10px;padding:14px 16px;text-decoration:none;color:#10233f"><span style="display:block;font-weight:700;font-size:15px;line-height:1.4">Stage lighting lifter   REEL TECH</span><span style="display:block;margin-top:6px;color:#46586f;font-size:13px">9 شريحة · العرض على SlideShare ↗</span></a>
+<a href="https://www.slideshare.net/slideshow/smart-home-with-reel-tech-technology-remote-light-lifters/65032013" target="_blank" rel="noopener" style="display:block;background:#fff;border:1px solid #d7e3f0;border-left:5px solid #ffd34d;border-radius:10px;padding:14px 16px;text-decoration:none;color:#10233f"><span style="display:block;font-weight:700;font-size:15px;line-height:1.4">Smart Home with Reel Tech Technology (Remote Light Lifters)</span><span style="display:block;margin-top:6px;color:#46586f;font-size:13px">67 شريحة · العرض على SlideShare ↗</span></a>
+</div>
+<h3 style="font-size:20px;color:#10233f;margin:26px 0 12px">رافع CCTV</h3>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px">
+<a href="https://www.slideshare.net/slideshow/camera-lowering-device-reel-tech-cctv-lifter/248516039" target="_blank" rel="noopener" style="display:block;background:#fff;border:1px solid #d7e3f0;border-left:5px solid #ffd34d;border-radius:10px;padding:14px 16px;text-decoration:none;color:#10233f"><span style="display:block;font-weight:700;font-size:15px;line-height:1.4">Camera lowering device (REEL TECH CCTV LIFTER)</span><span style="display:block;margin-top:6px;color:#46586f;font-size:13px">8 شريحة · العرض على SlideShare ↗</span></a>
+<a href="https://www.slideshare.net/slideshow/camera-lowering-system-cctv-lifter-reel-tech/239060356" target="_blank" rel="noopener" style="display:block;background:#fff;border:1px solid #d7e3f0;border-left:5px solid #ffd34d;border-radius:10px;padding:14px 16px;text-decoration:none;color:#10233f"><span style="display:block;font-weight:700;font-size:15px;line-height:1.4">Camera lowering system (CCTV lifter) REEL TECH</span><span style="display:block;margin-top:6px;color:#46586f;font-size:13px">6 شريحة · العرض على SlideShare ↗</span></a>
+<a href="https://www.slideshare.net/slideshow/camera-lowering-system-remote-control-reel-tech/182699556" target="_blank" rel="noopener" style="display:block;background:#fff;border:1px solid #d7e3f0;border-left:5px solid #ffd34d;border-radius:10px;padding:14px 16px;text-decoration:none;color:#10233f"><span style="display:block;font-weight:700;font-size:15px;line-height:1.4">Camera Lowering System (Remote Control) REEL TECH</span><span style="display:block;margin-top:6px;color:#46586f;font-size:13px">8 شريحة · العرض على SlideShare ↗</span></a>
+<a href="https://www.slideshare.net/slideshow/cctv-lowering-system-reel-tech/88478903" target="_blank" rel="noopener" style="display:block;background:#fff;border:1px solid #d7e3f0;border-left:5px solid #ffd34d;border-radius:10px;padding:14px 16px;text-decoration:none;color:#10233f"><span style="display:block;font-weight:700;font-size:15px;line-height:1.4">CCTV Lowering System (REEL TECH)</span><span style="display:block;margin-top:6px;color:#46586f;font-size:13px">16 شريحة · العرض على SlideShare ↗</span></a>
+<a href="https://www.slideshare.net/slideshow/cctv-lifter-cctv-lowering-system/113971393" target="_blank" rel="noopener" style="display:block;background:#fff;border:1px solid #d7e3f0;border-left:5px solid #ffd34d;border-radius:10px;padding:14px 16px;text-decoration:none;color:#10233f"><span style="display:block;font-weight:700;font-size:15px;line-height:1.4">CCTV Lifter (CCTV Lowering system)</span><span style="display:block;margin-top:6px;color:#46586f;font-size:13px">4 شريحة · العرض على SlideShare ↗</span></a>
+<a href="https://www.slideshare.net/slideshow/cctv-lifts-safety-lifting-systems-maintain-ground-place/81085635" target="_blank" rel="noopener" style="display:block;background:#fff;border:1px solid #d7e3f0;border-left:5px solid #ffd34d;border-radius:10px;padding:14px 16px;text-decoration:none;color:#10233f"><span style="display:block;font-weight:700;font-size:15px;line-height:1.4">Cctv lifts (safety lifting systems) - Maintain Ground Place</span><span style="display:block;margin-top:6px;color:#46586f;font-size:13px">12 شريحة · العرض على SlideShare ↗</span></a>
+</div>
+<h3 style="font-size:20px;color:#10233f;margin:26px 0 12px">المشاريع والمراجع</h3>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px">
+<a href="https://www.slideshare.net/slideshow/reel-tech-projects-railway-lighting-lifter-pdf/283024666" target="_blank" rel="noopener" style="display:block;background:#fff;border:1px solid #d7e3f0;border-left:5px solid #ffd34d;border-radius:10px;padding:14px 16px;text-decoration:none;color:#10233f"><span style="display:block;font-weight:700;font-size:15px;line-height:1.4">REEL TECH PROJECTS RAILWAY LIGHTING LIFTER</span><span style="display:block;margin-top:6px;color:#46586f;font-size:13px">6 شريحة · العرض على SlideShare ↗</span></a>
+<a href="https://www.slideshare.net/slideshow/reel-tech-project-airport-installation-lighting-lifter-pdf/283024500" target="_blank" rel="noopener" style="display:block;background:#fff;border:1px solid #d7e3f0;border-left:5px solid #ffd34d;border-radius:10px;padding:14px 16px;text-decoration:none;color:#10233f"><span style="display:block;font-weight:700;font-size:15px;line-height:1.4">REEL TECH PROJECT AIRPORT INSTALLATION LIGHTING LIFTER</span><span style="display:block;margin-top:6px;color:#46586f;font-size:13px">6 شريحة · العرض على SlideShare ↗</span></a>
+<a href="https://www.slideshare.net/slideshow/reel-tech-middleast-market-references/234569028" target="_blank" rel="noopener" style="display:block;background:#fff;border:1px solid #d7e3f0;border-left:5px solid #ffd34d;border-radius:10px;padding:14px 16px;text-decoration:none;color:#10233f"><span style="display:block;font-weight:700;font-size:15px;line-height:1.4">REEL TECH - MIDDLE EAST MARKET REFERENCES</span><span style="display:block;margin-top:6px;color:#46586f;font-size:13px">24 شريحة · العرض على SlideShare ↗</span></a>
+<a href="https://www.slideshare.net/slideshow/reel-tech-product-and-main-reference-in-the-middle-east-market-dubai-big-5-show/118230264" target="_blank" rel="noopener" style="display:block;background:#fff;border:1px solid #d7e3f0;border-left:5px solid #ffd34d;border-radius:10px;padding:14px 16px;text-decoration:none;color:#10233f"><span style="display:block;font-weight:700;font-size:15px;line-height:1.4">Reel tech product and main reference in the middle east market dubai big 5 show</span><span style="display:block;margin-top:6px;color:#46586f;font-size:13px">6 شريحة · العرض على SlideShare ↗</span></a>
+<a href="https://www.slideshare.net/slideshow/metro-train-station-lighting-maintenance-wireless-control/97812968" target="_blank" rel="noopener" style="display:block;background:#fff;border:1px solid #d7e3f0;border-left:5px solid #ffd34d;border-radius:10px;padding:14px 16px;text-decoration:none;color:#10233f"><span style="display:block;font-weight:700;font-size:15px;line-height:1.4">METRO / train station lighting maintenance - wireless control</span><span style="display:block;margin-top:6px;color:#46586f;font-size:13px">13 شريحة · العرض على SlideShare ↗</span></a>
+<a href="https://www.slideshare.net/slideshow/reel-tech-usa-case-study-lighting-lifter/145664364" target="_blank" rel="noopener" style="display:block;background:#fff;border:1px solid #d7e3f0;border-left:5px solid #ffd34d;border-radius:10px;padding:14px 16px;text-decoration:none;color:#10233f"><span style="display:block;font-weight:700;font-size:15px;line-height:1.4">Reel tech usa case study - Lighting Lifter</span><span style="display:block;margin-top:6px;color:#46586f;font-size:13px">11 شريحة · العرض على SlideShare ↗</span></a>
+<a href="https://www.slideshare.net/slideshow/2019-lfi-inonvation-nominated-reel-tech/234301898" target="_blank" rel="noopener" style="display:block;background:#fff;border:1px solid #d7e3f0;border-left:5px solid #ffd34d;border-radius:10px;padding:14px 16px;text-decoration:none;color:#10233f"><span style="display:block;font-weight:700;font-size:15px;line-height:1.4">2019 lfi Innovation nominated reel tech</span><span style="display:block;margin-top:6px;color:#46586f;font-size:13px">1 شريحة · العرض على SlideShare ↗</span></a>
+</div>
+<h3 style="font-size:20px;color:#10233f;margin:26px 0 12px">الشركة والكتالوج</h3>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px">
+<a href="https://www.slideshare.net/slideshow/reel-tech-company-profile-2020/233399012" target="_blank" rel="noopener" style="display:block;background:#fff;border:1px solid #d7e3f0;border-left:5px solid #ffd34d;border-radius:10px;padding:14px 16px;text-decoration:none;color:#10233f"><span style="display:block;font-weight:700;font-size:15px;line-height:1.4">REEL TECH COMPANY PROFILE 2020</span><span style="display:block;margin-top:6px;color:#46586f;font-size:13px">84 شريحة · العرض على SlideShare ↗</span></a>
+<a href="https://www.slideshare.net/slideshow/reel-tech-company-profile-2019/200763250" target="_blank" rel="noopener" style="display:block;background:#fff;border:1px solid #d7e3f0;border-left:5px solid #ffd34d;border-radius:10px;padding:14px 16px;text-decoration:none;color:#10233f"><span style="display:block;font-weight:700;font-size:15px;line-height:1.4">REEL TECH Company profile 2019</span><span style="display:block;margin-top:6px;color:#46586f;font-size:13px">39 شريحة · العرض على SlideShare ↗</span></a>
+<a href="https://www.slideshare.net/slideshow/reel-tech-catalog-2019-english-version/175878927" target="_blank" rel="noopener" style="display:block;background:#fff;border:1px solid #d7e3f0;border-left:5px solid #ffd34d;border-radius:10px;padding:14px 16px;text-decoration:none;color:#10233f"><span style="display:block;font-weight:700;font-size:15px;line-height:1.4">REEL TECH CATALOG 2019   English Version</span><span style="display:block;margin-top:6px;color:#46586f;font-size:13px">24 شريحة · العرض على SlideShare ↗</span></a>
+<a href="https://www.slideshare.net/slideshow/e-catalogue-reel-tech-co-ltd/73452017" target="_blank" rel="noopener" style="display:block;background:#fff;border:1px solid #d7e3f0;border-left:5px solid #ffd34d;border-radius:10px;padding:14px 16px;text-decoration:none;color:#10233f"><span style="display:block;font-weight:700;font-size:15px;line-height:1.4">E-catalogue reel tech co ltd</span><span style="display:block;margin-top:6px;color:#46586f;font-size:13px">28 شريحة · العرض على SlideShare ↗</span></a>
+<a href="https://www.slideshare.net/slideshow/introduction-about-reel-tech-1-page/139356090" target="_blank" rel="noopener" style="display:block;background:#fff;border:1px solid #d7e3f0;border-left:5px solid #ffd34d;border-radius:10px;padding:14px 16px;text-decoration:none;color:#10233f"><span style="display:block;font-weight:700;font-size:15px;line-height:1.4">Introduction about REEL TECH (1 PAGE)</span><span style="display:block;margin-top:6px;color:#46586f;font-size:13px">1 شريحة · العرض على SlideShare ↗</span></a>
+</div>
+<h3 style="font-size:20px;color:#10233f;margin:26px 0 12px">الطاقة الشمسية وعمود الأمان</h3>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px">
+<a href="https://www.slideshare.net/slideshow/smart-pole-cctv-lifter-pv-tracker-solar-tracker-reel-tech/250015625" target="_blank" rel="noopener" style="display:block;background:#fff;border:1px solid #d7e3f0;border-left:5px solid #ffd34d;border-radius:10px;padding:14px 16px;text-decoration:none;color:#10233f"><span style="display:block;font-weight:700;font-size:15px;line-height:1.4">SMART POLE , CCTV LIFTER, PV TRACKER, SOLAR TRACKER (REEL TECH)</span><span style="display:block;margin-top:6px;color:#46586f;font-size:13px">6 شريحة · العرض على SlideShare ↗</span></a>
+<a href="https://www.slideshare.net/slideshow/solar-tracker-security-pole-cctv-lifter-for-safety-city/242956695" target="_blank" rel="noopener" style="display:block;background:#fff;border:1px solid #d7e3f0;border-left:5px solid #ffd34d;border-radius:10px;padding:14px 16px;text-decoration:none;color:#10233f"><span style="display:block;font-weight:700;font-size:15px;line-height:1.4">SOLAR TRACKER , SECURITY POLE, CCTV LIFTER for safety city</span><span style="display:block;margin-top:6px;color:#46586f;font-size:13px">21 شريحة · العرض على SlideShare ↗</span></a>
+<a href="https://www.slideshare.net/slideshow/solar-tracker-of-reel-tech-security-pole-with-solar-tracer-and-solar-power-generation/271244865" target="_blank" rel="noopener" style="display:block;background:#fff;border:1px solid #d7e3f0;border-left:5px solid #ffd34d;border-radius:10px;padding:14px 16px;text-decoration:none;color:#10233f"><span style="display:block;font-weight:700;font-size:15px;line-height:1.4">SOLAR TRACKER OF REEL TECH (Security pole with solar tracer and solar power generation)</span><span style="display:block;margin-top:6px;color:#46586f;font-size:13px">8 شريحة · العرض على SlideShare ↗</span></a>
+<a href="https://www.slideshare.net/slideshow/solar-tracker-pv-tracker-reel-tech/237428858" target="_blank" rel="noopener" style="display:block;background:#fff;border:1px solid #d7e3f0;border-left:5px solid #ffd34d;border-radius:10px;padding:14px 16px;text-decoration:none;color:#10233f"><span style="display:block;font-weight:700;font-size:15px;line-height:1.4">Solar tracker pv tracker  REEL TECH</span><span style="display:block;margin-top:6px;color:#46586f;font-size:13px">1 شريحة · العرض على SlideShare ↗</span></a>
+</div>
+</section>
+
+<div class="cta">
+<p>هل تحتاج إلى ملف لا تجده هنا؟</p>
+<p>راسلني على <a href="mailto:steve@reeltech.co.kr">steve@reeltech.co.kr</a>.</p>
+</div>
+</main>
+
+<footer>
+<p>Steve Lee · مدير المبيعات الخارجية · REEL TECH CO., LTD. · <a href="mailto:steve@reeltech.co.kr">steve@reeltech.co.kr</a> · <a href="https://www.reeltech.co.kr/">www.reeltech.co.kr</a></p>
+<p>هذه الصفحة الشخصية لستيف لي، وليست الموقع الرسمي لشركة REEL TECH.</p>
+</footer>
+
+
+<!-- floating-contact:start -->
+<style>
+.fc-stack{position:fixed;right:14px;bottom:calc(14px + env(safe-area-inset-bottom));z-index:9999;display:flex;flex-direction:column;gap:8px;align-items:center}
+.fc-btn{width:44px;height:44px;border-radius:50%;display:flex;align-items:center;justify-content:center;text-decoration:none;box-shadow:0 4px 14px rgba(16,35,63,.25);border:1px solid rgba(16,35,63,.15);cursor:pointer;padding:0}
+.fc-btn svg{width:22px;height:22px;fill:currentColor;display:block}
+.fc-wa{background:#25d366;color:#fff}
+.fc-mail{background:#10233f;color:#fff}
+.fc-linkedin{background:#0a66c2;color:#fff}
+.fc-label{background:#10233f;color:#fff;font-size:12px;font-weight:700;line-height:1;padding:7px 10px;border-radius:999px;box-shadow:0 4px 14px rgba(16,35,63,.25);white-space:nowrap;position:relative}
+.fc-label::after{content:"";position:absolute;left:50%;bottom:-4px;width:8px;height:8px;background:#10233f;transform:translateX(-50%) rotate(45deg)}
+.fc-top{background:#fff;color:#10233f;opacity:0;pointer-events:none;transform:translateY(6px);transition:opacity .25s,transform .25s}
+.fc-top.fc-show{opacity:1;pointer-events:auto;transform:none}
+@media(max-width:640px){.fc-stack{right:10px;bottom:calc(10px + env(safe-area-inset-bottom))}.fc-btn{width:40px;height:40px}.fc-btn svg{width:20px;height:20px}}
+</style>
+<div class="fc-stack" aria-label="Quick contact">
+<div class="fc-label">اتصل بنا</div>
+<a class="fc-btn fc-wa" href="https://wa.me/821040171117" target="_blank" rel="noopener" aria-label="Chat on WhatsApp" title="WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.3z"/></svg></a>
+<a class="fc-btn fc-mail" href="mailto:steve@reeltech.co.kr" aria-label="Email steve@reeltech.co.kr" title="steve@reeltech.co.kr"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5zm10 7.4L4.2 6h15.6L12 12.4zM4 8.1V18h16V8.1l-8 6.6-8-6.6z"/></svg></a>
+<a class="fc-btn fc-linkedin" href="https://www.linkedin.com/in/vitabin5/" target="_blank" rel="noopener" aria-label="Steve Lee on LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg></a>
+<button class="fc-btn fc-top" id="fcTop" type="button" aria-label="Back to top" title="Top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5l7 7-1.4 1.4L13 8.8V20h-2V8.8l-4.6 4.6L5 12l7-7z"/></svg></button>
+</div>
+<script>
+(function(){var b=document.getElementById('fcTop');function t(){b.classList.toggle('fc-show',window.scrollY>400);}window.addEventListener('scroll',t,{passive:true});t();b.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});})();
+</script>
+<!-- floating-contact:end -->
+</body></html>
