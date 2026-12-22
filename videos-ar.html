@@ -89,13 +89,18 @@ nav{position:sticky!important;top:0;left:auto;right:auto;z-index:1000;background
 .fc-btn svg{width:22px;height:22px;fill:currentColor;display:block}
 .fc-wa{background:#25d366;color:#fff}
 .fc-mail{background:#10233f;color:#fff}
+.fc-linkedin{background:#0a66c2;color:#fff}
+.fc-label{background:#10233f;color:#fff;font-size:12px;font-weight:700;line-height:1;padding:7px 10px;border-radius:999px;box-shadow:0 4px 14px rgba(16,35,63,.25);white-space:nowrap;position:relative}
+.fc-label::after{content:"";position:absolute;left:50%;bottom:-4px;width:8px;height:8px;background:#10233f;transform:translateX(-50%) rotate(45deg)}
 .fc-top{background:#fff;color:#10233f;opacity:0;pointer-events:none;transform:translateY(6px);transition:opacity .25s,transform .25s}
 .fc-top.fc-show{opacity:1;pointer-events:auto;transform:none}
 @media(max-width:640px){.fc-stack{right:10px;bottom:calc(10px + env(safe-area-inset-bottom))}.fc-btn{width:40px;height:40px}.fc-btn svg{width:20px;height:20px}}
 </style>
 <div class="fc-stack" aria-label="تواصل سريع">
+<div class="fc-label">اتصل بنا</div>
 <a class="fc-btn fc-wa" href="https://wa.me/821040171117" target="_blank" rel="noopener" aria-label="محادثة عبر WhatsApp" title="WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.3z"/></svg></a>
 <a class="fc-btn fc-mail" href="mailto:steve@reeltech.co.kr" aria-label="إرسال بريد إلكتروني إلى steve@reeltech.co.kr" title="steve@reeltech.co.kr"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5zm10 7.4L4.2 6h15.6L12 12.4zM4 8.1V18h16V8.1l-8 6.6-8-6.6z"/></svg></a>
+<a class="fc-btn fc-linkedin" href="https://www.linkedin.com/in/vitabin5/" target="_blank" rel="noopener" aria-label="Steve Lee على LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg></a>
 <button class="fc-btn fc-top" id="fcTop" type="button" aria-label="العودة إلى الأعلى" title="الأعلى"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5l7 7-1.4 1.4L13 8.8V20h-2V8.8l-4.6 4.6L5 12l7-7z"/></svg></button>
 </div>
 <script>
