@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tecnica — Steve Lee · Sollevatore per illuminazione REEL TECH</title>
+<meta name="description" content="Informazioni tecniche sui sollevatori per illuminazione REEL TECH — come calcolare la distanza di abbassamento da altezza totale, altezza di lavoro e distanza di sospensione. Di Steve Lee, REEL TECH.">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+*{margin:0;box-sizing:border-box}
+body{font-family:Inter,Arial,sans-serif;color:#16233a;line-height:1.75;background:#fff;font-size:19px}
+nav{position:sticky;top:0;z-index:10;background:#10233f;color:#fff;padding:14px 6vw}
+.navrow{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.logo{font-weight:800;letter-spacing:.04em}.logo a{color:#fff;text-decoration:none}
+.menu{display:flex;flex-wrap:wrap;gap:4px 18px}.menu a{color:#d7dee8;text-decoration:none;font-size:15px;font-weight:600}
+.menu a:hover{color:#ffd34d}.menu a.active{color:#ffd34d;border-bottom:3px solid #ffd34d;padding-bottom:2px}
+.langs{display:flex;flex-wrap:wrap;gap:4px 0;margin-top:8px}.langs a{color:#aebdd2;text-decoration:none;margin-right:14px;font-size:13.5px}
+.langs a:hover{color:#ffd34d}.langs a.active{color:#fff;font-weight:800;border-bottom:3px solid #ffd34d;padding-bottom:2px}
+main{max-width:1100px;margin:0 auto;padding:56px 6vw 72px}
+.kicker{display:inline-block;background:#10233f;color:#ffd34d;padding:6px 16px;border-radius:999px;letter-spacing:.16em;text-transform:uppercase;font-size:14px;font-weight:900}
+h1{font-size:clamp(32px,5vw,52px);line-height:1.12;color:#10233f;margin:20px 0 12px}
+.subtitle{font-family:Caveat,cursive;font-size:clamp(24px,3vw,32px);color:#e0a800;line-height:1.4;margin-bottom:20px}
+.intro{color:#243a57;max-width:820px;margin-bottom:36px}
+section{margin-bottom:48px;scroll-margin-top:110px}
+section h2{font-size:clamp(24px,3.4vw,34px);color:#10233f;margin-bottom:8px}
+section .note{color:#46586f;font-size:16px;margin-bottom:22px}
+.diagram{background:#fff;border:1px solid #e1e9f2;border-top:5px solid #ffd34d;border-radius:14px;overflow:hidden;box-shadow:0 8px 22px rgba(16,35,63,.08);margin-bottom:28px}
+.diagram img{width:100%;height:auto;display:block}
+.diagram figcaption{padding:10px 14px;font-size:14px;font-weight:600;color:#243a57;background:linear-gradient(180deg,#fff,#f2f7fd)}
+.defs{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-bottom:28px}
+.def{background:#f2f7fd;border:1px solid #e1e9f2;border-radius:14px;padding:20px 22px}
+.def h3{font-size:18px;color:#10233f;margin-bottom:6px}
+.def p{color:#243a57;font-size:16.5px}
+.formula{background:#10233f;color:#fff;border-radius:16px;padding:28px;margin-bottom:28px}
+.formula .label{color:#ffd34d;font-size:14px;font-weight:900;letter-spacing:.14em;text-transform:uppercase;margin-bottom:8px}
+.formula .eq{font-size:clamp(20px,3.2vw,30px);font-weight:800;line-height:1.4}
+.formula .example{color:#d7dee8;margin-top:14px;font-size:17px}
+.formula .example strong{color:#ffd34d}
+.brackets{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px;margin-bottom:24px}
+.bracket{background:#f2f7fd;border:1px solid #e1e9f2;border-radius:14px;overflow:hidden}
+.bracket img{width:100%;height:auto;display:block;background:#fff}
+.bracket figcaption{padding:12px 16px}
+.bracket h3{font-size:17px;color:#10233f;margin-bottom:4px}
+.bracket p{color:#243a57;font-size:15px;line-height:1.55}
+.install-types{display:grid;gap:22px;margin-bottom:36px}
+.install-type{background:#f2f7fd;border:1px solid #e1e9f2;border-radius:14px;overflow:hidden}
+.install-type img{width:100%;height:auto;display:block;background:#fff}
+.install-type figcaption{padding:14px 18px}
+.install-type h3{font-size:19px;color:#10233f}
+.install-type p{color:#46586f;font-size:15px}
+.subhead{font-size:22px;color:#10233f;margin:8px 0 16px}
+.disclaimer{background:#fff8e1;border:1px solid #f0d98c;border-radius:14px;padding:20px 24px;color:#243a57;font-size:16.5px}
+.safety{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.safety-card{background:#f2f7fd;border:1px solid #e1e9f2;border-radius:14px;overflow:hidden}
+.safety-card img{width:100%;height:auto;display:block;background:#fff}
+.safety-card figcaption{padding:14px 18px}
+.safety-card h3{font-size:17px;color:#10233f;margin-bottom:4px}
+.safety-card p{color:#243a57;font-size:15px;line-height:1.55}
+.safety-card.core{grid-column:span 2;background:#10233f;border-color:#10233f}
+.safety-card.core figcaption{padding:20px 24px}
+.safety-card.core h3{color:#ffd34d;font-size:22px}
+.safety-card.core p{color:#eef3fa;font-size:17px}
+@media(max-width:640px){.safety-card.core{grid-column:span 1}}
+.control{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.control-card{background:#f2f7fd;border:1px solid #e1e9f2;border-radius:14px;overflow:hidden}
+.control-card img{width:100%;height:260px;object-fit:contain;display:block;background:#fff;padding:14px}
+.control-card figcaption{padding:16px 18px}
+.control-card h3{font-size:18px;color:#10233f;margin-bottom:6px}
+.control-card p{color:#243a57;font-size:15.5px;line-height:1.6}
+.cta{margin-top:44px;padding:28px;background:#10233f;border-radius:16px;color:#fff}
+.cta p{color:#d7dee8;margin-bottom:14px}.cta a{color:#ffd34d;font-weight:700}
+footer{background:#fff;color:#46586f;padding:36px 6vw;font-size:14.5px;border-top:1px solid #e1e9f2}
+footer a{color:#0d5cab}
+@media(max-width:820px){body{font-size:17.5px}.menu{gap:4px 12px}}
+</style><style>/* nav-visibility-v1 */
+nav{position:sticky!important;top:0;left:auto;right:auto;z-index:1000;background:rgba(255,255,255,.97)!important;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:0 2px 16px rgba(16,35,63,.20);color:#10233f!important;padding:12px 6vw!important;display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center;justify-content:space-between}
+.navrow{flex:1 1 100%}
+.logo,.logo a{color:#10233f!important;font-size:16px;font-weight:800}
+.menu{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center}
+.menu a{color:#10233f!important;font-size:16px;font-weight:750;text-decoration:none;padding:4px 2px;border-bottom:3px solid transparent}
+.menu a:hover{color:#10233f!important;border-bottom-color:#ffd34d}
+.menu a.active{color:#10233f!important;border-bottom:3px solid #ffd34d}
+.langs{display:flex;flex-wrap:wrap;gap:4px 0;align-items:center}
+.langs a{color:#243a57!important;font-size:14px;font-weight:600;text-decoration:none}
+.langs a:hover{color:#8a6400!important}
+.langs a.active{color:#10233f!important;font-weight:800;border-bottom:3px solid #ffd34d}
+.hero{padding-top:56px!important;min-height:calc(100vh - 64px)}
+[id]{scroll-margin-top:120px}
+@media(max-width:820px){nav{padding:10px 4vw!important;gap:6px 14px}.menu{gap:4px 14px}.menu a{font-size:15px}.langs a{font-size:13px}.hero{padding-top:40px!important}[id]{scroll-margin-top:170px}}
+</style></head><body>
+
+<nav>
+<div class="navrow">
+<div class="logo"><a href="it.html">Steve Lee · REEL TECH</a></div>
+<div class="menu"><a href="it.html">Home</a><a href="it.html#models">Modelli</a><a href="articles-it.html">Articoli</a><a href="videos-it.html">Video</a><a href="photos-it.html">Foto</a><a href="technical-it.html" class="active" aria-current="page">Tecnica</a><a href="caution-it.html">Avvertenze</a><a href="contact-it.html">Contatti</a></div>
+</div>
+<div class="langs"><a href="technical.html">English</a><a href="technical-it.html" class="active" aria-current="page">Italiano</a><a href="technical-es.html">Español</a><a href="technical-ar.html">العربية</a><a href="technical-ja.html">日本語</a><a href="technical-zh.html">中文</a></div>
+</nav>
+
+<main>
+<span class="kicker">Tecnica</span>
+<h1>Tecnica</h1>
+<p class="subtitle">I numeri dietro un'installazione sicura e semplice.</p>
+<p class="intro">Informazioni tecniche pratiche per pianificare l'installazione di un sollevatore per illuminazione REEL TECH — a partire dall'unica misura di cui ogni progetto ha bisogno: quanto deve scendere la luce.</p>
+
+<section id="lowering-distance">
+<h2>Come calcolare la distanza di abbassamento</h2>
+<p class="note">La distanza di abbassamento non è semplicemente l'altezza del soffitto. La decidono tre misure.</p>
+
+<figure class="diagram">
+<a href="technical/lowering-distance-diagram.png"><img src="technical/lowering-distance-diagram.png" alt="Schema che mostra altezza totale, altezza di lavoro, distanza di sospensione e distanza di abbassamento per un sollevatore per illuminazione REEL TECH"></a>
+<figcaption>Schema della distanza di abbassamento — tocca per ingrandirlo.</figcaption>
+</figure>
+
+<div class="defs">
+<div class="def">
+<h3>(1) Altezza totale</h3>
+<p>L'altezza completa dal <strong>soffitto al pavimento</strong> nel punto di installazione.</p>
+</div>
+<div class="def">
+<h3>(2) Altezza di lavoro</h3>
+<p>L'altezza dal <strong>pavimento alla luce abbassata</strong> — l'altezza confortevole alla quale la tua squadra la pulirà, riparerà o sostituirà stando in piedi sul pavimento.</p>
+</div>
+<div class="def">
+<h3>(4) Distanza di sospensione</h3>
+<p>La distanza dal <strong>soffitto alla luce installata</strong> nella sua normale posizione sollevata — inclusi eventuali catene, aste o staffe sopra l'apparecchio.</p>
+</div>
+</div>
+
+<div class="formula">
+<p class="label">Formula</p>
+<p class="eq">Distanza di abbassamento (3)<br>= Altezza totale (1) − Altezza di lavoro (2) − Distanza di sospensione (4)</p>
+<p class="example"><strong>Esempio:</strong> se l'altezza totale è di 12&nbsp;m, l'altezza di lavoro è di 1,5&nbsp;m e la distanza di sospensione è di 0,5&nbsp;m, allora la distanza di abbassamento è 12 − 1,5 − 0,5 = <strong>10&nbsp;m</strong>.</p>
+</div>
+
+<p>Quando richiedi un preventivo, comunicaci questi valori per il tuo sito — <strong>(1) altezza totale, (2) altezza di lavoro e (4) distanza di sospensione</strong>, tutti in metri — insieme al tipo e al peso dell'apparecchio. Con questi dati possiamo calcolare l'esatta distanza di abbassamento e consigliarti il modello di sollevatore giusto per il tuo progetto.</p>
+</section>
+
+<section id="safety-technics">
+<h2>Safety Technics — perché un sollevatore REEL TECH è sicuro</h2>
+<p class="note">Otto funzioni di sicurezza lavorano insieme in ogni sollevatore REEL TECH — a partire dal cuore del sistema: il Locking Device.</p>
+
+<div class="safety">
+<figure class="safety-card core"><img src="technical/safety-locking-device.jpg" alt="Locking Device REEL TECH: il meccanismo di blocco in sede che sostiene il carico al posto del filo" loading="lazy"><figcaption><h3>1. Locking Device (cuore del sistema)</h3><p>Quando la luce è sollevata e in sede, il dispositivo di blocco sostiene il carico — non il filo. Il filo è in tensione solo durante il movimento. Questa doppia protezione impedisce alla luce di cadere.</p></figcaption></figure>
+<figure class="safety-card"><img src="technical/safety-electric-contacts.jpg" alt="Contatti elettrici circolari di un sollevatore REEL TECH" loading="lazy"><figcaption><h3>2. Contatti elettrici</h3><p>Contatti ampi, con molle indipendenti, per un flusso di corrente stabile.</p></figcaption></figure>
+<figure class="safety-card"><img src="technical/safety-no-load.jpg" alt="Schema di rilevamento assenza di carico: il sollevatore si ferma quando la luce raggiunge il pavimento" loading="lazy"><figcaption><h3>3. Rilevamento assenza di carico</h3><p>Si ferma automaticamente se la luce tocca il pavimento o un ostacolo.</p></figcaption></figure>
+<figure class="safety-card"><img src="technical/safety-over-load.jpg" alt="Schema di rilevamento sovraccarico: il sollevatore si ferma quando la luce resta impigliata in un ostacolo" loading="lazy"><figcaption><h3>4. Rilevamento sovraccarico</h3><p>Si ferma automaticamente se la luce resta impigliata in qualcosa.</p></figcaption></figure>
+<figure class="safety-card"><img src="technical/safety-auto-stop.jpg" alt="Schema di arresto automatico: luci che si fermano a un'altezza di abbassamento impostata" loading="lazy"><figcaption><h3>5. Arresto automatico</h3><p>Imposta una volta l'altezza di abbassamento; si fermerà lì ogni volta.</p></figcaption></figure>
+<figure class="safety-card"><img src="technical/safety-no-spark.jpg" alt="Sistema di disconnessione dell'alimentazione senza scintille ai contatti del sollevatore" loading="lazy"><figcaption><h3>6. Nessuna scintilla</h3><p>L'alimentazione viene interrotta ai contatti, quindi nessuna scintilla anche se abbassata mentre è accesa.</p></figcaption></figure>
+<figure class="safety-card"><img src="technical/safety-overheat.jpg" alt="Schema di rilevamento surriscaldamento: il sollevatore si ferma se il motore si surriscalda" loading="lazy"><figcaption><h3>7. Rilevamento surriscaldamento</h3><p>La temperatura del motore viene monitorata e il sollevatore si ferma in caso di surriscaldamento.</p></figcaption></figure>
+<figure class="safety-card"><img src="technical/safety-ascend-stop.jpg" alt="Schema di rilevamento arresto in salita: il sollevatore si ferma quando è completamente in sede" loading="lazy"><figcaption><h3>8. Rilevamento arresto in salita</h3><p>Si ferma automaticamente quando è completamente in sede.</p></figcaption></figure>
+</div>
+</section>
+
+<section id="control-device">
+<h2>Dispositivo di controllo — aziona ogni luce dal pavimento</h2>
+<p class="note">Scegli il metodo di controllo adatto al tuo sito: un telecomando portatile, un pannello wireless a parete oppure il tuo interruttore o pannello cablato.</p>
+
+<div class="control">
+<figure class="control-card"><img src="technical/control-remote-control-unit.jpg" alt="Remote Control Unit (RCU) REEL TECH, controller portatile" loading="lazy"><figcaption><h3>1. Remote Control Unit (RCU)</h3><p>Controllo individuale, di gruppo e totale — accensione/spegnimento della luce, salita/discesa e impostazione dell'altezza di abbassamento.</p></figcaption></figure>
+<figure class="control-card"><img src="technical/control-wireless-control-panel.jpg" alt="Wireless Control Panel REEL TECH per montaggio a parete" loading="lazy"><figcaption><h3>2. Wireless Control Panel</h3><p>Montato a parete, con le stesse funzioni dell'RCU — e senza rischio di perderlo.</p></figcaption></figure>
+<figure class="control-card"><img src="technical/control-wired-connection.jpg" alt="Schema che mostra il filo manuale del sollevatore collegato a un interruttore o pannello del sito" loading="lazy"><figcaption><h3>3. Collegamento cablato</h3><p>REEL TECH non fornisce un pannello di controllo cablato. Sul posto, collega il filo manuale del sollevatore al tuo interruttore o pannello — il controllo cablato e quello wireless possono essere usati insieme.</p></figcaption></figure>
+</div>
+</section>
+
+<section id="compact-parts">
+<h2>Dentro un sollevatore REEL TECH — tipo Compact</h2>
+<p class="note">Un esempio rappresentativo: il tipo Compact (CSI-12 / CDI-15) con ogni parte denominata — coperchio superiore, dispositivo di blocco, contatti elettrici circolari, filo di sospensione e coperchio inferiore standard. Tocca lo schema per ingrandirlo.</p>
+<figure class="diagram">
+<a href="technical/compact-parts-diagram.jpg"><img src="technical/compact-parts-diagram.jpg" alt="Schema delle parti del sollevatore REEL TECH tipo Compact con coperchio superiore, dispositivo di blocco, contatti elettrici circolari, filo di sospensione e coperchio inferiore" loading="lazy"></a>
+<figcaption>Tipo Compact (CSI-12 / CDI-15) — schema delle parti del prodotto.</figcaption>
+</figure>
+</section>
+
+<section id="installation-brackets">
+<h2>Esempi di installazione per tipo di prodotto</h2>
+<p class="note">Ogni soffitto è diverso. Trova qui sotto il tipo del tuo sollevatore per vedere come può essere posizionato sotto ogni struttura del soffitto — cemento, trave a H, tubo, pannello e altro ancora.</p>
+
+<div class="install-types">
+<figure class="install-type"><a href="technical/install-type-mini.jpg"><img src="technical/install-type-mini.jpg" alt="Schemi di esempi di installazione del tipo Mini per sollevatori REEL TECH" loading="lazy"></a><figcaption><h3>Tipo Mini</h3><p>Esempi di installazione su soffitto in cemento, staffa domestica, downlight da 6/8 pollici, montaggio a incasso e installazione domestica. Tocca lo schema per ingrandirlo.</p></figcaption></figure>
+<figure class="install-type"><a href="technical/install-type-compact.jpg"><img src="technical/install-type-compact.jpg" alt="Schemi di esempi di installazione del tipo Compact per sollevatori REEL TECH" loading="lazy"></a><figcaption><h3>Tipo Compact</h3><p>Esempi di installazione su tubo rettangolare, soffitto in cemento, struttura, trave a H, tubo e canalina. Tocca lo schema per ingrandirlo.</p></figcaption></figure>
+<figure class="install-type"><a href="technical/install-type-hook-up.jpg"><img src="technical/install-type-hook-up.jpg" alt="Schemi di esempi di installazione del tipo Hook-up per sollevatori REEL TECH" loading="lazy"></a><figcaption><h3>Tipo Hook-up</h3><p>Esempi di installazione su soffitto in cemento, tubo, trave a H, morsetto tipo C, morsetto rettangolare e ventilatore di circolazione dell'aria. Tocca lo schema per ingrandirlo.</p></figcaption></figure>
+<figure class="install-type"><a href="technical/install-type-heavy-duty.jpg"><img src="technical/install-type-heavy-duty.jpg" alt="Schemi di esempi di installazione del tipo Heavy Duty per sollevatori REEL TECH" loading="lazy"></a><figcaption><h3>Tipo Heavy Duty</h3><p>Esempi di installazione con morsetto tipo C, trave a H, tubo, soffitto in cemento, pannello ad arco e golfare. Tocca lo schema per ingrandirlo.</p></figcaption></figure>
+<figure class="install-type"><a href="technical/install-type-super-heavy-duty.jpg"><img src="technical/install-type-super-heavy-duty.jpg" alt="Schemi di esempi di installazione del tipo Super Heavy Duty per sollevatori REEL TECH" loading="lazy"></a><figcaption><h3>Tipo Super Heavy Duty</h3><p>Esempi di installazione su soffitto in cemento, montaggio a incasso, grillo e trave a H. Tocca lo schema per ingrandirlo.</p></figcaption></figure>
+<figure class="install-type"><a href="technical/install-type-cctv.jpg"><img src="technical/install-type-cctv.jpg" alt="Schemi di esempi di installazione del tipo CCTV per sollevatori REEL TECH" loading="lazy"></a><figcaption><h3>Tipo CCTV</h3><p>Esempio di installazione CCTV tipo piastra e tipo cupola. Tocca lo schema per ingrandirlo.</p></figcaption></figure>
+<figure class="install-type"><a href="technical/install-type-led.jpg"><img src="technical/install-type-led.jpg" alt="Schemi di esempi di installazione dell'illuminazione LED per sollevatori REEL TECH" loading="lazy"></a><figcaption><h3>Illuminazione LED</h3><p>Esempi di installazione laterale a parete, standard, a incasso, su pannello ad arco, tubo e trave a H. Tocca lo schema per ingrandirlo.</p></figcaption></figure>
+</div>
+
+<h3 class="subhead">Staffe di installazione per struttura del soffitto</h3>
+<p class="note">La staffa viene scelta in base alla struttura del tuo soffitto. Questi schemi mostrano come il sollevatore si posiziona sotto ciascuna di esse.</p>
+
+<div class="brackets">
+<figure class="bracket"><img src="technical/install-smb.jpg" alt="Schema di installazione: sollevatore montato sotto un soffitto in cemento con staffa SMB" loading="lazy"><figcaption><h3>Soffitto in cemento — SMB</h3></figcaption></figure>
+<figure class="bracket"><img src="technical/install-fab.jpg" alt="Schema di installazione: sollevatore sotto un soffitto in cemento con staffe angolari piatte FAB" loading="lazy"><figcaption><h3>Soffitto in cemento — FAB</h3></figcaption></figure>
+<figure class="bracket"><img src="technical/install-rmp.jpg" alt="Schema di installazione: sollevatore sospeso sotto un soffitto in cemento con RMP" loading="lazy"><figcaption><h3>Soffitto in cemento — RMP</h3></figcaption></figure>
+<figure class="bracket"><img src="technical/install-hmb.jpg" alt="Schema di installazione: sollevatore fissato sotto una trave a H con HMB" loading="lazy"><figcaption><h3>Trave a H — HMB</h3></figcaption></figure>
+<figure class="bracket"><img src="technical/install-hhb.jpg" alt="Schema di installazione: sollevatore appeso a una trave a H con staffa a morsetto HHB" loading="lazy"><figcaption><h3>Trave a H — HHB</h3></figcaption></figure>
+<figure class="bracket"><img src="technical/install-hab.jpg" alt="Schema di installazione: sollevatore sotto una trave a H inclinata con staffa angolare HAB" loading="lazy"><figcaption><h3>Trave a H inclinata — HAB</h3></figcaption></figure>
+<figure class="bracket"><img src="technical/install-pmb.jpg" alt="Schema di installazione: sollevatore appeso a un tubo rotondo con staffa a bullone a U PMB" loading="lazy"><figcaption><h3>Tubo — PMB</h3></figcaption></figure>
+<figure class="bracket"><img src="technical/install-apb.jpg" alt="Schema di installazione: sollevatore sotto un soffitto a pannello ad arco con APB" loading="lazy"><figcaption><h3>Pannello ad arco — APB</h3></figcaption></figure>
+</div>
+
+<p class="disclaimer">L'installazione è responsabilità del cliente; questi esempi servono come riferimento per le idee. Conferma con Steve Lee il metodo finale per la struttura del tuo soffitto.</p>
+</section>
+
+<div class="cta">
+<p>Stai pianificando un progetto con soffitti alti?</p>
+<p>Inviaci altezza totale, altezza di lavoro e distanza di sospensione tramite la <a href="contact-it.html">pagina Contatti</a>, oppure scrivi a <a href="mailto:steve@reeltech.co.kr">steve@reeltech.co.kr</a>, e ti aiuteremo a trovare il sollevatore giusto per il tuo spazio.</p>
+</div>
+</main>
+
+<footer>
+<p>Steve Lee · Responsabile delle vendite estere · REEL TECH CO., LTD. · <a href="mailto:steve@reeltech.co.kr">steve@reeltech.co.kr</a> · <a href="https://www.reeltech.co.kr/">www.reeltech.co.kr</a></p>
+<p>Questa è la pagina personale di Steve Lee, non il sito ufficiale REEL TECH.</p>
+</footer>
+
+
+<!-- floating-contact:start -->
+<style>
+.fc-stack{position:fixed;right:14px;bottom:calc(14px + env(safe-area-inset-bottom));z-index:9999;display:flex;flex-direction:column;gap:8px;align-items:center}
+.fc-btn{width:44px;height:44px;border-radius:50%;display:flex;align-items:center;justify-content:center;text-decoration:none;box-shadow:0 4px 14px rgba(16,35,63,.25);border:1px solid rgba(16,35,63,.15);cursor:pointer;padding:0}
+.fc-btn svg{width:22px;height:22px;fill:currentColor;display:block}
+.fc-wa{background:#25d366;color:#fff}
+.fc-mail{background:#10233f;color:#fff}
+.fc-top{background:#fff;color:#10233f;opacity:0;pointer-events:none;transform:translateY(6px);transition:opacity .25s,transform .25s}
+.fc-top.fc-show{opacity:1;pointer-events:auto;transform:none}
+@media(max-width:640px){.fc-stack{right:10px;bottom:calc(10px + env(safe-area-inset-bottom))}.fc-btn{width:40px;height:40px}.fc-btn svg{width:20px;height:20px}}
+</style>
+<div class="fc-stack" aria-label="Contatto rapido">
+<a class="fc-btn fc-wa" href="https://wa.me/821040171117" target="_blank" rel="noopener" aria-label="Chatta su WhatsApp" title="WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.3z"/></svg></a>
+<a class="fc-btn fc-mail" href="mailto:steve@reeltech.co.kr" aria-label="E-mail steve@reeltech.co.kr" title="steve@reeltech.co.kr"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5zm10 7.4L4.2 6h15.6L12 12.4zM4 8.1V18h16V8.1l-8 6.6-8-6.6z"/></svg></a>
+<button class="fc-btn fc-top" id="fcTop" type="button" aria-label="Torna in alto" title="In alto"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5l7 7-1.4 1.4L13 8.8V20h-2V8.8l-4.6 4.6L5 12l7-7z"/></svg></button>
+</div>
+<script>
+(function(){var b=document.getElementById('fcTop');function t(){b.classList.toggle('fc-show',window.scrollY>400);}window.addEventListener('scroll',t,{passive:true});t();b.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});})();
+</script>
+<!-- floating-contact:end -->
+</body></html>
