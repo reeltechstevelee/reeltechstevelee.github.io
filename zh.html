@@ -50,12 +50,28 @@ h2{color:#10233f}
 table{box-shadow:0 10px 28px rgba(16,35,63,.10)}
 th{background:#10233f;color:#ffd34d}
 nav{flex-wrap:wrap;gap:10px 22px}.menu{display:flex;flex-wrap:wrap;gap:6px 16px;justify-content:center}.menu a{color:#10233f;text-decoration:none;font-size:15px;font-weight:650;padding-bottom:2px}.menu a:hover{color:#8a6400}.menu a.active{border-bottom:3px solid #ffd34d}.hero{padding-top:150px}@media(max-width:820px){.menu{gap:6px 14px;justify-content:flex-start}.menu a{font-size:14.5px}.hero{padding-top:205px}}
+</style><style>/* nav-visibility-v1 */
+nav{position:sticky!important;top:0;left:auto;right:auto;z-index:1000;background:rgba(255,255,255,.97)!important;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:0 2px 16px rgba(16,35,63,.20);color:#10233f!important;padding:12px 6vw!important;display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center;justify-content:space-between}
+.navrow{flex:1 1 100%}
+.logo,.logo a{color:#10233f!important;font-size:16px;font-weight:800}
+.menu{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center}
+.menu a{color:#10233f!important;font-size:16px;font-weight:750;text-decoration:none;padding:4px 2px;border-bottom:3px solid transparent}
+.menu a:hover{color:#10233f!important;border-bottom-color:#ffd34d}
+.menu a.active{color:#10233f!important;border-bottom:3px solid #ffd34d}
+.langs{display:flex;flex-wrap:wrap;gap:4px 0;align-items:center}
+.langs a{color:#243a57!important;font-size:14px;font-weight:600;text-decoration:none}
+.langs a:hover{color:#8a6400!important}
+.langs a.active{color:#10233f!important;font-weight:800;border-bottom:3px solid #ffd34d}
+.hero{padding-top:56px!important;min-height:calc(100vh - 64px)}
+[id]{scroll-margin-top:120px}
+@media(max-width:820px){nav{padding:10px 4vw!important;gap:6px 14px}.menu{gap:4px 14px}.menu a{font-size:15px}.langs a{font-size:13px}.hero{padding-top:40px!important}[id]{scroll-margin-top:170px}}
 </style></head><body>
 
-<header class="hero">
 <nav><div class="logo">Steve Lee · REEL TECH</div>
 <div class="menu"><a href="zh.html" class="active" aria-current="page">Home</a><a href="#models">Models</a><a href="articles.html">Articles</a><a href="videos.html">Videos</a><a href="photos.html">Photos</a><a href="technical.html">Technical</a><a href="caution.html">Caution</a><a href="contact.html">Contact</a></div>
 <div class="langs"><a href="index.html">English</a><a href="it.html">Italiano</a><a href="es.html">Español</a><a href="ar.html">العربية</a><a href="ja.html">日本語</a><a href="zh.html" class="active" aria-current="page">中文</a></div></nav>
+<header class="hero">
+
 <p class="eyebrow">Steve Lee · REEL TECH 海外销售</p>
 <h1>让<span class="y">灯具降下来</span>。<br>降低风险。<br>降低成本。</h1>
 <p class="sub">维护、更换、修理和清洁——全部站在地面完成，无需梯子、脚手架或升降机。</p>
