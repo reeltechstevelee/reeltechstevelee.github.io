@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>关于照明升降器的常见问题 — Steve Lee · REEL TECH</title>
+<meta name="description" content="REEL TECH 照明升降器常见问题：选型、承重与下降距离、安全锁定、遥控控制、安装、电压、MOQ 与交货条款。">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+*{margin:0;box-sizing:border-box}
+body{font-family:Inter,Arial,sans-serif;color:#16233a;line-height:1.75;background:#fff;font-size:19px}
+nav{position:sticky;top:0;z-index:10;background:#10233f;color:#fff;padding:14px 6vw}
+.navrow{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.logo{font-weight:800;letter-spacing:.04em}.logo a{color:#fff;text-decoration:none}
+.menu{display:flex;flex-wrap:wrap;gap:4px 18px}.menu a{color:#d7dee8;text-decoration:none;font-size:15px;font-weight:600}
+.menu a:hover{color:#ffd34d}.menu a.active{color:#ffd34d;border-bottom:3px solid #ffd34d;padding-bottom:2px}
+.langs{display:flex;flex-wrap:wrap;gap:4px 0;margin-top:8px}.langs a{color:#aebdd2;text-decoration:none;margin-right:14px;font-size:13.5px}
+.langs a:hover{color:#ffd34d}.langs a.active{color:#fff;font-weight:800;border-bottom:3px solid #ffd34d;padding-bottom:2px}
+main{max-width:1100px;margin:0 auto;padding:56px 6vw 72px}
+.kicker{display:inline-block;background:#10233f;color:#ffd34d;padding:6px 16px;border-radius:999px;letter-spacing:.16em;text-transform:uppercase;font-size:14px;font-weight:900}
+h1{font-size:clamp(32px,5vw,52px);line-height:1.12;color:#10233f;margin:20px 0 12px}
+.subtitle{font-family:Caveat,cursive;font-size:clamp(24px,3vw,32px);color:#e0a800;line-height:1.4;margin-bottom:20px}
+.intro{color:#243a57;max-width:820px;margin-bottom:36px}
+section{margin-bottom:48px;scroll-margin-top:110px}
+section h2{font-size:clamp(24px,3.4vw,34px);color:#10233f;margin-bottom:8px}
+section .note{color:#46586f;font-size:16px;margin-bottom:22px}
+.diagram{background:#fff;border:1px solid #e1e9f2;border-top:5px solid #ffd34d;border-radius:14px;overflow:hidden;box-shadow:0 8px 22px rgba(16,35,63,.08);margin-bottom:28px}
+.diagram img{width:100%;height:auto;display:block}
+.diagram figcaption{padding:10px 14px;font-size:14px;font-weight:600;color:#243a57;background:linear-gradient(180deg,#fff,#f2f7fd)}
+.defs{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-bottom:28px}
+.def{background:#f2f7fd;border:1px solid #e1e9f2;border-radius:14px;padding:20px 22px}
+.def h3{font-size:18px;color:#10233f;margin-bottom:6px}
+.def p{color:#243a57;font-size:16.5px}
+.formula{background:#10233f;color:#fff;border-radius:16px;padding:28px;margin-bottom:28px}
+.formula .label{color:#ffd34d;font-size:14px;font-weight:900;letter-spacing:.14em;text-transform:uppercase;margin-bottom:8px}
+.formula .eq{font-size:clamp(20px,3.2vw,30px);font-weight:800;line-height:1.4}
+.formula .example{color:#d7dee8;margin-top:14px;font-size:17px}
+.formula .example strong{color:#ffd34d}
+.brackets{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px;margin-bottom:24px}
+.bracket{background:#f2f7fd;border:1px solid #e1e9f2;border-radius:14px;overflow:hidden}
+.bracket img{width:100%;height:auto;display:block;background:#fff}
+.bracket figcaption{padding:12px 16px}
+.bracket h3{font-size:17px;color:#10233f;margin-bottom:4px}
+.bracket p{color:#243a57;font-size:15px;line-height:1.55}
+.install-types{display:grid;gap:22px;margin-bottom:36px}
+.install-type{background:#f2f7fd;border:1px solid #e1e9f2;border-radius:14px;overflow:hidden}
+.install-type img{width:100%;height:auto;display:block;background:#fff}
+.install-type figcaption{padding:14px 18px}
+.install-type h3{font-size:19px;color:#10233f}
+.install-type p{color:#46586f;font-size:15px}
+.subhead{font-size:22px;color:#10233f;margin:8px 0 16px}
+.disclaimer{background:#fff8e1;border:1px solid #f0d98c;border-radius:14px;padding:20px 24px;color:#243a57;font-size:16.5px}
+.safety{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.safety-card{background:#f2f7fd;border:1px solid #e1e9f2;border-radius:14px;overflow:hidden}
+.safety-card img{width:100%;height:auto;display:block;background:#fff}
+.safety-card figcaption{padding:14px 18px}
+.safety-card h3{font-size:17px;color:#10233f;margin-bottom:4px}
+.safety-card p{color:#243a57;font-size:15px;line-height:1.55}
+.safety-card.core{grid-column:span 2;background:#10233f;border-color:#10233f}
+.safety-card.core figcaption{padding:20px 24px}
+.safety-card.core h3{color:#ffd34d;font-size:22px}
+.safety-card.core p{color:#eef3fa;font-size:17px}
+@media(max-width:640px){.safety-card.core{grid-column:span 1}}
+.control{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.control-card{background:#f2f7fd;border:1px solid #e1e9f2;border-radius:14px;overflow:hidden}
+.control-card img{width:100%;height:260px;object-fit:contain;display:block;background:#fff;padding:14px}
+.control-card figcaption{padding:16px 18px}
+.control-card h3{font-size:18px;color:#10233f;margin-bottom:6px}
+.control-card p{color:#243a57;font-size:15.5px;line-height:1.6}
+.cta{margin-top:44px;padding:28px;background:#10233f;border-radius:16px;color:#fff}
+.cta p{color:#d7dee8;margin-bottom:14px}.cta a{color:#ffd34d;font-weight:700}
+footer{background:#fff;color:#46586f;padding:36px 6vw;font-size:14.5px;border-top:1px solid #e1e9f2}
+footer a{color:#0d5cab}
+@media(max-width:820px){body{font-size:17.5px}.menu{gap:4px 12px}}
+
+.warn-banner{background:#c62828;color:#fff;border-radius:16px;padding:26px 28px;margin-bottom:32px}
+.warn-banner h2{color:#fff;font-size:clamp(24px,3.6vw,36px);line-height:1.25;margin-bottom:6px}
+.warn-banner p{color:#ffe9e9;font-size:18px;font-weight:700}
+.caution-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px;margin-bottom:32px}
+.caution-card{background:#fff8e1;border:1px solid #f0d98c;border-top:5px solid #c62828;border-radius:14px;overflow:hidden}
+.caution-card.wide{grid-column:span 2}
+@media(max-width:700px){.caution-card.wide{grid-column:span 1}}
+.caution-card img{width:100%;height:250px;object-fit:contain;display:block;background:#fff}
+.caution-card.wide img{object-fit:cover}
+.caution-card figcaption{padding:16px 18px}
+.caution-card h3{font-size:18px;color:#8e1414;line-height:1.45}
+</style><style>/* nav-visibility-v1 */
+nav{position:sticky!important;top:0;left:auto;right:auto;z-index:1000;background:rgba(255,255,255,.97)!important;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:0 2px 16px rgba(16,35,63,.20);color:#10233f!important;padding:12px 6vw!important;display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center;justify-content:space-between}
+.navrow{flex:1 1 100%}
+.logo,.logo a{color:#10233f!important;font-size:16px;font-weight:800}
+.menu{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center}
+.menu a{color:#10233f!important;font-size:16px;font-weight:750;text-decoration:none;padding:4px 2px;border-bottom:3px solid transparent}
+.menu a:hover{color:#10233f!important;border-bottom-color:#ffd34d}
+.menu a.active{color:#10233f!important;border-bottom:3px solid #ffd34d}
+.langs{display:flex;flex-wrap:wrap;gap:4px 0;align-items:center}
+.langs a{color:#243a57!important;font-size:14px;font-weight:600;text-decoration:none}
+.langs a:hover{color:#8a6400!important}
+.langs a.active{color:#10233f!important;font-weight:800;border-bottom:3px solid #ffd34d}
+.hero{padding-top:56px!important;min-height:calc(100vh - 64px)}
+[id]{scroll-margin-top:120px}
+@media(max-width:820px){nav{padding:10px 4vw!important;gap:6px 14px}.menu{gap:4px 14px}.menu a{font-size:15px}.langs a{font-size:13px}.hero{padding-top:40px!important}[id]{scroll-margin-top:170px}}
+</style><style>.menu a[href$="contact.html"],.menu a[href*="contact-"]{background:#f5b301;color:#0a2540!important;font-weight:800;padding:6px 14px;border-radius:999px}.menu a[href$="contact.html"]:hover{background:#ffcf3f}</style><style>
+.faq-item{background:#f2f7fd;border:1px solid #e1e9f2;border-radius:14px;padding:20px 24px;margin-bottom:16px}
+.faq-item h3{font-size:19px;color:#10233f;margin-bottom:8px;line-height:1.45}
+.faq-item p{color:#243a57;font-size:16.5px}
+</style><meta property="og:image" content="https://stevelee-reeltech.github.io/og-thumbnail.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://stevelee-reeltech.github.io/og-thumbnail.jpg"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "什么是照明升降器？它是如何工作的？", "acceptedAnswer": {"@type": "Answer", "text": "照明升降器固定在天花板上，用钢丝绳悬挂您的灯具。通过遥控操作——有线、无线，或两者并用——灯具可下降到地面进行清洁或更换灯泡，然后再升回天花板。无需梯子、脚手架或升降车。"}}, {"@type": "Question", "name": "根据灯具重量和天花板高度，我需要哪一款型号？", "acceptedAnswer": {"@type": "Answer", "text": "先从两个数字开始：灯具的总重量，以及下降距离——即灯具实际移动的距离。天花板高度（从天花板到地面）并不等同于下降距离：灯具通常会停在腰部高度左右以便维护，而且它可能紧贴天花板，也可能通过链条悬挂得更低。因此，真正重要的是移动距离。产品范围从适用于 1 kg 筒灯的 Mini 型开始，一直到 1 吨的吊灯升降器；配合吊杆（batten）方案，实际上已经完成过高达 3 吨的项目。请把您的重量和下降距离发给 Steve Lee，他会为您推荐合适的型号。"}}, {"@type": "Question", "name": "它能承载多重？能下降多远？", "acceptedAnswer": {"@type": "Answer", "text": "各型号的基本规格列在产品目录中。根据您所需的工作高度和负载重量，也可以定制供货——当然，并非所有要求都能实现。如果您提供现场所需的负载重量和工作高度，Steve Lee 会审核是否可行，并告知您结果。"}}, {"@type": "Question", "name": "它能升降吊灯吗？", "acceptedAnswer": {"@type": "Answer", "text": "可以。吊灯升降器是主要用途之一，应用场景从酒店宴会厅到清真寺和宴会大厅。吊灯可选用 PFI-100、PFI-200、PFI-300、PFI-500 和 PFI-1000。安装时有一点需要注意：如果使用机身支架，日后可以在现场打开顶盖——例如保修期后只需更换 PCB 或驱动部件时。如果改用吊环螺栓或支架安装，则无法在原位打开顶盖；必须把整机降到地面才能打开。选择安装方式时请考虑这一点。"}}, {"@type": "Question", "name": "它能用于体育馆、工厂和仓库的高棚灯吗？", "acceptedAnswer": {"@type": "Answer", "text": "可以。体育馆、工厂和仓库中的高棚灯是最常见的应用。在体育馆里，地面本身需要保护，如果升降设备无法进入，就必须搭建脚手架——费用高、耗时长，而且最重要的是危险。在工厂里，一旦设备和材料占满地面，照明维护就会变得越来越困难，然而为了生产效率，照度必须保持在最佳状态。没有升降器时，工厂不会只更换一盏坏掉的灯；它会等到几盏灯都坏了，再一次性全部维护，以节省维护成本。安装升降器后，即使只有一盏灯，也能立即在地面进行维护。"}}, {"@type": "Question", "name": "单线升降器在下降时会旋转吗？", "acceptedAnswer": {"@type": "Answer", "text": "会的，单线升降器在上升和下降时会旋转。对于圆形灯具，这没有影响。对于方形灯具，请使用双线升降器，或使用带多触点（multi-contact）功能的单线型号，该功能可使灯具回到原来的方向。多触点功能也推荐用于 CCTV 摄像机、扬声器和 DALI 调光，因为它既能传输电源，也能传输信号线。"}}, {"@type": "Question", "name": "下降长度或承重能力可以增加吗？", "acceptedAnswer": {"@type": "Answer", "text": "可以。这是客户最常提出的要求之一。每个型号都有标准规格，但也可以定制规格。升降器可根据您现场的工作高度和负载重量订制。详情请咨询 Steve Lee。"}}, {"@type": "Question", "name": "灯具升到顶部时，是什么防止它坠落？", "acceptedAnswer": {"@type": "Answer", "text": "当灯具到达天花板时，safety locking device 会就位并承载负载，因此钢丝绳会变松弛，在停放状态下不受张力。钢丝绳只在移动时才承受张力。这是 REEL TECH 的核心安全设计。"}}, {"@type": "Question", "name": "如果灯具碰到地面或障碍物，会发生什么？", "acceptedAnswer": {"@type": "Answer", "text": "升降器会检测无负载和过载状态，并自动停止。如果移动被中断，它也会停止，从而保护灯具和下方的人员。"}}, {"@type": "Question", "name": "一个遥控器能控制多台升降器吗？每台升降器都需要一个遥控器吗？", "acceptedAnswer": {"@type": "Answer", "text": "不需要。一个遥控器可以操作现场的所有升降器，既可单独操作，也可分组操作。无线范围在 100 m 以内，因此通常每个现场一个遥控器就足够了。许多客户会保留两三个——例如管理人员一个、操作人员一个，再加一个备用。由于手持遥控器可能会丢失，一些现场还会在墙上安装固定的 Wireless Control Panel。"}}, {"@type": "Question", "name": "遥控器、墙面面板还是有线开关？", "acceptedAnswer": {"@type": "Answer", "text": "控制方式为 Remote Control Unit 和 Wireless Control Panel。REEL TECH 不提供有线面板，但希望使用有线控制的客户，可以将升降器的手动控制线延长到地面，并连接到自己在现场的开关或面板上，这样有线和无线控制就可以一起使用。"}}, {"@type": "Question", "name": "遥控控制是如何工作的？有线还是无线？", "acceptedAnswer": {"@type": "Answer", "text": "两者都可以。升降器可以通过无线遥控操作，也可以通过有线控制操作，或两者一起使用。如果客户只希望使用有线控制，甚至可以按要求拆除无线模块。"}}, {"@type": "Question", "name": "它能使用我们的电压吗（120V/60Hz、230V/50Hz）？", "acceptedAnswer": {"@type": "Answer", "text": "可以。升降器可在 100V、220–240V 或 277V 下运行。下单时，只需告诉 Steve Lee 您所需的电压，设备就会按该电源规格供货。"}}, {"@type": "Question", "name": "它只适用于新建建筑，还是也可以安装在现有场所？", "acceptedAnswer": {"@type": "Answer", "text": "它也可以安装在现有场所，不只适用于新建工程。拆下现有灯具，将升降器安装在天花板上，然后把灯具连接在升降器下方。您现有的灯具通常可以保留并继续使用。"}}, {"@type": "Question", "name": "它能用于户外或多尘场所吗？", "acceptedAnswer": {"@type": "Answer", "text": "照明升降器基本上是室内产品。在户外，主要是带外壳的 CCTV 升降器。在室内，环境多尘时往往会安装外壳。Mini、Compact 和 Hook-up 型可配外壳；请先向 Steve Lee 咨询您的环境情况。"}}, {"@type": "Question", "name": "报价需要哪些信息？", "acceptedAnswer": {"@type": "Answer", "text": "请发送：1）项目详情，2）灯具或吊杆详情，3）下降高度（m），4）负载重量（kg），5）电源（V/Hz），6）数量，7）项目所在的城市和国家，8）其他信息，例如温度。有了这些信息，Steve Lee 就能推荐合适的型号并准备报价。"}}, {"@type": "Question", "name": "最小订购量（MOQ）是多少？", "acceptedAnswer": {"@type": "Answer", "text": "小批量也可以——没有很高的 MOQ。对于新客户，Steve Lee 会先请您提供基本的项目信息（灯具、重量、下降高度、电源、数量和地点），以便在报价前推荐合适的型号。"}}, {"@type": "Question", "name": "交货条款是什么？", "acceptedAnswer": {"@type": "Answer", "text": "FOB 是标准交货条款。如果客户希望，也可以安排 CIF、CFR 或 DAP。咨询时请告诉 Steve Lee 您的目的地和偏好的条款。"}}, {"@type": "Question", "name": "REEL TECH 总部在哪里？产品在哪里制造？", "acceptedAnswer": {"@type": "Answer", "text": "REEL TECH 总部位于韩国，所有产品均在韩国制造。在设有独家代理的国家，通过独家代理供货；对于没有独家代理的国家，REEL TECH 从韩国直接出口。"}}, {"@type": "Question", "name": "如果升降器出现故障，会如何处理？", "acceptedAnswer": {"@type": "Answer", "text": "基本上，会更换一台替换设备。如果发生故障，请拍摄症状的照片和视频，并发送给 Steve Lee。这对判断故障是否由用户操作错误引起，以及是否可以在现场处理，有很大帮助。"}}]}</script></head><body>
+
+<nav>
+<div class="navrow">
+<div class="logo"><a href="zh.html">Steve Lee · REEL TECH</a></div>
+<div class="menu"><a href="zh.html">首页</a><a href="zh.html#models">产品型号</a><a href="articles-zh.html">文章</a><a href="news-zh.html">新闻动态</a><a href="videos-zh.html">视频</a><a href="photos-zh.html">安装案例</a><a href="technical-zh.html">技术</a><a href="caution-zh.html">注意事项</a><a href="downloads-zh.html">下载资料</a><a href="faq-zh.html" class="active" aria-current="page">常见问题</a><a href="contact-zh.html">联系我们</a></div>
+</div>
+<div class="langs"><a href="faq.html">English</a><a href="faq-it.html">Italiano</a><a href="faq-es.html">Español</a><a href="faq-ar.html">العربية</a><a href="faq-ja.html">日本語</a><a href="faq-zh.html" class="active" aria-current="page">中文</a></div>
+</nav>
+
+<main>
+<span class="kicker">常见问题</span>
+<h1>关于照明升降器的常见问题</h1>
+<p class="subtitle">从选型与安全控制，到安装与报价——Steve Lee 为您解答最常被问到的问题。</p>
+<section>
+<h2>如何选择升降器</h2>
+<div class="faq-item"><h3>什么是照明升降器？它是如何工作的？</h3><p>照明升降器固定在天花板上，用钢丝绳悬挂您的灯具。通过遥控操作——有线、无线，或两者并用——灯具可下降到地面进行清洁或更换灯泡，然后再升回天花板。无需梯子、脚手架或升降车。</p></div>
+<div class="faq-item"><h3>根据灯具重量和天花板高度，我需要哪一款型号？</h3><p>先从两个数字开始：灯具的总重量，以及下降距离——即灯具实际移动的距离。天花板高度（从天花板到地面）并不等同于下降距离：灯具通常会停在腰部高度左右以便维护，而且它可能紧贴天花板，也可能通过链条悬挂得更低。因此，真正重要的是移动距离。产品范围从适用于 1 kg 筒灯的 Mini 型开始，一直到 1 吨的吊灯升降器；配合吊杆（batten）方案，实际上已经完成过高达 3 吨的项目。请把您的重量和下降距离发给 Steve Lee，他会为您推荐合适的型号。</p></div>
+<div class="faq-item"><h3>它能承载多重？能下降多远？</h3><p>各型号的基本规格列在产品目录中。根据您所需的工作高度和负载重量，也可以定制供货——当然，并非所有要求都能实现。如果您提供现场所需的负载重量和工作高度，Steve Lee 会审核是否可行，并告知您结果。</p></div>
+<div class="faq-item"><h3>它能升降吊灯吗？</h3><p>可以。吊灯升降器是主要用途之一，应用场景从酒店宴会厅到清真寺和宴会大厅。吊灯可选用 PFI-100、PFI-200、PFI-300、PFI-500 和 PFI-1000。安装时有一点需要注意：如果使用机身支架，日后可以在现场打开顶盖——例如保修期后只需更换 PCB 或驱动部件时。如果改用吊环螺栓或支架安装，则无法在原位打开顶盖；必须把整机降到地面才能打开。选择安装方式时请考虑这一点。</p></div>
+<div class="faq-item"><h3>它能用于体育馆、工厂和仓库的高棚灯吗？</h3><p>可以。体育馆、工厂和仓库中的高棚灯是最常见的应用。在体育馆里，地面本身需要保护，如果升降设备无法进入，就必须搭建脚手架——费用高、耗时长，而且最重要的是危险。在工厂里，一旦设备和材料占满地面，照明维护就会变得越来越困难，然而为了生产效率，照度必须保持在最佳状态。没有升降器时，工厂不会只更换一盏坏掉的灯；它会等到几盏灯都坏了，再一次性全部维护，以节省维护成本。安装升降器后，即使只有一盏灯，也能立即在地面进行维护。</p></div>
+<div class="faq-item"><h3>单线升降器在下降时会旋转吗？</h3><p>会的，单线升降器在上升和下降时会旋转。对于圆形灯具，这没有影响。对于方形灯具，请使用双线升降器，或使用带多触点（multi-contact）功能的单线型号，该功能可使灯具回到原来的方向。多触点功能也推荐用于 CCTV 摄像机、扬声器和 DALI 调光，因为它既能传输电源，也能传输信号线。</p></div>
+<div class="faq-item"><h3>下降长度或承重能力可以增加吗？</h3><p>可以。这是客户最常提出的要求之一。每个型号都有标准规格，但也可以定制规格。升降器可根据您现场的工作高度和负载重量订制。详情请咨询 Steve Lee。</p></div>
+</section>
+<section>
+<h2>安全与控制</h2>
+<div class="faq-item"><h3>灯具升到顶部时，是什么防止它坠落？</h3><p>当灯具到达天花板时，safety locking device 会就位并承载负载，因此钢丝绳会变松弛，在停放状态下不受张力。钢丝绳只在移动时才承受张力。这是 REEL TECH 的核心安全设计。</p></div>
+<div class="faq-item"><h3>如果灯具碰到地面或障碍物，会发生什么？</h3><p>升降器会检测无负载和过载状态，并自动停止。如果移动被中断，它也会停止，从而保护灯具和下方的人员。</p></div>
+<div class="faq-item"><h3>一个遥控器能控制多台升降器吗？每台升降器都需要一个遥控器吗？</h3><p>不需要。一个遥控器可以操作现场的所有升降器，既可单独操作，也可分组操作。无线范围在 100 m 以内，因此通常每个现场一个遥控器就足够了。许多客户会保留两三个——例如管理人员一个、操作人员一个，再加一个备用。由于手持遥控器可能会丢失，一些现场还会在墙上安装固定的 Wireless Control Panel。</p></div>
+<div class="faq-item"><h3>遥控器、墙面面板还是有线开关？</h3><p>控制方式为 Remote Control Unit 和 Wireless Control Panel。REEL TECH 不提供有线面板，但希望使用有线控制的客户，可以将升降器的手动控制线延长到地面，并连接到自己在现场的开关或面板上，这样有线和无线控制就可以一起使用。</p></div>
+<div class="faq-item"><h3>遥控控制是如何工作的？有线还是无线？</h3><p>两者都可以。升降器可以通过无线遥控操作，也可以通过有线控制操作，或两者一起使用。如果客户只希望使用有线控制，甚至可以按要求拆除无线模块。</p></div>
+</section>
+<section>
+<h2>安装与报价</h2>
+<div class="faq-item"><h3>它能使用我们的电压吗（120V/60Hz、230V/50Hz）？</h3><p>可以。升降器可在 100V、220–240V 或 277V 下运行。下单时，只需告诉 Steve Lee 您所需的电压，设备就会按该电源规格供货。</p></div>
+<div class="faq-item"><h3>它只适用于新建建筑，还是也可以安装在现有场所？</h3><p>它也可以安装在现有场所，不只适用于新建工程。拆下现有灯具，将升降器安装在天花板上，然后把灯具连接在升降器下方。您现有的灯具通常可以保留并继续使用。</p></div>
+<div class="faq-item"><h3>它能用于户外或多尘场所吗？</h3><p>照明升降器基本上是室内产品。在户外，主要是带外壳的 CCTV 升降器。在室内，环境多尘时往往会安装外壳。Mini、Compact 和 Hook-up 型可配外壳；请先向 Steve Lee 咨询您的环境情况。</p></div>
+<div class="faq-item"><h3>报价需要哪些信息？</h3><p>请发送：1）项目详情，2）灯具或吊杆详情，3）下降高度（m），4）负载重量（kg），5）电源（V/Hz），6）数量，7）项目所在的城市和国家，8）其他信息，例如温度。有了这些信息，Steve Lee 就能推荐合适的型号并准备报价。</p></div>
+<div class="faq-item"><h3>最小订购量（MOQ）是多少？</h3><p>小批量也可以——没有很高的 MOQ。对于新客户，Steve Lee 会先请您提供基本的项目信息（灯具、重量、下降高度、电源、数量和地点），以便在报价前推荐合适的型号。</p></div>
+<div class="faq-item"><h3>交货条款是什么？</h3><p>FOB 是标准交货条款。如果客户希望，也可以安排 CIF、CFR 或 DAP。咨询时请告诉 Steve Lee 您的目的地和偏好的条款。</p></div>
+<div class="faq-item"><h3>REEL TECH 总部在哪里？产品在哪里制造？</h3><p>REEL TECH 总部位于韩国，所有产品均在韩国制造。在设有独家代理的国家，通过独家代理供货；对于没有独家代理的国家，REEL TECH 从韩国直接出口。</p></div>
+<div class="faq-item"><h3>如果升降器出现故障，会如何处理？</h3><p>基本上，会更换一台替换设备。如果发生故障，请拍摄症状的照片和视频，并发送给 Steve Lee。这对判断故障是否由用户操作错误引起，以及是否可以在现场处理，有很大帮助。</p></div>
+</section>
+<div class="cta"><p>还有问题吗？如果您的问题未在本常见问题中涵盖，请发邮件给 Steve Lee：<a href="mailto:steve@reeltech.co.kr">steve@reeltech.co.kr</a>。</p></div>
+</main>
+
+<footer>
+<p>Steve Lee · 海外销售经理 · REEL TECH CO., LTD. · <a href="mailto:steve@reeltech.co.kr">steve@reeltech.co.kr</a> · <a href="https://www.reeltech.co.kr/">www.reeltech.co.kr</a></p>
+<p>这是 Steve Lee 的个人页面，并非 REEL TECH 官方网站。</p>
+</footer>
+
+
+<!-- floating-contact:start -->
+<style>
+.fc-stack{position:fixed;right:14px;bottom:calc(14px + env(safe-area-inset-bottom));z-index:9999;display:flex;flex-direction:column;gap:8px;align-items:center}
+.fc-btn{width:44px;height:44px;border-radius:50%;display:flex;align-items:center;justify-content:center;text-decoration:none;box-shadow:0 4px 14px rgba(16,35,63,.25);border:1px solid rgba(16,35,63,.15);cursor:pointer;padding:0}
+.fc-btn svg{width:22px;height:22px;fill:currentColor;display:block}
+.fc-wa{background:#25d366;color:#fff}
+.fc-mail{background:#10233f;color:#fff}
+.fc-linkedin{background:#0a66c2;color:#fff}
+.fc-label{background:#10233f;color:#fff;font-size:12px;font-weight:700;line-height:1;padding:7px 10px;border-radius:999px;box-shadow:0 4px 14px rgba(16,35,63,.25);white-space:nowrap;position:relative}
+.fc-label::after{content:"";position:absolute;left:50%;bottom:-4px;width:8px;height:8px;background:#10233f;transform:translateX(-50%) rotate(45deg)}
+.fc-top{background:#fff;color:#10233f;opacity:0;pointer-events:none;transform:translateY(6px);transition:opacity .25s,transform .25s}
+.fc-top.fc-show{opacity:1;pointer-events:auto;transform:none}
+@media(max-width:640px){.fc-stack{right:10px;bottom:calc(10px + env(safe-area-inset-bottom))}.fc-btn{width:40px;height:40px}.fc-btn svg{width:20px;height:20px}}
+</style>
+<div class="fc-stack" aria-label="快捷联系">
+<div class="fc-label">联系我们</div>
+<a class="fc-btn fc-wa" href="https://wa.me/821040171117" target="_blank" rel="noopener" aria-label="通过 WhatsApp 聊天" title="WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.3z"/></svg></a>
+<a class="fc-btn fc-mail" href="mailto:steve@reeltech.co.kr" aria-label="发送邮件至 steve@reeltech.co.kr" title="steve@reeltech.co.kr"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5zm10 7.4L4.2 6h15.6L12 12.4zM4 8.1V18h16V8.1l-8 6.6-8-6.6z"/></svg></a>
+<a class="fc-btn fc-linkedin" href="https://www.linkedin.com/in/vitabin5/" target="_blank" rel="noopener" aria-label="Steve Lee 的 LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg></a>
+<button class="fc-btn fc-top" id="fcTop" type="button" aria-label="返回顶部" title="顶部"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5l7 7-1.4 1.4L13 8.8V20h-2V8.8l-4.6 4.6L5 12l7-7z"/></svg></button>
+</div>
+<script>
+(function(){var b=document.getElementById('fcTop');function t(){b.classList.toggle('fc-show',window.scrollY>400);}window.addEventListener('scroll',t,{passive:true});t();b.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});})();
+</script>
+<!-- floating-contact:end -->
+</body></html>
