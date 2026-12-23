@@ -1,0 +1,27 @@
+# Steve Lee — REEL TECH Lighting Lifter
+
+> Personal page of Steve Lee, Overseas Sales Manager at REEL TECH CO., LTD. (Korea). REEL TECH makes lighting lifters (remote light lowering systems) that lower high-ceiling light fixtures to the floor for safe maintenance without ladders or scaffolding. This is Steve Lee's personal page, not the official REEL TECH homepage (https://www.reeltech.co.kr/).
+
+## Key facts
+- Lighting lifters from 1 kg down lights to 1,000 kg chandeliers; batten projects up to 3 tons have been carried out.
+- Core safety design: a safety locking device seats and carries the load at the ceiling, so the wire rope is slack while parked and only under tension while moving.
+- Control: wired, wireless, or both; one remote can operate all lifters at a site.
+- Customised specifications are possible according to site working height and loading weight.
+- Contact: steve@reeltech.co.kr
+
+## Pages
+- [Home](https://reeltechstevelee.github.io/): Overview, applications, models from 1kg to 1,000kg, origin story and inquiry form.
+- [FAQ](https://reeltechstevelee.github.io/faq.html): 20 frequently asked questions on choosing, safety, control, installation and quotation.
+- [Models](https://reeltechstevelee.github.io/#models): Representative models CSI-12, HSI-18, PDI-50, PFI-85, PFI-300, PFI-500.
+- [Articles](https://reeltechstevelee.github.io/articles.html): Articles on high-ceiling lighting maintenance; latest article shown in full.
+- [Article 1](https://reeltechstevelee.github.io/article-01.html): Why Every High Ceiling Needs a Lighting Lifter.
+- [Technical](https://reeltechstevelee.github.io/technical.html): Lowering distance formula, Safety Technics / Locking Device, control devices, installation examples and brackets.
+- [Caution](https://reeltechstevelee.github.io/caution.html): Safety cautions for installation and use.
+- [Reference](https://reeltechstevelee.github.io/photos.html): 420 project reference photos in 17 categories.
+- [Downloads](https://reeltechstevelee.github.io/downloads.html): Full catalogue, company profile, data sheets by product type, manual and SlideShare library.
+- [News](https://reeltechstevelee.github.io/news.html): Exhibitions and external media coverage.
+- [Videos](https://reeltechstevelee.github.io/videos.html): Webinar videos.
+- [Contact](https://reeltechstevelee.github.io/contact.html): Email, WhatsApp and inquiry form.
+
+## Languages
+English, Italian (https://reeltechstevelee.github.io/it.html), Spanish (https://reeltechstevelee.github.io/es.html), Arabic (https://reeltechstevelee.github.io/ar.html), Japanese (https://reeltechstevelee.github.io/ja.html), Chinese (https://reeltechstevelee.github.io/zh.html). Each page type is available in all six languages.
