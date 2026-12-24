@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="hi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>तकनीकी — Steve Lee · REEL TECH लाइटिंग लिफ्टर</title>
+<meta name="description" content="REEL TECH लाइटिंग लिफ्टरों के लिए तकनीकी जानकारी — कुल ऊँचाई, कार्य ऊँचाई और सस्पेंशन दूरी से नीचे उतारने की दूरी की गणना कैसे करें">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&amp;family=Inter:wght@400;600;800&amp;display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&amp;family=Inter:wght@400;600;800&amp;display=swap" rel="stylesheet"></noscript>
+<style>
+*{margin:0;box-sizing:border-box}
+body{font-family:Inter,Arial,sans-serif;color:#16233a;line-height:1.75;background:#fff;font-size:19px}
+nav{position:sticky;top:0;z-index:10;background:#10233f;color:#fff;padding:14px 6vw}
+.navrow{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.logo{font-weight:800;letter-spacing:.04em}.logo a{color:#fff;text-decoration:none}
+.menu{display:flex;flex-wrap:wrap;gap:4px 18px}.menu a{color:#d7dee8;text-decoration:none;font-size:15px;font-weight:600}
+.menu a:hover{color:#ffd34d}.menu a.active{color:#ffd34d;border-bottom:3px solid #ffd34d;padding-bottom:2px}
+.langs{display:flex;flex-wrap:wrap;gap:4px 0;margin-top:8px}.langs a{color:#aebdd2;text-decoration:none;margin-right:14px;font-size:13.5px}
+.langs a:hover{color:#ffd34d}.langs a.active{color:#fff;font-weight:800;border-bottom:3px solid #ffd34d;padding-bottom:2px}
+main{max-width:1100px;margin:0 auto;padding:56px 6vw 72px}
+.kicker{display:inline-block;background:#10233f;color:#ffd34d;padding:6px 16px;border-radius:999px;letter-spacing:.16em;text-transform:uppercase;font-size:14px;font-weight:900}
+h1{font-size:clamp(32px,5vw,52px);line-height:1.12;color:#10233f;margin:20px 0 12px}
+.subtitle{font-family:Caveat,cursive;font-size:clamp(24px,3vw,32px);color:#e0a800;line-height:1.4;margin-bottom:20px}
+.intro{color:#243a57;max-width:820px;margin-bottom:36px}
+section{margin-bottom:48px;scroll-margin-top:110px}
+section h2{font-size:clamp(24px,3.4vw,34px);color:#10233f;margin-bottom:8px}
+section .note{color:#46586f;font-size:16px;margin-bottom:22px}
+.diagram{background:#fff;border:1px solid #e1e9f2;border-top:5px solid #ffd34d;border-radius:14px;overflow:hidden;box-shadow:0 8px 22px rgba(16,35,63,.08);margin-bottom:28px}
+.diagram img{width:100%;height:auto;display:block}
+.diagram figcaption{padding:10px 14px;font-size:14px;font-weight:600;color:#243a57;background:linear-gradient(180deg,#fff,#f2f7fd)}
+.defs{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-bottom:28px}
+.def{background:#f2f7fd;border:1px solid #e1e9f2;border-radius:14px;padding:20px 22px}
+.def h3{font-size:18px;color:#10233f;margin-bottom:6px}
+.def p{color:#243a57;font-size:16.5px}
+.formula{background:#10233f;color:#fff;border-radius:16px;padding:28px;margin-bottom:28px}
+.formula .label{color:#ffd34d;font-size:14px;font-weight:900;letter-spacing:.14em;text-transform:uppercase;margin-bottom:8px}
+.formula .eq{font-size:clamp(20px,3.2vw,30px);font-weight:800;line-height:1.4}
+.formula .example{color:#d7dee8;margin-top:14px;font-size:17px}
+.formula .example strong{color:#ffd34d}
+.brackets{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px;margin-bottom:24px}
+.bracket{background:#f2f7fd;border:1px solid #e1e9f2;border-radius:14px;overflow:hidden}
+.bracket img{width:100%;height:auto;display:block;background:#fff}
+.bracket figcaption{padding:12px 16px}
+.bracket h3{font-size:17px;color:#10233f;margin-bottom:4px}
+.bracket p{color:#243a57;font-size:15px;line-height:1.55}
+.install-types{display:grid;gap:22px;margin-bottom:36px}
+.install-type{background:#f2f7fd;border:1px solid #e1e9f2;border-radius:14px;overflow:hidden}
+.install-type img{width:100%;height:auto;display:block;background:#fff}
+.install-type figcaption{padding:14px 18px}
+.install-type h3{font-size:19px;color:#10233f}
+.install-type p{color:#46586f;font-size:15px}
+.subhead{font-size:22px;color:#10233f;margin:8px 0 16px}
+.disclaimer{background:#fff8e1;border:1px solid #f0d98c;border-radius:14px;padding:20px 24px;color:#243a57;font-size:16.5px}
+.safety{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.safety-card{background:#f2f7fd;border:1px solid #e1e9f2;border-radius:14px;overflow:hidden}
+.safety-card img{width:100%;height:auto;display:block;background:#fff}
+.safety-card figcaption{padding:14px 18px}
+.safety-card h3{font-size:17px;color:#10233f;margin-bottom:4px}
+.safety-card p{color:#243a57;font-size:15px;line-height:1.55}
+.safety-card.core{grid-column:span 2;background:#10233f;border-color:#10233f}
+.safety-card.core figcaption{padding:20px 24px}
+.safety-card.core h3{color:#ffd34d;font-size:22px}
+.safety-card.core p{color:#eef3fa;font-size:17px}
+@media(max-width:640px){.safety-card.core{grid-column:span 1}}
+.control{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.control-card{background:#f2f7fd;border:1px solid #e1e9f2;border-radius:14px;overflow:hidden}
+.control-card img{width:100%;height:260px;object-fit:contain;display:block;background:#fff;padding:14px}
+.control-card figcaption{padding:16px 18px}
+.control-card h3{font-size:18px;color:#10233f;margin-bottom:6px}
+.control-card p{color:#243a57;font-size:15.5px;line-height:1.6}
+.cta{margin-top:44px;padding:28px;background:#10233f;border-radius:16px;color:#fff}
+.cta p{color:#d7dee8;margin-bottom:14px}.cta a{color:#ffd34d;font-weight:700}
+footer{background:#fff;color:#46586f;padding:36px 6vw;font-size:14.5px;border-top:1px solid #e1e9f2}
+footer a{color:#0d5cab}
+@media(max-width:820px){body{font-size:17.5px}.menu{gap:4px 12px}}
+</style><style>/* nav-visibility-v1 */
+nav{position:sticky!important;top:0;left:auto;right:auto;z-index:1000;background:rgba(255,255,255,.97)!important;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:0 2px 16px rgba(16,35,63,.20);color:#10233f!important;padding:12px 6vw!important;display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center;justify-content:space-between}
+.navrow{flex:1 1 100%}
+.logo,.logo a{color:#10233f!important;font-size:16px;font-weight:800}
+.menu{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center}
+.menu a{color:#10233f!important;font-size:16px;font-weight:750;text-decoration:none;padding:4px 2px;border-bottom:3px solid transparent}
+.menu a:hover{color:#10233f!important;border-bottom-color:#ffd34d}
+.menu a.active{color:#10233f!important;border-bottom:3px solid #ffd34d}
+.langs{display:flex;flex-wrap:wrap;gap:4px 0;align-items:center}
+.langs a{color:#243a57!important;font-size:14px;font-weight:600;text-decoration:none}
+.langs a:hover{color:#8a6400!important}
+.langs a.active{color:#10233f!important;font-weight:800;border-bottom:3px solid #ffd34d}
+.hero{padding-top:56px!important;min-height:calc(100vh - 64px)}
+[id]{scroll-margin-top:120px}
+@media(max-width:820px){nav{padding:10px 4vw!important;gap:6px 14px}.menu{gap:4px 14px}.menu a{font-size:15px}.langs a{font-size:13px}.hero{padding-top:40px!important}[id]{scroll-margin-top:170px}}
+</style><style>/* image-alignment-v1 */
+.safety,.control,.brackets{align-items:stretch}
+.safety-card,.control-card,.bracket,.install-type{display:flex;flex-direction:column;height:100%}
+.safety-card img{width:100%;aspect-ratio:345/316;height:auto;object-fit:contain;background:#fff}
+.safety-card.core img{aspect-ratio:690/316;object-fit:contain}
+.control-card img{width:100%;height:260px;object-fit:contain;background:#fff}
+.bracket img{width:100%;aspect-ratio:1/1;height:auto;object-fit:contain;background:#fff;padding:10px}
+.install-type img{width:100%;aspect-ratio:2144/814;height:auto;object-fit:contain;background:#fff}
+.safety-card figcaption,.control-card figcaption,.bracket figcaption,.install-type figcaption{flex:1}
+.bracket figcaption{display:flex;align-items:flex-start}
+.diagram img{max-height:720px;object-fit:contain;margin:0 auto;background:#fff}
+@media(max-width:640px){.safety,.control,.brackets,.defs{grid-template-columns:1fr}.safety-card.core{grid-column:span 1}.safety-card.core img{aspect-ratio:345/316}.control-card img{height:230px}}
+</style><style>.menu a[href$="contact.html"],.menu a[href*="contact-"]{background:#f5b301;color:#0a2540!important;font-weight:800;padding:6px 14px;border-radius:999px}.menu a[href$="contact.html"]:hover{background:#ffcf3f}</style><!-- seo-geo:start --><link rel="canonical" href="https://reeltechstevelee.github.io/technical-hi.html"><link rel="alternate" hreflang="en" href="https://reeltechstevelee.github.io/technical.html"><link rel="alternate" hreflang="it" href="https://reeltechstevelee.github.io/technical-it.html"><link rel="alternate" hreflang="es" href="https://reeltechstevelee.github.io/technical-es.html"><link rel="alternate" hreflang="ar" href="https://reeltechstevelee.github.io/technical-ar.html"><link rel="alternate" hreflang="ja" href="https://reeltechstevelee.github.io/technical-ja.html"><link rel="alternate" hreflang="zh" href="https://reeltechstevelee.github.io/technical-zh.html"><link rel="alternate" hreflang="de" href="https://reeltechstevelee.github.io/technical-de.html"><link rel="alternate" hreflang="fr" href="https://reeltechstevelee.github.io/technical-fr.html"><link rel="alternate" hreflang="sk" href="https://reeltechstevelee.github.io/technical-sk.html"><link rel="alternate" hreflang="hu" href="https://reeltechstevelee.github.io/technical-hu.html"><link rel="alternate" hreflang="cs" href="https://reeltechstevelee.github.io/technical-cs.html"><link rel="alternate" hreflang="hr" href="https://reeltechstevelee.github.io/technical-hr.html"><link rel="alternate" hreflang="pl" href="https://reeltechstevelee.github.io/technical-pl.html"><link rel="alternate" hreflang="pt" href="https://reeltechstevelee.github.io/technical-pt.html"><link rel="alternate" hreflang="nl" href="https://reeltechstevelee.github.io/technical-nl.html"><link rel="alternate" hreflang="da" href="https://reeltechstevelee.github.io/technical-da.html"><link rel="alternate" hreflang="vi" href="https://reeltechstevelee.github.io/technical-vi.html"><link rel="alternate" hreflang="ms" href="https://reeltechstevelee.github.io/technical-ms.html"><link rel="alternate" hreflang="hi" href="https://reeltechstevelee.github.io/technical-hi.html"><link rel="alternate" hreflang="tr" href="https://reeltechstevelee.github.io/technical-tr.html"><link rel="alternate" hreflang="x-default" href="https://reeltechstevelee.github.io/technical.html"><meta property="og:type" content="website"><meta property="og:title" content="तकनीकी — Steve Lee · REEL TECH लाइटिंग लिफ्टर"><meta property="og:description" content="REEL TECH लाइटिंग लिफ्टरों के लिए तकनीकी जानकारी — कुल ऊँचाई, कार्य ऊँचाई और सस्पेंशन दूरी से नीचे उतारने की दूरी की गणना कैसे करें"><meta property="og:url" content="https://reeltechstevelee.github.io/technical-hi.html"><meta property="og:image" content="https://reeltechstevelee.github.io/og-thumbnail.jpg"><meta property="og:image:width" content="1400"><meta property="og:image:height" content="750"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="तकनीकी — Steve Lee · REEL TECH लाइटिंग लिफ्टर"><meta name="twitter:description" content="REEL TECH लाइटिंग लिफ्टरों के लिए तकनीकी जानकारी — कुल ऊँचाई, कार्य ऊँचाई और सस्पेंशन दूरी से नीचे उतारने की दूरी की गणना कैसे करें"><meta name="twitter:image" content="https://reeltechstevelee.github.io/og-thumbnail.jpg"><!-- seo-geo:end --><!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-J4M040M4T9"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-J4M040M4T9');
+</script>
+<style>img{height:auto}.navrow{align-items:center;gap:8px 18px}.langs{margin-inline-start:auto;flex:none}.langs select{font:inherit;font-size:14px;font-weight:700;color:#10233f;background:#fff;border:1px solid #d7e1ec;border-radius:999px;padding:6px 30px 6px 12px;cursor:pointer}</style></head><body>
+
+<nav>
+<div class="navrow">
+<div class="logo"><a href="hi.html">Steve Lee · REEL TECH</a></div>
+<div class="menu">
+<a href="hi.html">होम</a><a href="hi.html">मॉडल</a><a href="articles-hi.html">लेख</a><a href="news-hi.html">समाचार</a><a href="videos-hi.html">वीडियो</a><a href="photos-hi.html">संदर्भ</a><a href="technical-hi.html" class="active" aria-current="page">तकनीकी</a><a href="caution-hi.html">सावधानी</a><a href="downloads-hi.html">डाउनलोड</a><a href="faq-hi.html">FAQ</a><a href="contact-hi.html">संपर्क</a>
+</div>
+<div class="langs"><select aria-label="भाषा" onchange="if(this.value)location.href=this.value"><option value="technical.html">English</option><option value="technical-it.html">Italiano</option><option value="technical-es.html">Español</option><option value="technical-ar.html">العربية</option><option value="technical-ja.html">日本語</option><option value="technical-zh.html">中文</option><option value="technical-de.html">Deutsch</option><option value="technical-fr.html">Français</option><option value="technical-sk.html">Slovenčina</option><option value="technical-hu.html">Magyar</option><option value="technical-cs.html">Čeština</option><option value="technical-hr.html">Hrvatski</option><option value="technical-pl.html">Polski</option><option value="technical-pt.html">Português</option><option value="technical-nl.html">Nederlands</option><option value="technical-da.html">Dansk</option><option value="technical-vi.html">Tiếng Việt</option><option value="technical-ms.html">Bahasa Melayu</option><option value="technical-hi.html" selected>हिन्दी</option><option value="technical-tr.html">Türkçe</option></select></div></div>
+</nav>
+
+<main>
+<span class="kicker">तकनीकी</span>
+<h1>तकनीकी</h1>
+<p class="subtitle">सुरक्षित, आसान स्थापना के पीछे की संख्याएँ।</p>
+<p class="intro">REEL TECH लाइटिंग लिफ्टर स्थापना की योजना बनाने के लिए व्यावहारिक तकनीकी जानकारी — उस एक माप से शुरू करके जिसकी हर प्रोजेक्ट को ज़रूरत होती है: लाइट को कितनी दूर नीचे आना है।</p>
+
+<section id="lowering-distance">
+<h2>नीचे उतारने की दूरी की गणना कैसे करें</h2>
+<p class="note">नीचे उतारने की दूरी केवल छत की ऊँचाई नहीं है। तीन माप इसे तय करते हैं।</p>
+
+<figure class="diagram">
+<a href="technical/lowering-distance-diagram.png"><img src="technical/lowering-distance-diagram.png" alt="REEL TECH लाइटिंग लिफ्टर के लिए कुल ऊँचाई, कार्य ऊँचाई, सस्पेंशन दूरी और नीचे उतारने की दूरी दिखाने वाला आरेख" width="1164" height="800"></a>
+<figcaption>नीचे उतारने की दूरी का आरेख — बड़ा देखने के लिए टैप करें।</figcaption>
+</figure>
+
+<div class="defs">
+<div class="def">
+<h3>(1) कुल ऊँचाई</h3>
+<p>पूरी ऊँचाई <strong>छत से फ़र्श तक</strong> स्थापना बिंदु पर।</p>
+</div>
+<div class="def">
+<h3>(2) कार्य ऊँचाई</h3>
+<p>ऊँचाई <strong>फ़र्श से नीचे उतारी गई लाइट तक</strong> — वह आरामदायक ऊँचाई जिस पर आपकी टीम फ़र्श पर खड़े होकर उसे साफ़, मरम्मत या बदल सकेगी।</p>
+</div>
+<div class="def">
+<h3>(4) सस्पेंशन दूरी</h3>
+<p>दूरी <strong>छत से स्थापित लाइट तक</strong> उसकी सामान्य, उठी हुई स्थिति में — फिक्स्चर के ऊपर किसी भी चेन, रॉड या ब्रैकेट सहित।</p>
+</div>
+</div>
+
+<div class="formula">
+<p class="label">सूत्र</p>
+<p class="eq">नीचे उतारने की दूरी (3)<br>= कुल ऊँचाई (1) − कार्य ऊँचाई (2) − सस्पेंशन दूरी (4)</p>
+<p class="example"><strong>उदाहरण:</strong> यदि कुल ऊँचाई 12 m है, कार्य ऊँचाई 1.5 m है और सस्पेंशन दूरी 0.5 m है, तो नीचे उतारने की दूरी 12 − 1.5 − 0.5 = <strong>10 m</strong>.</p>
+</div>
+
+<p>जब आप उद्धरण माँगें, तो कृपया अपने स्थल के लिए ये मान बताएँ — <strong>(1) कुल ऊँचाई, (2) कार्य ऊँचाई और (4) सस्पेंशन दूरी</strong>, सभी मीटर में — फिक्स्चर प्रकार और वज़न के साथ। इनके साथ, हम सटीक नीचे उतारने की दूरी की गणना कर सकते हैं और आपके प्रोजेक्ट के लिए सही लिफ्टर मॉडल की सिफ़ारिश कर सकते हैं।</p>
+</section>
+
+<section id="safety-technics">
+<h2>Safety Technics — REEL TECH लिफ्टर सुरक्षित क्यों है</h2>
+<p class="note">आठ सुरक्षा फ़ंक्शन, मूल से शुरू करके: Locking Device।</p>
+
+<div class="safety">
+<figure class="safety-card core"><img src="technical/safety-locking-device.jpg" alt="REEL TECH लॉकिंग डिवाइस: बैठा हुआ लॉकिंग तंत्र जो तार के बजाय भार उठाता है" loading="lazy" width="345" height="316"><figcaption><h3>1. Locking Device (मूल)</h3><p>जब लाइट उठी और बैठी होती है, तो लॉकिंग डिवाइस भार उठाता है — तार नहीं। तार केवल चलते समय तनाव में होता है। यह दोहरी सुरक्षा लाइट को गिरने से रोकती है।</p></figcaption></figure>
+<figure class="safety-card"><img src="technical/safety-electric-contacts.jpg" alt="REEL TECH लिफ्टर के गोल विद्युत संपर्क" loading="lazy" width="345" height="316"><figcaption><h3>2. विद्युत संपर्क</h3><p>स्थिर धारा प्रवाह के लिए चौड़े, व्यक्तिगत रूप से स्प्रिंग वाले संपर्क।</p></figcaption></figure>
+<figure class="safety-card"><img src="technical/safety-no-load.jpg" alt="नो-लोड पहचान आरेख: जब लाइट फ़र्श पर पहुँचती है तो लिफ्टर रुक जाता है" loading="lazy" width="345" height="316"><figcaption><h3>3. नो-लोड पहचान</h3><p>यदि लाइट फ़र्श या किसी बाधा को छू ले तो स्वचालित रूप से रुक जाता है।</p></figcaption></figure>
+<figure class="safety-card"><img src="technical/safety-over-load.jpg" alt="ओवरलोड पहचान आरेख: जब लाइट किसी बाधा पर अटक जाती है तो लिफ्टर रुक जाता है" loading="lazy" width="345" height="316"><figcaption><h3>4. ओवरलोड पहचान</h3><p>यदि लाइट किसी चीज़ पर अटक जाए तो स्वचालित रूप से रुक जाता है।</p></figcaption></figure>
+<figure class="safety-card"><img src="technical/safety-auto-stop.jpg" alt="ऑटो स्टॉप आरेख: निर्धारित नीचे उतारने की ऊँचाई पर रुकती लाइटें" loading="lazy" width="345" height="316"><figcaption><h3>5. ऑटो स्टॉप</h3><p>नीचे उतारने की ऊँचाई एक बार निर्धारित करें; यह हर बार वहाँ रुकता है।</p></figcaption></figure>
+<figure class="safety-card"><img src="technical/safety-no-spark.jpg" alt="लिफ्टर संपर्कों पर नो-स्पार्क बिजली काटने की प्रणाली" loading="lazy" width="345" height="316"><figcaption><h3>6. कोई चिंगारी नहीं</h3><p>संपर्कों पर बिजली काट दी जाती है, इसलिए जलते हुए नीचे उतारने पर भी कोई चिंगारी नहीं होती।</p></figcaption></figure>
+<figure class="safety-card"><img src="technical/safety-overheat.jpg" alt="अत्यधिक गर्मी पहचान आरेख: यदि मोटर अत्यधिक गर्म हो जाए तो लिफ्टर रुक जाता है" loading="lazy" width="345" height="316"><figcaption><h3>7. अत्यधिक गर्मी पहचान</h3><p>मोटर तापमान की निगरानी की जाती है और अत्यधिक गर्म होने पर रुक जाता है।</p></figcaption></figure>
+<figure class="safety-card"><img src="technical/safety-ascend-stop.jpg" alt="चढ़ाई स्टॉप पहचान आरेख: पूरी तरह बैठने पर लिफ्टर रुक जाता है" loading="lazy" width="345" height="316"><figcaption><h3>8. चढ़ाई स्टॉप पहचान</h3><p>पूरी तरह बैठने पर स्वचालित रूप से रुक जाता है।</p></figcaption></figure>
+</div>
+</section>
+
+<section id="control-device">
+<h2>नियंत्रण डिवाइस — हर लाइट को फ़र्श से संचालित करें</h2>
+<p class="note">वह नियंत्रण विधि चुनें जो आपके स्थल के लिए उपयुक्त हो: हाथ में पकड़ा जाने वाला रिमोट, दीवार पर लगा वायरलेस पैनल, या आपका अपना वायर्ड स्विच या पैनल।</p>
+
+<div class="control">
+<figure class="control-card"><img src="technical/control-remote-control-unit.jpg" alt="REEL TECH Remote Control Unit (RCU) हाथ में पकड़ा जाने वाला नियंत्रक" loading="lazy" width="248" height="288"><figcaption><h3>1. Remote Control Unit (RCU)</h3><p>व्यक्तिगत, समूह और सभी नियंत्रण — लाइट ON/OFF, ऊपर/नीचे, और नीचे उतारने की ऊँचाई निर्धारित करें।</p></figcaption></figure>
+<figure class="control-card"><img src="technical/control-wireless-control-panel.jpg" alt="दीवार पर लगाने के लिए REEL TECH Wireless Control Panel" loading="lazy" width="323" height="322"><figcaption><h3>2. Wireless Control Panel</h3><p>दीवार पर लगा, RCU के समान फ़ंक्शनों के साथ — और इसे खोने का कोई जोखिम नहीं।</p></figcaption></figure>
+<figure class="control-card"><img src="technical/control-wired-connection.jpg" alt="लिफ्टर मैनुअल तार को स्थल स्विच या पैनल से जुड़ा दिखाने वाला आरेख" loading="lazy" width="695" height="298"><figcaption><h3>3. वायर्ड कनेक्शन</h3><p>REEL TECH वायर्ड नियंत्रण पैनल प्रदान नहीं करता। स्थल पर, लिफ्टर से मैनुअल तार को अपने स्विच या पैनल से जोड़ें — वायर्ड और वायरलेस नियंत्रण एक साथ उपयोग किए जा सकते हैं।</p></figcaption></figure>
+</div>
+</section>
+
+<section id="compact-parts">
+<h2>REEL TECH लिफ्टर के अंदर — Compact प्रकार</h2>
+<p class="note">एक प्रतिनिधि उदाहरण: Compact प्रकार (CSI-12 / CDI-15) प्रत्येक भाग के नाम के साथ — ऊपरी कवर, लॉकिंग डिवाइस, गोल विद्युत संपर्क, सस्पेंशन तार और मानक निचला कवर। आरेख को बड़ा देखने के लिए टैप करें।</p>
+<figure class="diagram">
+<a href="technical/compact-parts-diagram.jpg"><img src="technical/compact-parts-diagram.jpg" alt="ऊपरी कवर, लॉकिंग डिवाइस, गोल विद्युत संपर्क, सस्पेंशन तार और निचले कवर का नाम देने वाला Compact प्रकार REEL TECH लिफ्टर भाग आरेख" loading="lazy" width="2196" height="2175"></a>
+<figcaption>Compact प्रकार (CSI-12 / CDI-15) — उत्पाद भाग आरेख।</figcaption>
+</figure>
+</section>
+
+<section id="installation-brackets">
+<h2>उत्पाद प्रकार के अनुसार स्थापना उदाहरण</h2>
+<p class="note">हर छत अलग है। यह देखने के लिए नीचे अपना लिफ्टर प्रकार खोजें कि यह प्रत्येक छत संरचना के नीचे कैसे बैठ सकता है — कंक्रीट, H-बीम, पाइप, पैनल और अधिक।</p>
+
+<div class="install-types">
+<figure class="install-type"><a href="technical/install-type-mini.jpg"><img src="technical/install-type-mini.jpg" alt="REEL TECH लिफ्टरों के लिए Mini प्रकार स्थापना उदाहरण आरेख" loading="lazy" width="2144" height="814"></a><figcaption><h3>Mini प्रकार</h3><p>कंक्रीट छत, होम ब्रैकेट, 6/8-इंच डाउनलाइट, रिसेस्ड माउंटिंग और होम स्थापना उदाहरण। आरेख को बड़ा देखने के लिए टैप करें।</p></figcaption></figure>
+<figure class="install-type"><a href="technical/install-type-compact.jpg"><img src="technical/install-type-compact.jpg" alt="REEL TECH लिफ्टरों के लिए Compact प्रकार स्थापना उदाहरण आरेख" loading="lazy" width="2144" height="814"></a><figcaption><h3>Compact प्रकार</h3><p>आयताकार पाइप, कंक्रीट छत, संरचना, H-बीम, पाइप और रेसवे स्थापना उदाहरण। आरेख को बड़ा देखने के लिए टैप करें।</p></figcaption></figure>
+<figure class="install-type"><a href="technical/install-type-hook-up.jpg"><img src="technical/install-type-hook-up.jpg" alt="REEL TECH लिफ्टरों के लिए Hook-up प्रकार स्थापना उदाहरण आरेख" loading="lazy" width="2144" height="851"></a><figcaption><h3>Hook-up प्रकार</h3><p>कंक्रीट छत, पाइप, H-बीम, C-क्लैंप, आयताकार क्लैंप और वायु-परिसंचरण-पंखा स्थापना उदाहरण। आरेख को बड़ा देखने के लिए टैप करें।</p></figcaption></figure>
+<figure class="install-type"><a href="technical/install-type-heavy-duty.jpg"><img src="technical/install-type-heavy-duty.jpg" alt="REEL TECH लिफ्टरों के लिए Heavy Duty प्रकार स्थापना उदाहरण आरेख" loading="lazy" width="2144" height="814"></a><figcaption><h3>Heavy Duty प्रकार</h3><p>C-क्लैंप, H-बीम, पाइप, कंक्रीट छत, आर्च पैनल और आई-बोल्ट स्थापना उदाहरण। आरेख को बड़ा देखने के लिए टैप करें।</p></figcaption></figure>
+<figure class="install-type"><a href="technical/install-type-super-heavy-duty.jpg"><img src="technical/install-type-super-heavy-duty.jpg" alt="REEL TECH लिफ्टरों के लिए Super Heavy Duty प्रकार स्थापना उदाहरण आरेख" loading="lazy" width="2144" height="851"></a><figcaption><h3>Super Heavy Duty प्रकार</h3><p>कंक्रीट छत, रिसेस्ड माउंटिंग, शैकल और H-बीम स्थापना उदाहरण। आरेख को बड़ा देखने के लिए टैप करें।</p></figcaption></figure>
+<figure class="install-type"><a href="technical/install-type-cctv.jpg"><img src="technical/install-type-cctv.jpg" alt="REEL TECH लिफ्टरों के लिए CCTV प्रकार स्थापना उदाहरण आरेख" loading="lazy" width="1143" height="712"></a><figcaption><h3>CCTV प्रकार</h3><p>प्लेट-प्रकार और डोम-प्रकार CCTV स्थापना उदाहरण। आरेख को बड़ा देखने के लिए टैप करें।</p></figcaption></figure>
+<figure class="install-type"><a href="technical/install-type-led.jpg"><img src="technical/install-type-led.jpg" alt="REEL TECH लिफ्टरों के लिए LED लाइटिंग स्थापना उदाहरण आरेख" loading="lazy" width="2144" height="814"></a><figcaption><h3>LED लाइटिंग</h3><p>दीवार पर लगे, मानक, रिसेस्ड, आर्च पैनल, पाइप और H-बीम स्थापना उदाहरण। आरेख को बड़ा देखने के लिए टैप करें।</p></figcaption></figure>
+</div>
+
+<h3 class="subhead">छत संरचना के अनुसार स्थापना ब्रैकेट</h3>
+<p class="note">ब्रैकेट आपकी छत संरचना से मेल खाने के लिए चुना जाता है। ये आरेख दिखाते हैं कि लिफ्टर प्रत्येक के नीचे कैसे बैठता है।</p>
+
+<div class="brackets">
+<figure class="bracket"><img src="technical/install-smb.jpg" alt="स्थापना आरेख: SMB ब्रैकेट के साथ कंक्रीट छत के नीचे लगा लिफ्टर" loading="lazy" width="382" height="340"><figcaption><h3>कंक्रीट छत — SMB</h3></figcaption></figure>
+<figure class="bracket"><img src="technical/install-fab.jpg" alt="स्थापना आरेख: FAB फ्लैट एंगल ब्रैकेटों के साथ कंक्रीट छत के नीचे लिफ्टर" loading="lazy" width="344" height="340"><figcaption><h3>कंक्रीट छत — FAB</h3></figcaption></figure>
+<figure class="bracket"><img src="technical/install-rmp.jpg" alt="स्थापना आरेख: RMP के साथ कंक्रीट छत के नीचे लटका लिफ्टर" loading="lazy" width="382" height="340"><figcaption><h3>कंक्रीट छत — RMP</h3></figcaption></figure>
+<figure class="bracket"><img src="technical/install-hmb.jpg" alt="स्थापना आरेख: HMB के साथ H-बीम के नीचे लगा लिफ्टर" loading="lazy" width="280" height="340"><figcaption><h3>H-बीम — HMB</h3></figcaption></figure>
+<figure class="bracket"><img src="technical/install-hhb.jpg" alt="स्थापना आरेख: HHB क्लैंप ब्रैकेट के साथ H-बीम से लटका लिफ्टर" loading="lazy" width="294" height="376"><figcaption><h3>H-बीम — HHB</h3></figcaption></figure>
+<figure class="bracket"><img src="technical/install-hab.jpg" alt="स्थापना आरेख: HAB एंगल ब्रैकेट के साथ ढलान वाले H-बीम के नीचे लिफ्टर" loading="lazy" width="331" height="376"><figcaption><h3>ढलान वाला H-बीम — HAB</h3></figcaption></figure>
+<figure class="bracket"><img src="technical/install-pmb.jpg" alt="स्थापना आरेख: PMB U-बोल्ट ब्रैकेट के साथ गोल पाइप से लटका लिफ्टर" loading="lazy" width="294" height="376"><figcaption><h3>पाइप — PMB</h3></figcaption></figure>
+<figure class="bracket"><img src="technical/install-apb.jpg" alt="स्थापना आरेख: APB के साथ आर्च पैनल छत के नीचे लिफ्टर" loading="lazy" width="421" height="376"><figcaption><h3>आर्च पैनल — APB</h3></figcaption></figure>
+</div>
+
+<p class="disclaimer">स्थापना ग्राहक की ज़िम्मेदारी है; ये उदाहरण विचार संदर्भ के लिए हैं। अपनी छत संरचना के लिए अंतिम विधि Steve Lee के साथ पुष्टि करें।</p>
+</section>
+
+<section id="data-sheets">
+<!-- data-sheets:start -->
+<div class="data-sheets" style="margin:28px 0"><h2 style="color:#10233f;font-size:24px;margin-bottom:6px">डेटा शीट</h2><p style="color:#46586f;font-size:16px;margin-bottom:16px">प्रत्येक उत्पाद प्रकार के लिए डेटा शीट डाउनलोड करें (PDF)।</p><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px"><a href="downloads/reel-tech-data-sheet-mini-hi.pdf" download target="_blank" rel="noopener" style="display:block;background:#f2f7fd;border:1px solid #d7e3f0;border-top:4px solid #ffd34d;border-radius:12px;padding:16px 18px;text-decoration:none;color:#10233f"><span style="display:block;font-weight:800;font-size:17px;line-height:1.35">Mini</span><span style="display:block;margin-top:6px;color:#8a6400;font-weight:700;font-size:14px">PDF डाउनलोड करें ↓</span></a><a href="downloads/reel-tech-data-sheet-compact-hi.pdf" download target="_blank" rel="noopener" style="display:block;background:#f2f7fd;border:1px solid #d7e3f0;border-top:4px solid #ffd34d;border-radius:12px;padding:16px 18px;text-decoration:none;color:#10233f"><span style="display:block;font-weight:800;font-size:17px;line-height:1.35">Compact</span><span style="display:block;margin-top:6px;color:#8a6400;font-weight:700;font-size:14px">PDF डाउनलोड करें ↓</span></a><a href="downloads/reel-tech-data-sheet-hook-up-hi.pdf" download target="_blank" rel="noopener" style="display:block;background:#f2f7fd;border:1px solid #d7e3f0;border-top:4px solid #ffd34d;border-radius:12px;padding:16px 18px;text-decoration:none;color:#10233f"><span style="display:block;font-weight:800;font-size:17px;line-height:1.35">Hook-up</span><span style="display:block;margin-top:6px;color:#8a6400;font-weight:700;font-size:14px">PDF डाउनलोड करें ↓</span></a><a href="downloads/reel-tech-data-sheet-heavy-duty-basic-hi.pdf" download target="_blank" rel="noopener" style="display:block;background:#f2f7fd;border:1px solid #d7e3f0;border-top:4px solid #ffd34d;border-radius:12px;padding:16px 18px;text-decoration:none;color:#10233f"><span style="display:block;font-weight:800;font-size:17px;line-height:1.35">Heavy Duty Basic</span><span style="display:block;margin-top:6px;color:#8a6400;font-weight:700;font-size:14px">PDF डाउनलोड करें ↓</span></a><a href="downloads/reel-tech-data-sheet-heavy-duty-multi-contact-hi.pdf" download target="_blank" rel="noopener" style="display:block;background:#f2f7fd;border:1px solid #d7e3f0;border-top:4px solid #ffd34d;border-radius:12px;padding:16px 18px;text-decoration:none;color:#10233f"><span style="display:block;font-weight:800;font-size:17px;line-height:1.35">Heavy Duty Multi-contact</span><span style="display:block;margin-top:6px;color:#8a6400;font-weight:700;font-size:14px">PDF डाउनलोड करें ↓</span></a><a href="downloads/reel-tech-data-sheet-super-heavy-duty-hi.pdf" download target="_blank" rel="noopener" style="display:block;background:#f2f7fd;border:1px solid #d7e3f0;border-top:4px solid #ffd34d;border-radius:12px;padding:16px 18px;text-decoration:none;color:#10233f"><span style="display:block;font-weight:800;font-size:17px;line-height:1.35">Super Heavy Duty</span><span style="display:block;margin-top:6px;color:#8a6400;font-weight:700;font-size:14px">PDF डाउनलोड करें ↓</span></a></div></div>
+<!-- data-sheets:end -->
+</section>
+
+<div class="cta">
+<p>ऊँची छतों वाले प्रोजेक्ट की योजना बना रहे हैं?</p>
+<p>मुझे अपनी कुल ऊँचाई, कार्य ऊँचाई और सस्पेंशन दूरी भेजें <a href="contact-hi.html">संपर्क पृष्ठ</a>के माध्यम से, या ईमेल करें <a href="mailto:steve@reeltech.co.kr">steve@reeltech.co.kr</a>, और मैं आपकी जगह के लिए सही लिफ्टर खोजने में आपकी मदद करूँगा।</p>
+</div>
+</main>
+
+<footer>
+<p>Steve Lee · विदेशी बिक्री प्रबंधक · REEL TECH CO., LTD. · <a href="mailto:steve@reeltech.co.kr">steve@reeltech.co.kr</a> · <a href="https://www.reeltech.co.kr/">www.reeltech.co.kr</a></p>
+<p>यह Steve Lee का व्यक्तिगत पृष्ठ है, आधिकारिक REEL TECH होमपेज नहीं।</p>
+</footer>
+
+
+<!-- floating-contact:start -->
+<style>
+.fc-stack{position:fixed;right:14px;bottom:calc(14px + env(safe-area-inset-bottom));z-index:9999;display:flex;flex-direction:column;gap:8px;align-items:center}
+.fc-btn{width:44px;height:44px;border-radius:50%;display:flex;align-items:center;justify-content:center;text-decoration:none;box-shadow:0 4px 14px rgba(16,35,63,.25);border:1px solid rgba(16,35,63,.15);cursor:pointer;padding:0}
+.fc-btn svg{width:22px;height:22px;fill:currentColor;display:block}
+.fc-wa{background:#25d366;color:#fff}
+.fc-mail{background:#10233f;color:#fff}
+.fc-linkedin{background:#0a66c2;color:#fff}
+.fc-label{background:#10233f;color:#fff;font-size:12px;font-weight:700;line-height:1;padding:7px 10px;border-radius:999px;box-shadow:0 4px 14px rgba(16,35,63,.25);white-space:nowrap;position:relative}
+.fc-label::after{content:"";position:absolute;left:50%;bottom:-4px;width:8px;height:8px;background:#10233f;transform:translateX(-50%) rotate(45deg)}
+.fc-top{background:#fff;color:#10233f;opacity:0;pointer-events:none;transform:translateY(6px);transition:opacity .25s,transform .25s}
+.fc-top.fc-show{opacity:1;pointer-events:auto;transform:none}
+@media(max-width:640px){.fc-stack{right:10px;bottom:calc(10px + env(safe-area-inset-bottom))}.fc-btn{width:40px;height:40px}.fc-btn svg{width:20px;height:20px}}
+</style>
+<div class="fc-stack" aria-label="त्वरित संपर्क">
+<div class="fc-label">संपर्क</div>
+<a class="fc-btn fc-wa" href="https://wa.me/821040171117" target="_blank" rel="noopener" aria-label="WhatsApp पर चैट करें" title="WhatsApp"><svg viewbox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.3z"></path></svg></a>
+<a class="fc-btn fc-mail" href="mailto:steve@reeltech.co.kr" aria-label="ईमेल steve@reeltech.co.kr" title="steve@reeltech.co.kr"><svg viewbox="0 0 24 24" aria-hidden="true"><path d="M2 5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5zm10 7.4L4.2 6h15.6L12 12.4zM4 8.1V18h16V8.1l-8 6.6-8-6.6z"></path></svg></a>
+<a class="fc-btn fc-linkedin" href="https://www.linkedin.com/in/vitabin5/" target="_blank" rel="noopener" aria-label="LinkedIn पर Steve Lee" title="LinkedIn"><svg viewbox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"></path></svg></a>
+<button class="fc-btn fc-top" id="fcTop" type="button" aria-label="ऊपर वापस जाएँ" title="ऊपर"><svg viewbox="0 0 24 24" aria-hidden="true"><path d="M12 5l7 7-1.4 1.4L13 8.8V20h-2V8.8l-4.6 4.6L5 12l7-7z"></path></svg></button>
+</div>
+<script>
+(function(){var b=document.getElementById('fcTop');function t(){b.classList.toggle('fc-show',window.scrollY>400);}window.addEventListener('scroll',t,{passive:true});t();b.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});})();
+</script>
+<!-- floating-contact:end -->
+</body></html>

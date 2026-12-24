@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Teknik — Steve Lee · REEL TECH Aydınlatma İndirme Sistemi</title>
+<meta name="description" content="REEL TECH aydınlatma indirme sistemleri için teknik bilgiler — toplam yükseklik, çalışma yüksekliği ve askı mesafesinden indirme mesafesi nasıl hesaplanır">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&amp;family=Inter:wght@400;600;800&amp;display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&amp;family=Inter:wght@400;600;800&amp;display=swap" rel="stylesheet"></noscript>
+<style>
+*{margin:0;box-sizing:border-box}
+body{font-family:Inter,Arial,sans-serif;color:#16233a;line-height:1.75;background:#fff;font-size:19px}
+nav{position:sticky;top:0;z-index:10;background:#10233f;color:#fff;padding:14px 6vw}
+.navrow{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.logo{font-weight:800;letter-spacing:.04em}.logo a{color:#fff;text-decoration:none}
+.menu{display:flex;flex-wrap:wrap;gap:4px 18px}.menu a{color:#d7dee8;text-decoration:none;font-size:15px;font-weight:600}
+.menu a:hover{color:#ffd34d}.menu a.active{color:#ffd34d;border-bottom:3px solid #ffd34d;padding-bottom:2px}
+.langs{display:flex;flex-wrap:wrap;gap:4px 0;margin-top:8px}.langs a{color:#aebdd2;text-decoration:none;margin-right:14px;font-size:13.5px}
+.langs a:hover{color:#ffd34d}.langs a.active{color:#fff;font-weight:800;border-bottom:3px solid #ffd34d;padding-bottom:2px}
+main{max-width:1100px;margin:0 auto;padding:56px 6vw 72px}
+.kicker{display:inline-block;background:#10233f;color:#ffd34d;padding:6px 16px;border-radius:999px;letter-spacing:.16em;text-transform:uppercase;font-size:14px;font-weight:900}
+h1{font-size:clamp(32px,5vw,52px);line-height:1.12;color:#10233f;margin:20px 0 12px}
+.subtitle{font-family:Caveat,cursive;font-size:clamp(24px,3vw,32px);color:#e0a800;line-height:1.4;margin-bottom:20px}
+.intro{color:#243a57;max-width:820px;margin-bottom:36px}
+section{margin-bottom:48px;scroll-margin-top:110px}
+section h2{font-size:clamp(24px,3.4vw,34px);color:#10233f;margin-bottom:8px}
+section .note{color:#46586f;font-size:16px;margin-bottom:22px}
+.diagram{background:#fff;border:1px solid #e1e9f2;border-top:5px solid #ffd34d;border-radius:14px;overflow:hidden;box-shadow:0 8px 22px rgba(16,35,63,.08);margin-bottom:28px}
+.diagram img{width:100%;height:auto;display:block}
+.diagram figcaption{padding:10px 14px;font-size:14px;font-weight:600;color:#243a57;background:linear-gradient(180deg,#fff,#f2f7fd)}
+.defs{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-bottom:28px}
+.def{background:#f2f7fd;border:1px solid #e1e9f2;border-radius:14px;padding:20px 22px}
+.def h3{font-size:18px;color:#10233f;margin-bottom:6px}
+.def p{color:#243a57;font-size:16.5px}
+.formula{background:#10233f;color:#fff;border-radius:16px;padding:28px;margin-bottom:28px}
+.formula .label{color:#ffd34d;font-size:14px;font-weight:900;letter-spacing:.14em;text-transform:uppercase;margin-bottom:8px}
+.formula .eq{font-size:clamp(20px,3.2vw,30px);font-weight:800;line-height:1.4}
+.formula .example{color:#d7dee8;margin-top:14px;font-size:17px}
+.formula .example strong{color:#ffd34d}
+.brackets{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px;margin-bottom:24px}
+.bracket{background:#f2f7fd;border:1px solid #e1e9f2;border-radius:14px;overflow:hidden}
+.bracket img{width:100%;height:auto;display:block;background:#fff}
+.bracket figcaption{padding:12px 16px}
+.bracket h3{font-size:17px;color:#10233f;margin-bottom:4px}
+.bracket p{color:#243a57;font-size:15px;line-height:1.55}
+.install-types{display:grid;gap:22px;margin-bottom:36px}
+.install-type{background:#f2f7fd;border:1px solid #e1e9f2;border-radius:14px;overflow:hidden}
+.install-type img{width:100%;height:auto;display:block;background:#fff}
+.install-type figcaption{padding:14px 18px}
+.install-type h3{font-size:19px;color:#10233f}
+.install-type p{color:#46586f;font-size:15px}
+.subhead{font-size:22px;color:#10233f;margin:8px 0 16px}
+.disclaimer{background:#fff8e1;border:1px solid #f0d98c;border-radius:14px;padding:20px 24px;color:#243a57;font-size:16.5px}
+.safety{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.safety-card{background:#f2f7fd;border:1px solid #e1e9f2;border-radius:14px;overflow:hidden}
+.safety-card img{width:100%;height:auto;display:block;background:#fff}
+.safety-card figcaption{padding:14px 18px}
+.safety-card h3{font-size:17px;color:#10233f;margin-bottom:4px}
+.safety-card p{color:#243a57;font-size:15px;line-height:1.55}
+.safety-card.core{grid-column:span 2;background:#10233f;border-color:#10233f}
+.safety-card.core figcaption{padding:20px 24px}
+.safety-card.core h3{color:#ffd34d;font-size:22px}
+.safety-card.core p{color:#eef3fa;font-size:17px}
+@media(max-width:640px){.safety-card.core{grid-column:span 1}}
+.control{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.control-card{background:#f2f7fd;border:1px solid #e1e9f2;border-radius:14px;overflow:hidden}
+.control-card img{width:100%;height:260px;object-fit:contain;display:block;background:#fff;padding:14px}
+.control-card figcaption{padding:16px 18px}
+.control-card h3{font-size:18px;color:#10233f;margin-bottom:6px}
+.control-card p{color:#243a57;font-size:15.5px;line-height:1.6}
+.cta{margin-top:44px;padding:28px;background:#10233f;border-radius:16px;color:#fff}
+.cta p{color:#d7dee8;margin-bottom:14px}.cta a{color:#ffd34d;font-weight:700}
+footer{background:#fff;color:#46586f;padding:36px 6vw;font-size:14.5px;border-top:1px solid #e1e9f2}
+footer a{color:#0d5cab}
+@media(max-width:820px){body{font-size:17.5px}.menu{gap:4px 12px}}
+</style><style>/* nav-visibility-v1 */
+nav{position:sticky!important;top:0;left:auto;right:auto;z-index:1000;background:rgba(255,255,255,.97)!important;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:0 2px 16px rgba(16,35,63,.20);color:#10233f!important;padding:12px 6vw!important;display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center;justify-content:space-between}
+.navrow{flex:1 1 100%}
+.logo,.logo a{color:#10233f!important;font-size:16px;font-weight:800}
+.menu{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center}
+.menu a{color:#10233f!important;font-size:16px;font-weight:750;text-decoration:none;padding:4px 2px;border-bottom:3px solid transparent}
+.menu a:hover{color:#10233f!important;border-bottom-color:#ffd34d}
+.menu a.active{color:#10233f!important;border-bottom:3px solid #ffd34d}
+.langs{display:flex;flex-wrap:wrap;gap:4px 0;align-items:center}
+.langs a{color:#243a57!important;font-size:14px;font-weight:600;text-decoration:none}
+.langs a:hover{color:#8a6400!important}
+.langs a.active{color:#10233f!important;font-weight:800;border-bottom:3px solid #ffd34d}
+.hero{padding-top:56px!important;min-height:calc(100vh - 64px)}
+[id]{scroll-margin-top:120px}
+@media(max-width:820px){nav{padding:10px 4vw!important;gap:6px 14px}.menu{gap:4px 14px}.menu a{font-size:15px}.langs a{font-size:13px}.hero{padding-top:40px!important}[id]{scroll-margin-top:170px}}
+</style><style>/* image-alignment-v1 */
+.safety,.control,.brackets{align-items:stretch}
+.safety-card,.control-card,.bracket,.install-type{display:flex;flex-direction:column;height:100%}
+.safety-card img{width:100%;aspect-ratio:345/316;height:auto;object-fit:contain;background:#fff}
+.safety-card.core img{aspect-ratio:690/316;object-fit:contain}
+.control-card img{width:100%;height:260px;object-fit:contain;background:#fff}
+.bracket img{width:100%;aspect-ratio:1/1;height:auto;object-fit:contain;background:#fff;padding:10px}
+.install-type img{width:100%;aspect-ratio:2144/814;height:auto;object-fit:contain;background:#fff}
+.safety-card figcaption,.control-card figcaption,.bracket figcaption,.install-type figcaption{flex:1}
+.bracket figcaption{display:flex;align-items:flex-start}
+.diagram img{max-height:720px;object-fit:contain;margin:0 auto;background:#fff}
+@media(max-width:640px){.safety,.control,.brackets,.defs{grid-template-columns:1fr}.safety-card.core{grid-column:span 1}.safety-card.core img{aspect-ratio:345/316}.control-card img{height:230px}}
+</style><style>.menu a[href$="contact.html"],.menu a[href*="contact-"]{background:#f5b301;color:#0a2540!important;font-weight:800;padding:6px 14px;border-radius:999px}.menu a[href$="contact.html"]:hover{background:#ffcf3f}</style><!-- seo-geo:start --><link rel="canonical" href="https://reeltechstevelee.github.io/technical-tr.html"><link rel="alternate" hreflang="en" href="https://reeltechstevelee.github.io/technical.html"><link rel="alternate" hreflang="it" href="https://reeltechstevelee.github.io/technical-it.html"><link rel="alternate" hreflang="es" href="https://reeltechstevelee.github.io/technical-es.html"><link rel="alternate" hreflang="ar" href="https://reeltechstevelee.github.io/technical-ar.html"><link rel="alternate" hreflang="ja" href="https://reeltechstevelee.github.io/technical-ja.html"><link rel="alternate" hreflang="zh" href="https://reeltechstevelee.github.io/technical-zh.html"><link rel="alternate" hreflang="de" href="https://reeltechstevelee.github.io/technical-de.html"><link rel="alternate" hreflang="fr" href="https://reeltechstevelee.github.io/technical-fr.html"><link rel="alternate" hreflang="sk" href="https://reeltechstevelee.github.io/technical-sk.html"><link rel="alternate" hreflang="hu" href="https://reeltechstevelee.github.io/technical-hu.html"><link rel="alternate" hreflang="cs" href="https://reeltechstevelee.github.io/technical-cs.html"><link rel="alternate" hreflang="hr" href="https://reeltechstevelee.github.io/technical-hr.html"><link rel="alternate" hreflang="pl" href="https://reeltechstevelee.github.io/technical-pl.html"><link rel="alternate" hreflang="pt" href="https://reeltechstevelee.github.io/technical-pt.html"><link rel="alternate" hreflang="nl" href="https://reeltechstevelee.github.io/technical-nl.html"><link rel="alternate" hreflang="da" href="https://reeltechstevelee.github.io/technical-da.html"><link rel="alternate" hreflang="vi" href="https://reeltechstevelee.github.io/technical-vi.html"><link rel="alternate" hreflang="ms" href="https://reeltechstevelee.github.io/technical-ms.html"><link rel="alternate" hreflang="hi" href="https://reeltechstevelee.github.io/technical-hi.html"><link rel="alternate" hreflang="tr" href="https://reeltechstevelee.github.io/technical-tr.html"><link rel="alternate" hreflang="x-default" href="https://reeltechstevelee.github.io/technical.html"><meta property="og:type" content="website"><meta property="og:title" content="Teknik — Steve Lee · REEL TECH Aydınlatma İndirme Sistemi"><meta property="og:description" content="REEL TECH aydınlatma indirme sistemleri için teknik bilgiler — toplam yükseklik, çalışma yüksekliği ve askı mesafesinden indirme mesafesi nasıl hesaplanır"><meta property="og:url" content="https://reeltechstevelee.github.io/technical-tr.html"><meta property="og:image" content="https://reeltechstevelee.github.io/og-thumbnail.jpg"><meta property="og:image:width" content="1400"><meta property="og:image:height" content="750"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Teknik — Steve Lee · REEL TECH Aydınlatma İndirme Sistemi"><meta name="twitter:description" content="REEL TECH aydınlatma indirme sistemleri için teknik bilgiler — toplam yükseklik, çalışma yüksekliği ve askı mesafesinden indirme mesafesi nasıl hesaplanır"><meta name="twitter:image" content="https://reeltechstevelee.github.io/og-thumbnail.jpg"><!-- seo-geo:end --><!-- Google etiketi (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-J4M040M4T9"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-J4M040M4T9');
+</script>
+<style>img{height:auto}.navrow{align-items:center;gap:8px 18px}.langs{margin-inline-start:auto;flex:none}.langs select{font:inherit;font-size:14px;font-weight:700;color:#10233f;background:#fff;border:1px solid #d7e1ec;border-radius:999px;padding:6px 30px 6px 12px;cursor:pointer}</style></head><body>
+
+<nav>
+<div class="navrow">
+<div class="logo"><a href="tr.html">Steve Lee · REEL TECH</a></div>
+<div class="menu">
+<a href="tr.html">Ana Sayfa</a><a href="tr.html">Modeller</a><a href="articles-tr.html">Makaleler</a><a href="news-tr.html">Haberler</a><a href="videos-tr.html">Videolar</a><a href="photos-tr.html">Referanslar</a><a href="technical-tr.html" class="active" aria-current="page">Teknik</a><a href="caution-tr.html">Uyarılar</a><a href="downloads-tr.html">İndirilenler</a><a href="faq-tr.html">SSS</a><a href="contact-tr.html">İletişim</a>
+</div>
+<div class="langs"><select aria-label="Dil" onchange="if(this.value)location.href=this.value"><option value="technical.html">English</option><option value="technical-it.html">Italiano</option><option value="technical-es.html">Español</option><option value="technical-ar.html">العربية</option><option value="technical-ja.html">日本語</option><option value="technical-zh.html">中文</option><option value="technical-de.html">Deutsch</option><option value="technical-fr.html">Français</option><option value="technical-sk.html">Slovenčina</option><option value="technical-hu.html">Magyar</option><option value="technical-cs.html">Čeština</option><option value="technical-hr.html">Hrvatski</option><option value="technical-pl.html">Polski</option><option value="technical-pt.html">Português</option><option value="technical-nl.html">Nederlands</option><option value="technical-da.html">Dansk</option><option value="technical-vi.html">Tiếng Việt</option><option value="technical-ms.html">Bahasa Melayu</option><option value="technical-hi.html">हिन्दी</option><option value="technical-tr.html" selected>Türkçe</option></select></div></div>
+</nav>
+
+<main>
+<span class="kicker">Teknik</span>
+<h1>Teknik</h1>
+<p class="subtitle">Güvenli, kolay bir kurulumun arkasındaki sayılar.</p>
+<p class="intro">Bir REEL TECH aydınlatma indirme sistemi kurulumu planlamak için pratik teknik bilgiler — her projenin ihtiyaç duyduğu tek ölçümle başlayarak: ışığın ne kadar aşağı inmesi gerektiği.</p>
+
+<section id="lowering-distance">
+<h2>İndirme mesafesi nasıl hesaplanır</h2>
+<p class="note">İndirme mesafesi basitçe tavan yüksekliği değildir. Üç ölçüm bunu belirler.</p>
+
+<figure class="diagram">
+<a href="technical/lowering-distance-diagram.png"><img src="technical/lowering-distance-diagram.png" alt="Bir REEL TECH aydınlatma indirme sistemi için toplam yükseklik, çalışma yüksekliği, askı mesafesi ve indirme mesafesini gösteren diyagram" width="1164" height="800"></a>
+<figcaption>İndirme mesafesi diyagramı — daha büyük görmek için dokunun.</figcaption>
+</figure>
+
+<div class="defs">
+<div class="def">
+<h3>(1) Toplam yükseklik</h3>
+<p>Şuradan tam yükseklik:  <strong>tavandan zemine</strong> kurulum noktasında.</p>
+</div>
+<div class="def">
+<h3>(2) Çalışma yüksekliği</h3>
+<p>Şuradan yükseklik:  <strong>zeminden indirilmiş ışığa</strong> — ekibinizin zeminde ayakta dururken onu temizleyeceği, onaracağı veya değiştireceği rahat yükseklik.</p>
+</div>
+<div class="def">
+<h3>(4) Askı mesafesi</h3>
+<p>Şuradan mesafe:  <strong>tavandan kurulu ışığa</strong> normal, kaldırılmış konumunda — armatürün üzerindeki herhangi bir zincir, çubuk veya braket dahil.</p>
+</div>
+</div>
+
+<div class="formula">
+<p class="label">Formül</p>
+<p class="eq">İndirme mesafesi (3)<br>= Toplam yükseklik (1) − Çalışma yüksekliği (2) − Askı mesafesi (4)</p>
+<p class="example"><strong>Örnek:</strong> toplam yükseklik 12 m, çalışma yüksekliği 1.5 m ve askı mesafesi 0.5 m ise, indirme mesafesi 12 − 1.5 − 0.5 = <strong>10 m</strong>.</p>
+</div>
+
+<p>Bir teklif istediğinizde, lütfen sahanız için bu değerleri bize söyleyin — <strong>(1) toplam yükseklik, (2) çalışma yüksekliği ve (4) askı mesafesi</strong>, hepsi metre cinsinden — armatür tipi ve ağırlığı ile birlikte. Onlarla, tam indirme mesafesini hesaplayabilir ve projeniz için doğru indirme sistemi modelini önerebiliriz.</p>
+</section>
+
+<section id="safety-technics">
+<h2>Güvenlik Teknikleri — bir REEL TECH indirme sistemi neden güvenlidir</h2>
+<p class="note">Çekirdekle başlayan sekiz güvenlik fonksiyonu: Kilitleme Cihazı.</p>
+
+<div class="safety">
+<figure class="safety-card core"><img src="technical/safety-locking-device.jpg" alt="REEL TECH kilitleme cihazı: tel yerine yükü taşıyan oturmuş kilitleme mekanizması" loading="lazy" width="345" height="316"><figcaption><h3>1. Kilitleme Cihazı (çekirdek)</h3><p>Işık kaldırılıp oturduğunda, kilitleme cihazı yükü taşır — tel değil. Tel yalnızca hareket ederken gerilim altındadır. Bu çift koruma ışığın düşmesini önler.</p></figcaption></figure>
+<figure class="safety-card"><img src="technical/safety-electric-contacts.jpg" alt="Bir REEL TECH indirme sisteminin dairesel elektrik kontakları" loading="lazy" width="345" height="316"><figcaption><h3>2. Elektrik kontakları</h3><p>Kararlı akım akışı için geniş, ayrı ayrı yaylı kontaklar.</p></figcaption></figure>
+<figure class="safety-card"><img src="technical/safety-no-load.jpg" alt="Yüksüz algılama diyagramı: ışık zemine ulaştığında indirme sistemi durur" loading="lazy" width="345" height="316"><figcaption><h3>3. Yüksüz algılama</h3><p>Işık zemine veya bir engele dokunursa otomatik olarak durur.</p></figcaption></figure>
+<figure class="safety-card"><img src="technical/safety-over-load.jpg" alt="Aşırı yük algılama diyagramı: ışık bir engele takıldığında indirme sistemi durur" loading="lazy" width="345" height="316"><figcaption><h3>4. Aşırı yük algılama</h3><p>Işık bir şeye takılırsa otomatik olarak durur.</p></figcaption></figure>
+<figure class="safety-card"><img src="technical/safety-auto-stop.jpg" alt="Otomatik durdurma diyagramı: ayarlanmış bir indirme yüksekliğinde duran ışıklar" loading="lazy" width="345" height="316"><figcaption><h3>5. Otomatik durdurma</h3><p>İndirme yüksekliğini bir kez ayarlayın; her seferinde orada durur.</p></figcaption></figure>
+<figure class="safety-card"><img src="technical/safety-no-spark.jpg" alt="İndirme sistemi kontaklarında kıvılcımsız güç kesme sistemi" loading="lazy" width="345" height="316"><figcaption><h3>6. Kıvılcım yok</h3><p>Güç kontaklarda kesilir, bu nedenle yanarken indirilse bile kıvılcım olmaz.</p></figcaption></figure>
+<figure class="safety-card"><img src="technical/safety-overheat.jpg" alt="Aşırı ısınma algılama diyagramı: motor aşırı ısınırsa indirme sistemi durur" loading="lazy" width="345" height="316"><figcaption><h3>7. Aşırı ısınma algılama</h3><p>Motor sıcaklığı izlenir ve aşırı ısınırsa durur.</p></figcaption></figure>
+<figure class="safety-card"><img src="technical/safety-ascend-stop.jpg" alt="Yükselme durdurma algılama diyagramı: tamamen oturduğunda indirme sistemi durur" loading="lazy" width="345" height="316"><figcaption><h3>8. Yükselme durdurma algılama</h3><p>Tamamen oturduğunda otomatik olarak durur.</p></figcaption></figure>
+</div>
+</section>
+
+<section id="control-device">
+<h2>Kontrol Cihazı — her ışığı zeminden çalıştırın</h2>
+<p class="note">Sahanıza uyan kontrol yöntemini seçin: el tipi bir uzaktan kumanda, duvara monte bir kablosuz panel veya kendi kablolu anahtarınız veya paneliniz.</p>
+
+<div class="control">
+<figure class="control-card"><img src="technical/control-remote-control-unit.jpg" alt="REEL TECH Uzaktan Kumanda Ünitesi (RCU) el tipi kontrol cihazı" loading="lazy" width="248" height="288"><figcaption><h3>1. Uzaktan Kumanda Ünitesi (RCU)</h3><p>Bireysel, grup ve tüm kontrol — ışık AÇMA/KAPAMA, yukarı/aşağı ve indirme yüksekliğini ayarlama.</p></figcaption></figure>
+<figure class="control-card"><img src="technical/control-wireless-control-panel.jpg" alt="Duvara montaj için REEL TECH Kablosuz Kontrol Paneli" loading="lazy" width="323" height="322"><figcaption><h3>2. Kablosuz Kontrol Paneli</h3><p>Duvara monte, RCU ile aynı fonksiyonlara sahip — ve kaybetme riski yok.</p></figcaption></figure>
+<figure class="control-card"><img src="technical/control-wired-connection.jpg" alt="İndirme sistemi manuel telinin bir saha anahtarına veya paneline bağlandığını gösteren diyagram" loading="lazy" width="695" height="298"><figcaption><h3>3. Kablolu bağlantı</h3><p>REEL TECH kablolu bir kontrol paneli sağlamaz. Sahada, indirme sisteminden gelen manuel teli kendi anahtarınıza veya panelinize bağlayın — kablolu ve kablosuz kontrol birlikte kullanılabilir.</p></figcaption></figure>
+</div>
+</section>
+
+<section id="compact-parts">
+<h2>Bir REEL TECH indirme sisteminin içi — Compact tipi</h2>
+<p class="note">Temsili bir örnek: her parçası adlandırılmış Compact tipi (CSI-12 / CDI-15) — üst kapak, kilitleme cihazı, dairesel elektrik kontakları, askı teli ve standart alt kapak. Daha büyük görmek için diyagrama dokunun.</p>
+<figure class="diagram">
+<a href="technical/compact-parts-diagram.jpg"><img src="technical/compact-parts-diagram.jpg" alt="Üst kapağı, kilitleme cihazını, dairesel elektrik kontaklarını, askı telini ve alt kapağı adlandıran Compact tipi REEL TECH indirme sistemi parça diyagramı" loading="lazy" width="2196" height="2175"></a>
+<figcaption>Compact tipi (CSI-12 / CDI-15) — ürün parça diyagramı.</figcaption>
+</figure>
+</section>
+
+<section id="installation-brackets">
+<h2>Ürün tipine göre kurulum örnekleri</h2>
+<p class="note">Her tavan farklıdır. Her tavan yapısının altında nasıl oturabileceğini görmek için indirme sistemi tipinizi aşağıda bulun — beton, H kiriş, boru, panel ve daha fazlası.</p>
+
+<div class="install-types">
+<figure class="install-type"><a href="technical/install-type-mini.jpg"><img src="technical/install-type-mini.jpg" alt="REEL TECH indirme sistemleri için Mini tipi kurulum örneği diyagramları" loading="lazy" width="2144" height="814"></a><figcaption><h3>Mini tipi</h3><p>Beton tavan, ev braketi, 6/8 inç spot ışık, gömme montaj ve ev kurulum örnekleri. Daha büyük görmek için diyagrama dokunun.</p></figcaption></figure>
+<figure class="install-type"><a href="technical/install-type-compact.jpg"><img src="technical/install-type-compact.jpg" alt="REEL TECH indirme sistemleri için Compact tipi kurulum örneği diyagramları" loading="lazy" width="2144" height="814"></a><figcaption><h3>Compact tipi</h3><p>Dikdörtgen boru, beton tavan, yapı, H kiriş, boru ve kanal kurulum örnekleri. Daha büyük görmek için diyagrama dokunun.</p></figcaption></figure>
+<figure class="install-type"><a href="technical/install-type-hook-up.jpg"><img src="technical/install-type-hook-up.jpg" alt="REEL TECH indirme sistemleri için Hook-up tipi kurulum örneği diyagramları" loading="lazy" width="2144" height="851"></a><figcaption><h3>Hook-up tipi</h3><p>Beton tavan, boru, H kiriş, C kelepçe, dikdörtgen kelepçe ve hava sirkülasyon fanı kurulum örnekleri. Daha büyük görmek için diyagrama dokunun.</p></figcaption></figure>
+<figure class="install-type"><a href="technical/install-type-heavy-duty.jpg"><img src="technical/install-type-heavy-duty.jpg" alt="REEL TECH indirme sistemleri için Heavy Duty tipi kurulum örneği diyagramları" loading="lazy" width="2144" height="814"></a><figcaption><h3>Heavy Duty tipi</h3><p>C kelepçe, H kiriş, boru, beton tavan, kemer paneli ve gözlü cıvata kurulum örnekleri. Daha büyük görmek için diyagrama dokunun.</p></figcaption></figure>
+<figure class="install-type"><a href="technical/install-type-super-heavy-duty.jpg"><img src="technical/install-type-super-heavy-duty.jpg" alt="REEL TECH indirme sistemleri için Super Heavy Duty tipi kurulum örneği diyagramları" loading="lazy" width="2144" height="851"></a><figcaption><h3>Super Heavy Duty tipi</h3><p>Beton tavan, gömme montaj, pranga ve H kiriş kurulum örnekleri. Daha büyük görmek için diyagrama dokunun.</p></figcaption></figure>
+<figure class="install-type"><a href="technical/install-type-cctv.jpg"><img src="technical/install-type-cctv.jpg" alt="REEL TECH indirme sistemleri için CCTV tipi kurulum örneği diyagramları" loading="lazy" width="1143" height="712"></a><figcaption><h3>CCTV tipi</h3><p>Plaka tipi ve kubbe tipi CCTV kurulum örnekleri. Daha büyük görmek için diyagrama dokunun.</p></figcaption></figure>
+<figure class="install-type"><a href="technical/install-type-led.jpg"><img src="technical/install-type-led.jpg" alt="REEL TECH indirme sistemleri için LED aydınlatma kurulum örneği diyagramları" loading="lazy" width="2144" height="814"></a><figcaption><h3>LED aydınlatma</h3><p>Duvara monte, standart, gömme, kemer paneli, boru ve H kiriş kurulum örnekleri. Daha büyük görmek için diyagrama dokunun.</p></figcaption></figure>
+</div>
+
+<h3 class="subhead">Tavan yapısına göre kurulum braketleri</h3>
+<p class="note">Braket, tavan yapınıza uyacak şekilde seçilir. Bu diyagramlar indirme sisteminin her birinin altında nasıl oturduğunu gösterir.</p>
+
+<div class="brackets">
+<figure class="bracket"><img src="technical/install-smb.jpg" alt="Kurulum diyagramı: SMB braket ile beton tavan altında monte edilmiş indirme sistemi" loading="lazy" width="382" height="340"><figcaption><h3>Beton tavan — SMB</h3></figcaption></figure>
+<figure class="bracket"><img src="technical/install-fab.jpg" alt="Kurulum diyagramı: FAB düz açı braketleri ile beton tavan altında indirme sistemi" loading="lazy" width="344" height="340"><figcaption><h3>Beton tavan — FAB</h3></figcaption></figure>
+<figure class="bracket"><img src="technical/install-rmp.jpg" alt="Kurulum diyagramı: RMP ile beton tavanın altında asılı indirme sistemi" loading="lazy" width="382" height="340"><figcaption><h3>Beton tavan — RMP</h3></figcaption></figure>
+<figure class="bracket"><img src="technical/install-hmb.jpg" alt="Kurulum diyagramı: HMB ile H kiriş altında sabitlenmiş indirme sistemi" loading="lazy" width="280" height="340"><figcaption><h3>H kiriş — HMB</h3></figcaption></figure>
+<figure class="bracket"><img src="technical/install-hhb.jpg" alt="Kurulum diyagramı: HHB kelepçe braketi ile H kirişten asılı indirme sistemi" loading="lazy" width="294" height="376"><figcaption><h3>H kiriş — HHB</h3></figcaption></figure>
+<figure class="bracket"><img src="technical/install-hab.jpg" alt="Kurulum diyagramı: HAB açı braketi ile eğimli H kiriş altında indirme sistemi" loading="lazy" width="331" height="376"><figcaption><h3>Eğimli H kiriş — HAB</h3></figcaption></figure>
+<figure class="bracket"><img src="technical/install-pmb.jpg" alt="Kurulum diyagramı: PMB U cıvata braketi ile yuvarlak borudan asılı indirme sistemi" loading="lazy" width="294" height="376"><figcaption><h3>Boru — PMB</h3></figcaption></figure>
+<figure class="bracket"><img src="technical/install-apb.jpg" alt="Kurulum diyagramı: APB ile kemer paneli tavan altında indirme sistemi" loading="lazy" width="421" height="376"><figcaption><h3>Kemer paneli — APB</h3></figcaption></figure>
+</div>
+
+<p class="disclaimer">Kurulum müşterinin sorumluluğundadır; bu örnekler fikir referansı içindir. Tavan yapınız için nihai yöntemi Steve Lee ile doğrulayın.</p>
+</section>
+
+<section id="data-sheets">
+<!-- data-sheets:start -->
+<div class="data-sheets" style="margin:28px 0"><h2 style="color:#10233f;font-size:24px;margin-bottom:6px">Veri Sayfaları</h2><p style="color:#46586f;font-size:16px;margin-bottom:16px">Her ürün tipi için veri sayfasını indirin (PDF).</p><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px"><a href="downloads/reel-tech-data-sheet-mini-tr.pdf" download target="_blank" rel="noopener" style="display:block;background:#f2f7fd;border:1px solid #d7e3f0;border-top:4px solid #ffd34d;border-radius:12px;padding:16px 18px;text-decoration:none;color:#10233f"><span style="display:block;font-weight:800;font-size:17px;line-height:1.35">Mini</span><span style="display:block;margin-top:6px;color:#8a6400;font-weight:700;font-size:14px">PDF İndir ↓</span></a><a href="downloads/reel-tech-data-sheet-compact-tr.pdf" download target="_blank" rel="noopener" style="display:block;background:#f2f7fd;border:1px solid #d7e3f0;border-top:4px solid #ffd34d;border-radius:12px;padding:16px 18px;text-decoration:none;color:#10233f"><span style="display:block;font-weight:800;font-size:17px;line-height:1.35">Compact</span><span style="display:block;margin-top:6px;color:#8a6400;font-weight:700;font-size:14px">PDF İndir ↓</span></a><a href="downloads/reel-tech-data-sheet-hook-up-tr.pdf" download target="_blank" rel="noopener" style="display:block;background:#f2f7fd;border:1px solid #d7e3f0;border-top:4px solid #ffd34d;border-radius:12px;padding:16px 18px;text-decoration:none;color:#10233f"><span style="display:block;font-weight:800;font-size:17px;line-height:1.35">Hook-up</span><span style="display:block;margin-top:6px;color:#8a6400;font-weight:700;font-size:14px">PDF İndir ↓</span></a><a href="downloads/reel-tech-data-sheet-heavy-duty-basic-tr.pdf" download target="_blank" rel="noopener" style="display:block;background:#f2f7fd;border:1px solid #d7e3f0;border-top:4px solid #ffd34d;border-radius:12px;padding:16px 18px;text-decoration:none;color:#10233f"><span style="display:block;font-weight:800;font-size:17px;line-height:1.35">Heavy Duty Basic</span><span style="display:block;margin-top:6px;color:#8a6400;font-weight:700;font-size:14px">PDF İndir ↓</span></a><a href="downloads/reel-tech-data-sheet-heavy-duty-multi-contact-tr.pdf" download target="_blank" rel="noopener" style="display:block;background:#f2f7fd;border:1px solid #d7e3f0;border-top:4px solid #ffd34d;border-radius:12px;padding:16px 18px;text-decoration:none;color:#10233f"><span style="display:block;font-weight:800;font-size:17px;line-height:1.35">Heavy Duty Multi-contact</span><span style="display:block;margin-top:6px;color:#8a6400;font-weight:700;font-size:14px">PDF İndir ↓</span></a><a href="downloads/reel-tech-data-sheet-super-heavy-duty-tr.pdf" download target="_blank" rel="noopener" style="display:block;background:#f2f7fd;border:1px solid #d7e3f0;border-top:4px solid #ffd34d;border-radius:12px;padding:16px 18px;text-decoration:none;color:#10233f"><span style="display:block;font-weight:800;font-size:17px;line-height:1.35">Super Heavy Duty</span><span style="display:block;margin-top:6px;color:#8a6400;font-weight:700;font-size:14px">PDF İndir ↓</span></a></div></div>
+<!-- data-sheets:end -->
+</section>
+
+<div class="cta">
+<p>Yüksek tavanlı bir proje mi planlıyorsunuz?</p>
+<p>Toplam yüksekliğinizi, çalışma yüksekliğinizi ve askı mesafenizi şunun aracılığıyla bana gönderin:  <a href="contact-tr.html">İletişim sayfası</a>veya e-posta gönderin:  <a href="mailto:steve@reeltech.co.kr">steve@reeltech.co.kr</a>alanınız için doğru indirme sistemini bulmanıza yardımcı olayım.</p>
+</div>
+</main>
+
+<footer>
+<p>Steve Lee · Yurt Dışı Satış Müdürü · REEL TECH CO., LTD. · <a href="mailto:steve@reeltech.co.kr">steve@reeltech.co.kr</a> · <a href="https://www.reeltech.co.kr/">www.reeltech.co.kr</a></p>
+<p>Bu, Steve Lee'nin kişisel sayfasıdır, resmi REEL TECH ana sayfası değildir.</p>
+</footer>
+
+
+<!-- floating-contact:start -->
+<style>
+.fc-stack{position:fixed;right:14px;bottom:calc(14px + env(safe-area-inset-bottom));z-index:9999;display:flex;flex-direction:column;gap:8px;align-items:center}
+.fc-btn{width:44px;height:44px;border-radius:50%;display:flex;align-items:center;justify-content:center;text-decoration:none;box-shadow:0 4px 14px rgba(16,35,63,.25);border:1px solid rgba(16,35,63,.15);cursor:pointer;padding:0}
+.fc-btn svg{width:22px;height:22px;fill:currentColor;display:block}
+.fc-wa{background:#25d366;color:#fff}
+.fc-mail{background:#10233f;color:#fff}
+.fc-linkedin{background:#0a66c2;color:#fff}
+.fc-label{background:#10233f;color:#fff;font-size:12px;font-weight:700;line-height:1;padding:7px 10px;border-radius:999px;box-shadow:0 4px 14px rgba(16,35,63,.25);white-space:nowrap;position:relative}
+.fc-label::after{content:"";position:absolute;left:50%;bottom:-4px;width:8px;height:8px;background:#10233f;transform:translateX(-50%) rotate(45deg)}
+.fc-top{background:#fff;color:#10233f;opacity:0;pointer-events:none;transform:translateY(6px);transition:opacity .25s,transform .25s}
+.fc-top.fc-show{opacity:1;pointer-events:auto;transform:none}
+@media(max-width:640px){.fc-stack{right:10px;bottom:calc(10px + env(safe-area-inset-bottom))}.fc-btn{width:40px;height:40px}.fc-btn svg{width:20px;height:20px}}
+</style>
+<div class="fc-stack" aria-label="Hızlı iletişim">
+<div class="fc-label">İletişim</div>
+<a class="fc-btn fc-wa" href="https://wa.me/821040171117" target="_blank" rel="noopener" aria-label="WhatsApp'ta sohbet edin" title="WhatsApp"><svg viewbox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.3z"></path></svg></a>
+<a class="fc-btn fc-mail" href="mailto:steve@reeltech.co.kr" aria-label="E-posta steve@reeltech.co.kr" title="steve@reeltech.co.kr"><svg viewbox="0 0 24 24" aria-hidden="true"><path d="M2 5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5zm10 7.4L4.2 6h15.6L12 12.4zM4 8.1V18h16V8.1l-8 6.6-8-6.6z"></path></svg></a>
+<a class="fc-btn fc-linkedin" href="https://www.linkedin.com/in/vitabin5/" target="_blank" rel="noopener" aria-label="LinkedIn'de Steve Lee" title="LinkedIn"><svg viewbox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"></path></svg></a>
+<button class="fc-btn fc-top" id="fcTop" type="button" aria-label="Başa dön" title="Yukarı"><svg viewbox="0 0 24 24" aria-hidden="true"><path d="M12 5l7 7-1.4 1.4L13 8.8V20h-2V8.8l-4.6 4.6L5 12l7-7z"></path></svg></button>
+</div>
+<script>
+(function(){var b=document.getElementById('fcTop');function t(){b.classList.toggle('fc-show',window.scrollY>400);}window.addEventListener('scroll',t,{passive:true});t();b.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});})();
+</script>
+<!-- floating-contact:end -->
+</body></html>

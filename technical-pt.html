@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="pt"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Informação técnica — Steve Lee · REEL TECH Sistema de descida de iluminação</title>
+<meta name="description" content="Informação técnica para sistemas de descida de iluminação REEL TECH — como calcular a distância de descida a partir da altura total, altura de trabalho e distância de suspensão">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&amp;family=Inter:wght@400;600;800&amp;display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&amp;family=Inter:wght@400;600;800&amp;display=swap" rel="stylesheet"></noscript>
+<style>
+*{margin:0;box-sizing:border-box}
+body{font-family:Inter,Arial,sans-serif;color:#16233a;line-height:1.75;background:#fff;font-size:19px}
+nav{position:sticky;top:0;z-index:10;background:#10233f;color:#fff;padding:14px 6vw}
+.navrow{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.logo{font-weight:800;letter-spacing:.04em}.logo a{color:#fff;text-decoration:none}
+.menu{display:flex;flex-wrap:wrap;gap:4px 18px}.menu a{color:#d7dee8;text-decoration:none;font-size:15px;font-weight:600}
+.menu a:hover{color:#ffd34d}.menu a.active{color:#ffd34d;border-bottom:3px solid #ffd34d;padding-bottom:2px}
+.langs{display:flex;flex-wrap:wrap;gap:4px 0;margin-top:8px}.langs a{color:#aebdd2;text-decoration:none;margin-right:14px;font-size:13.5px}
+.langs a:hover{color:#ffd34d}.langs a.active{color:#fff;font-weight:800;border-bottom:3px solid #ffd34d;padding-bottom:2px}
+main{max-width:1100px;margin:0 auto;padding:56px 6vw 72px}
+.kicker{display:inline-block;background:#10233f;color:#ffd34d;padding:6px 16px;border-radius:999px;letter-spacing:.16em;text-transform:uppercase;font-size:14px;font-weight:900}
+h1{font-size:clamp(32px,5vw,52px);line-height:1.12;color:#10233f;margin:20px 0 12px}
+.subtitle{font-family:Caveat,cursive;font-size:clamp(24px,3vw,32px);color:#e0a800;line-height:1.4;margin-bottom:20px}
+.intro{color:#243a57;max-width:820px;margin-bottom:36px}
+section{margin-bottom:48px;scroll-margin-top:110px}
+section h2{font-size:clamp(24px,3.4vw,34px);color:#10233f;margin-bottom:8px}
+section .note{color:#46586f;font-size:16px;margin-bottom:22px}
+.diagram{background:#fff;border:1px solid #e1e9f2;border-top:5px solid #ffd34d;border-radius:14px;overflow:hidden;box-shadow:0 8px 22px rgba(16,35,63,.08);margin-bottom:28px}
+.diagram img{width:100%;height:auto;display:block}
+.diagram figcaption{padding:10px 14px;font-size:14px;font-weight:600;color:#243a57;background:linear-gradient(180deg,#fff,#f2f7fd)}
+.defs{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-bottom:28px}
+.def{background:#f2f7fd;border:1px solid #e1e9f2;border-radius:14px;padding:20px 22px}
+.def h3{font-size:18px;color:#10233f;margin-bottom:6px}
+.def p{color:#243a57;font-size:16.5px}
+.formula{background:#10233f;color:#fff;border-radius:16px;padding:28px;margin-bottom:28px}
+.formula .label{color:#ffd34d;font-size:14px;font-weight:900;letter-spacing:.14em;text-transform:uppercase;margin-bottom:8px}
+.formula .eq{font-size:clamp(20px,3.2vw,30px);font-weight:800;line-height:1.4}
+.formula .example{color:#d7dee8;margin-top:14px;font-size:17px}
+.formula .example strong{color:#ffd34d}
+.brackets{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px;margin-bottom:24px}
+.bracket{background:#f2f7fd;border:1px solid #e1e9f2;border-radius:14px;overflow:hidden}
+.bracket img{width:100%;height:auto;display:block;background:#fff}
+.bracket figcaption{padding:12px 16px}
+.bracket h3{font-size:17px;color:#10233f;margin-bottom:4px}
+.bracket p{color:#243a57;font-size:15px;line-height:1.55}
+.install-types{display:grid;gap:22px;margin-bottom:36px}
+.install-type{background:#f2f7fd;border:1px solid #e1e9f2;border-radius:14px;overflow:hidden}
+.install-type img{width:100%;height:auto;display:block;background:#fff}
+.install-type figcaption{padding:14px 18px}
+.install-type h3{font-size:19px;color:#10233f}
+.install-type p{color:#46586f;font-size:15px}
+.subhead{font-size:22px;color:#10233f;margin:8px 0 16px}
+.disclaimer{background:#fff8e1;border:1px solid #f0d98c;border-radius:14px;padding:20px 24px;color:#243a57;font-size:16.5px}
+.safety{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.safety-card{background:#f2f7fd;border:1px solid #e1e9f2;border-radius:14px;overflow:hidden}
+.safety-card img{width:100%;height:auto;display:block;background:#fff}
+.safety-card figcaption{padding:14px 18px}
+.safety-card h3{font-size:17px;color:#10233f;margin-bottom:4px}
+.safety-card p{color:#243a57;font-size:15px;line-height:1.55}
+.safety-card.core{grid-column:span 2;background:#10233f;border-color:#10233f}
+.safety-card.core figcaption{padding:20px 24px}
+.safety-card.core h3{color:#ffd34d;font-size:22px}
+.safety-card.core p{color:#eef3fa;font-size:17px}
+@media(max-width:640px){.safety-card.core{grid-column:span 1}}
+.control{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.control-card{background:#f2f7fd;border:1px solid #e1e9f2;border-radius:14px;overflow:hidden}
+.control-card img{width:100%;height:260px;object-fit:contain;display:block;background:#fff;padding:14px}
+.control-card figcaption{padding:16px 18px}
+.control-card h3{font-size:18px;color:#10233f;margin-bottom:6px}
+.control-card p{color:#243a57;font-size:15.5px;line-height:1.6}
+.cta{margin-top:44px;padding:28px;background:#10233f;border-radius:16px;color:#fff}
+.cta p{color:#d7dee8;margin-bottom:14px}.cta a{color:#ffd34d;font-weight:700}
+footer{background:#fff;color:#46586f;padding:36px 6vw;font-size:14.5px;border-top:1px solid #e1e9f2}
+footer a{color:#0d5cab}
+@media(max-width:820px){body{font-size:17.5px}.menu{gap:4px 12px}}
+</style><style>/* nav-visibility-v1 */
+nav{position:sticky!important;top:0;left:auto;right:auto;z-index:1000;background:rgba(255,255,255,.97)!important;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:0 2px 16px rgba(16,35,63,.20);color:#10233f!important;padding:12px 6vw!important;display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center;justify-content:space-between}
+.navrow{flex:1 1 100%}
+.logo,.logo a{color:#10233f!important;font-size:16px;font-weight:800}
+.menu{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center}
+.menu a{color:#10233f!important;font-size:16px;font-weight:750;text-decoration:none;padding:4px 2px;border-bottom:3px solid transparent}
+.menu a:hover{color:#10233f!important;border-bottom-color:#ffd34d}
+.menu a.active{color:#10233f!important;border-bottom:3px solid #ffd34d}
+.langs{display:flex;flex-wrap:wrap;gap:4px 0;align-items:center}
+.langs a{color:#243a57!important;font-size:14px;font-weight:600;text-decoration:none}
+.langs a:hover{color:#8a6400!important}
+.langs a.active{color:#10233f!important;font-weight:800;border-bottom:3px solid #ffd34d}
+.hero{padding-top:56px!important;min-height:calc(100vh - 64px)}
+[id]{scroll-margin-top:120px}
+@media(max-width:820px){nav{padding:10px 4vw!important;gap:6px 14px}.menu{gap:4px 14px}.menu a{font-size:15px}.langs a{font-size:13px}.hero{padding-top:40px!important}[id]{scroll-margin-top:170px}}
+</style><style>/* image-alignment-v1 */
+.safety,.control,.brackets{align-items:stretch}
+.safety-card,.control-card,.bracket,.install-type{display:flex;flex-direction:column;height:100%}
+.safety-card img{width:100%;aspect-ratio:345/316;height:auto;object-fit:contain;background:#fff}
+.safety-card.core img{aspect-ratio:690/316;object-fit:contain}
+.control-card img{width:100%;height:260px;object-fit:contain;background:#fff}
+.bracket img{width:100%;aspect-ratio:1/1;height:auto;object-fit:contain;background:#fff;padding:10px}
+.install-type img{width:100%;aspect-ratio:2144/814;height:auto;object-fit:contain;background:#fff}
+.safety-card figcaption,.control-card figcaption,.bracket figcaption,.install-type figcaption{flex:1}
+.bracket figcaption{display:flex;align-items:flex-start}
+.diagram img{max-height:720px;object-fit:contain;margin:0 auto;background:#fff}
+@media(max-width:640px){.safety,.control,.brackets,.defs{grid-template-columns:1fr}.safety-card.core{grid-column:span 1}.safety-card.core img{aspect-ratio:345/316}.control-card img{height:230px}}
+</style><style>.menu a[href$="contact.html"],.menu a[href*="contact-"]{background:#f5b301;color:#0a2540!important;font-weight:800;padding:6px 14px;border-radius:999px}.menu a[href$="contact.html"]:hover{background:#ffcf3f}</style><!-- seo-geo:start --><link rel="canonical" href="https://reeltechstevelee.github.io/technical-pt.html"><link rel="alternate" hreflang="en" href="https://reeltechstevelee.github.io/technical.html"><link rel="alternate" hreflang="it" href="https://reeltechstevelee.github.io/technical-it.html"><link rel="alternate" hreflang="es" href="https://reeltechstevelee.github.io/technical-es.html"><link rel="alternate" hreflang="ar" href="https://reeltechstevelee.github.io/technical-ar.html"><link rel="alternate" hreflang="ja" href="https://reeltechstevelee.github.io/technical-ja.html"><link rel="alternate" hreflang="zh" href="https://reeltechstevelee.github.io/technical-zh.html"><link rel="alternate" hreflang="de" href="https://reeltechstevelee.github.io/technical-de.html"><link rel="alternate" hreflang="fr" href="https://reeltechstevelee.github.io/technical-fr.html"><link rel="alternate" hreflang="sk" href="https://reeltechstevelee.github.io/technical-sk.html"><link rel="alternate" hreflang="hu" href="https://reeltechstevelee.github.io/technical-hu.html"><link rel="alternate" hreflang="cs" href="https://reeltechstevelee.github.io/technical-cs.html"><link rel="alternate" hreflang="hr" href="https://reeltechstevelee.github.io/technical-hr.html"><link rel="alternate" hreflang="pl" href="https://reeltechstevelee.github.io/technical-pl.html"><link rel="alternate" hreflang="pt" href="https://reeltechstevelee.github.io/technical-pt.html"><link rel="alternate" hreflang="nl" href="https://reeltechstevelee.github.io/technical-nl.html"><link rel="alternate" hreflang="da" href="https://reeltechstevelee.github.io/technical-da.html"><link rel="alternate" hreflang="vi" href="https://reeltechstevelee.github.io/technical-vi.html"><link rel="alternate" hreflang="ms" href="https://reeltechstevelee.github.io/technical-ms.html"><link rel="alternate" hreflang="hi" href="https://reeltechstevelee.github.io/technical-hi.html"><link rel="alternate" hreflang="tr" href="https://reeltechstevelee.github.io/technical-tr.html"><link rel="alternate" hreflang="x-default" href="https://reeltechstevelee.github.io/technical.html"><meta property="og:type" content="website"><meta property="og:title" content="Informação técnica — Steve Lee · REEL TECH Sistema de descida de iluminação"><meta property="og:description" content="Informação técnica para sistemas de descida de iluminação REEL TECH — como calcular a distância de descida a partir da altura total, altura de trabalho e distância de suspensão"><meta property="og:url" content="https://reeltechstevelee.github.io/technical-pt.html"><meta property="og:image" content="https://reeltechstevelee.github.io/og-thumbnail.jpg"><meta property="og:image:width" content="1400"><meta property="og:image:height" content="750"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Informação técnica — Steve Lee · REEL TECH Sistema de descida de iluminação"><meta name="twitter:description" content="Informação técnica para sistemas de descida de iluminação REEL TECH — como calcular a distância de descida a partir da altura total, altura de trabalho e distância de suspensão"><meta name="twitter:image" content="https://reeltechstevelee.github.io/og-thumbnail.jpg"><!-- seo-geo:end --><!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-J4M040M4T9"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-J4M040M4T9');
+</script>
+<style>img{height:auto}.navrow{align-items:center;gap:8px 18px}.langs{margin-inline-start:auto;flex:none}.langs select{font:inherit;font-size:14px;font-weight:700;color:#10233f;background:#fff;border:1px solid #d7e1ec;border-radius:999px;padding:6px 30px 6px 12px;cursor:pointer}</style></head><body>
+
+<nav>
+<div class="navrow">
+<div class="logo"><a href="pt.html">Steve Lee · REEL TECH</a></div>
+<div class="menu">
+<a href="pt.html">Início</a><a href="pt.html">Modelos</a><a href="articles-pt.html">Artigos</a><a href="news-pt.html">Notícias</a><a href="videos-pt.html">Vídeos</a><a href="photos-pt.html">Referências</a><a href="technical-pt.html" class="active" aria-current="page">Informação técnica</a><a href="caution-pt.html">Precauções</a><a href="downloads-pt.html">Downloads</a><a href="faq-pt.html">FAQ</a><a href="contact-pt.html">Contacto</a>
+</div>
+<div class="langs"><select aria-label="Idioma" onchange="if(this.value)location.href=this.value"><option value="technical.html">English</option><option value="technical-it.html">Italiano</option><option value="technical-es.html">Español</option><option value="technical-ar.html">العربية</option><option value="technical-ja.html">日本語</option><option value="technical-zh.html">中文</option><option value="technical-de.html">Deutsch</option><option value="technical-fr.html">Français</option><option value="technical-sk.html">Slovenčina</option><option value="technical-hu.html">Magyar</option><option value="technical-cs.html">Čeština</option><option value="technical-hr.html">Hrvatski</option><option value="technical-pl.html">Polski</option><option value="technical-pt.html" selected>Português</option><option value="technical-nl.html">Nederlands</option><option value="technical-da.html">Dansk</option><option value="technical-vi.html">Tiếng Việt</option><option value="technical-ms.html">Bahasa Melayu</option><option value="technical-hi.html">हिन्दी</option><option value="technical-tr.html">Türkçe</option></select></div></div>
+</nav>
+
+<main>
+<span class="kicker">Informação técnica</span>
+<h1>Informação técnica</h1>
+<p class="subtitle">Os números por trás de uma instalação segura e fácil.</p>
+<p class="intro">Informação técnica prática para planear uma instalação de sistema de descida de iluminação REEL TECH — começando com a única medição de que cada projeto precisa: até onde a luz tem de descer.</p>
+
+<section id="lowering-distance">
+<h2>Como calcular a distância de descida</h2>
+<p class="note">A distância de descida não é simplesmente a altura do teto. Três medições decidem-na.</p>
+
+<figure class="diagram">
+<a href="technical/lowering-distance-diagram.png"><img src="technical/lowering-distance-diagram.png" alt="Diagrama que mostra altura total, altura de trabalho, distância de suspensão e distância de descida para um sistema de descida de iluminação REEL TECH" width="1164" height="800"></a>
+<figcaption>Diagrama da distância de descida — toque para o ver maior.</figcaption>
+</figure>
+
+<div class="defs">
+<div class="def">
+<h3>(1) Altura total</h3>
+<p>A altura completa do <strong>teto ao solo</strong> no ponto de instalação.</p>
+</div>
+<div class="def">
+<h3>(2) Altura de trabalho</h3>
+<p>A altura do <strong>solo até à luz descida</strong> — a altura confortável à qual a sua equipa a limpará, reparará ou substituirá de pé no solo.</p>
+</div>
+<div class="def">
+<h3>(4) Distância de suspensão</h3>
+<p>A distância do <strong>teto até à luz instalada</strong> na sua posição normal, elevada — incluindo qualquer corrente, haste ou suporte acima da luminária.</p>
+</div>
+</div>
+
+<div class="formula">
+<p class="label">Fórmula</p>
+<p class="eq">Distância de descida (3)<br>= Altura total (1) − Altura de trabalho (2) − Distância de suspensão (4)</p>
+<p class="example"><strong>Exemplo:</strong> se a altura total for 12 m, a altura de trabalho for 1,5 m e a distância de suspensão for 0,5 m, então a distância de descida é 12 − 1,5 − 0,5 = <strong>10 m</strong>.</p>
+</div>
+
+<p>Quando pedir um orçamento, diga-nos estes valores para o seu local — <strong>(1) altura total, (2) altura de trabalho e (4) distância de suspensão</strong>, todos em metros — juntamente com o tipo e peso da luminária. Com eles, podemos calcular a distância exata de descida e recomendar o modelo de sistema de descida certo para o seu projeto.</p>
+</section>
+
+<section id="safety-technics">
+<h2>Safety Technics — por que um sistema de descida REEL TECH é seguro</h2>
+<p class="note">Oito funções de segurança, começando pelo núcleo: o dispositivo de bloqueio de segurança.</p>
+
+<div class="safety">
+<figure class="safety-card core"><img src="technical/safety-locking-device.jpg" alt="Dispositivo de bloqueio de segurança REEL TECH: o mecanismo de bloqueio assentado que suporta a carga em vez do cabo" loading="lazy" width="345" height="316"><figcaption><h3>1. Dispositivo de bloqueio de segurança (núcleo)</h3><p>Quando a luz é elevada e assentada, o dispositivo de bloqueio de segurança suporta a carga — não o cabo. O cabo está sob tensão apenas enquanto se move. Esta dupla proteção impede a luz de cair.</p></figcaption></figure>
+<figure class="safety-card"><img src="technical/safety-electric-contacts.jpg" alt="Contactos elétricos circulares de um sistema de descida REEL TECH" loading="lazy" width="345" height="316"><figcaption><h3>2. Contactos elétricos</h3><p>Contactos largos, com molas individuais, para fluxo de corrente estável.</p></figcaption></figure>
+<figure class="safety-card"><img src="technical/safety-no-load.jpg" alt="Diagrama de deteção sem carga: o sistema de descida para quando a luz alcança o solo" loading="lazy" width="345" height="316"><figcaption><h3>3. Deteção sem carga</h3><p>Para automaticamente se a luz tocar no solo ou num obstáculo.</p></figcaption></figure>
+<figure class="safety-card"><img src="technical/safety-over-load.jpg" alt="Diagrama de deteção de sobrecarga: o sistema de descida para quando a luz fica presa num obstáculo" loading="lazy" width="345" height="316"><figcaption><h3>4. Deteção de sobrecarga</h3><p>Para automaticamente se a luz ficar presa em algo.</p></figcaption></figure>
+<figure class="safety-card"><img src="technical/safety-auto-stop.jpg" alt="Diagrama de paragem automática: luzes a parar numa altura de descida definida" loading="lazy" width="345" height="316"><figcaption><h3>5. Paragem automática</h3><p>Defina a altura de descida uma vez; para aí todas as vezes.</p></figcaption></figure>
+<figure class="safety-card"><img src="technical/safety-no-spark.jpg" alt="Sistema de desligamento de alimentação sem faísca nos contactos do sistema de descida" loading="lazy" width="345" height="316"><figcaption><h3>6. Sem faísca</h3><p>A alimentação é cortada nos contactos, pelo que não há faísca mesmo se descida enquanto acesa.</p></figcaption></figure>
+<figure class="safety-card"><img src="technical/safety-overheat.jpg" alt="Diagrama de deteção de sobreaquecimento: o sistema de descida para se o motor sobreaquecer" loading="lazy" width="345" height="316"><figcaption><h3>7. Deteção de sobreaquecimento</h3><p>A temperatura do motor é monitorizada e para se sobreaquecer.</p></figcaption></figure>
+<figure class="safety-card"><img src="technical/safety-ascend-stop.jpg" alt="Diagrama de deteção de paragem de subida: o sistema de descida para quando totalmente assentado" loading="lazy" width="345" height="316"><figcaption><h3>8. Deteção de paragem de subida</h3><p>Para automaticamente quando totalmente assentado.</p></figcaption></figure>
+</div>
+</section>
+
+<section id="control-device">
+<h2>Dispositivo de controlo — opere cada luz a partir do solo</h2>
+<p class="note">Escolha o método de controlo que se adequa ao seu local: um comando portátil, um painel sem fios montado na parede ou o seu próprio interruptor ou painel com fios.</p>
+
+<div class="control">
+<figure class="control-card"><img src="technical/control-remote-control-unit.jpg" alt="Controlador portátil Remote Control Unit (RCU) REEL TECH" loading="lazy" width="248" height="288"><figcaption><h3>1. Remote Control Unit (RCU)</h3><p>Controlo individual, em grupo e de todos — luz ON/OFF, subir/descer e definir a altura de descida.</p></figcaption></figure>
+<figure class="control-card"><img src="technical/control-wireless-control-panel.jpg" alt="Wireless Control Panel REEL TECH para montagem na parede" loading="lazy" width="323" height="322"><figcaption><h3>2. Wireless Control Panel</h3><p>Montado na parede, com as mesmas funções que o RCU — e sem risco de o perder.</p></figcaption></figure>
+<figure class="control-card"><img src="technical/control-wired-connection.jpg" alt="Diagrama que mostra o cabo manual do sistema de descida ligado a um interruptor ou painel do local" loading="lazy" width="695" height="298"><figcaption><h3>3. Ligação com fios</h3><p>A REEL TECH não fornece um painel de controlo com fios. No local, ligue o cabo manual do sistema de descida ao seu próprio interruptor ou painel — o controlo com fios e sem fios pode ser utilizado em conjunto.</p></figcaption></figure>
+</div>
+</section>
+
+<section id="compact-parts">
+<h2>Dentro de um sistema de descida REEL TECH — tipo Compact</h2>
+<p class="note">Um exemplo representativo: o tipo Compact (CSI-12 / CDI-15) com cada peça nomeada — tampa superior, dispositivo de bloqueio de segurança, contactos elétricos circulares, cabo de suspensão e tampa inferior standard. Toque no diagrama para o ver maior.</p>
+<figure class="diagram">
+<a href="technical/compact-parts-diagram.jpg"><img src="technical/compact-parts-diagram.jpg" alt="Diagrama de peças do sistema de descida REEL TECH do tipo Compact que nomeia a tampa superior, dispositivo de bloqueio de segurança, contactos elétricos circulares, cabo de suspensão e tampa inferior" loading="lazy" width="2196" height="2175"></a>
+<figcaption>Tipo Compact (CSI-12 / CDI-15) — diagrama de peças do produto.</figcaption>
+</figure>
+</section>
+
+<section id="installation-brackets">
+<h2>Exemplos de instalação por tipo de produto</h2>
+<p class="note">Cada teto é diferente. Encontre o seu tipo de sistema de descida abaixo para ver como pode ficar sob cada estrutura de teto — betão, viga em H, tubo, painel e mais.</p>
+
+<div class="install-types">
+<figure class="install-type"><a href="technical/install-type-mini.jpg"><img src="technical/install-type-mini.jpg" alt="Diagramas de exemplos de instalação do tipo Mini para sistemas de descida REEL TECH" loading="lazy" width="2144" height="814"></a><figcaption><h3>Tipo Mini</h3><p>Teto de betão, suporte doméstico, downlight de 6/8 polegadas, montagem embutida e exemplos de instalação doméstica. Toque no diagrama para o ver maior.</p></figcaption></figure>
+<figure class="install-type"><a href="technical/install-type-compact.jpg"><img src="technical/install-type-compact.jpg" alt="Diagramas de exemplos de instalação do tipo Compact para sistemas de descida REEL TECH" loading="lazy" width="2144" height="814"></a><figcaption><h3>Tipo Compact</h3><p>Exemplos de instalação em tubo retangular, teto de betão, estrutura, viga em H, tubo e calha. Toque no diagrama para o ver maior.</p></figcaption></figure>
+<figure class="install-type"><a href="technical/install-type-hook-up.jpg"><img src="technical/install-type-hook-up.jpg" alt="Diagramas de exemplos de instalação do tipo Hook-up para sistemas de descida REEL TECH" loading="lazy" width="2144" height="851"></a><figcaption><h3>Tipo Hook-up</h3><p>Exemplos de instalação em teto de betão, tubo, viga em H, braçadeira em C, braçadeira retangular e ventilador de circulação de ar. Toque no diagrama para o ver maior.</p></figcaption></figure>
+<figure class="install-type"><a href="technical/install-type-heavy-duty.jpg"><img src="technical/install-type-heavy-duty.jpg" alt="Diagramas de exemplos de instalação do tipo Heavy Duty para sistemas de descida REEL TECH" loading="lazy" width="2144" height="814"></a><figcaption><h3>Tipo Heavy Duty</h3><p>Exemplos de instalação com braçadeira em C, viga em H, tubo, teto de betão, painel em arco e olhal. Toque no diagrama para o ver maior.</p></figcaption></figure>
+<figure class="install-type"><a href="technical/install-type-super-heavy-duty.jpg"><img src="technical/install-type-super-heavy-duty.jpg" alt="Diagramas de exemplos de instalação do tipo Super Heavy Duty para sistemas de descida REEL TECH" loading="lazy" width="2144" height="851"></a><figcaption><h3>Tipo Super Heavy Duty</h3><p>Exemplos de instalação em teto de betão, montagem embutida, manilha e viga em H. Toque no diagrama para o ver maior.</p></figcaption></figure>
+<figure class="install-type"><a href="technical/install-type-cctv.jpg"><img src="technical/install-type-cctv.jpg" alt="Diagramas de exemplos de instalação do tipo CCTV para sistemas de descida REEL TECH" loading="lazy" width="1143" height="712"></a><figcaption><h3>Tipo CCTV</h3><p>Exemplos de instalação CCTV do tipo placa e do tipo dome. Toque no diagrama para o ver maior.</p></figcaption></figure>
+<figure class="install-type"><a href="technical/install-type-led.jpg"><img src="technical/install-type-led.jpg" alt="Diagramas de exemplos de instalação de iluminação LED para sistemas de descida REEL TECH" loading="lazy" width="2144" height="814"></a><figcaption><h3>Iluminação LED</h3><p>Exemplos de instalação montada na parede, standard, embutida, painel em arco, tubo e viga em H. Toque no diagrama para o ver maior.</p></figcaption></figure>
+</div>
+
+<h3 class="subhead">Suportes de instalação por estrutura de teto</h3>
+<p class="note">O suporte é escolhido para corresponder à estrutura do seu teto. Estes diagramas mostram como o sistema de descida fica sob cada uma.</p>
+
+<div class="brackets">
+<figure class="bracket"><img src="technical/install-smb.jpg" alt="Diagrama de instalação: sistema de descida montado sob um teto de betão com suporte SMB" loading="lazy" width="382" height="340"><figcaption><h3>Teto de betão — SMB</h3></figcaption></figure>
+<figure class="bracket"><img src="technical/install-fab.jpg" alt="Diagrama de instalação: sistema de descida sob um teto de betão com suportes de ângulo plano FAB" loading="lazy" width="344" height="340"><figcaption><h3>Teto de betão — FAB</h3></figcaption></figure>
+<figure class="bracket"><img src="technical/install-rmp.jpg" alt="Diagrama de instalação: sistema de descida suspenso abaixo de um teto de betão com RMP" loading="lazy" width="382" height="340"><figcaption><h3>Teto de betão — RMP</h3></figcaption></figure>
+<figure class="bracket"><img src="technical/install-hmb.jpg" alt="Diagrama de instalação: sistema de descida fixo sob uma viga em H com HMB" loading="lazy" width="280" height="340"><figcaption><h3>Viga em H — HMB</h3></figcaption></figure>
+<figure class="bracket"><img src="technical/install-hhb.jpg" alt="Diagrama de instalação: sistema de descida pendurado numa viga em H com suporte de braçadeira HHB" loading="lazy" width="294" height="376"><figcaption><h3>Viga em H — HHB</h3></figcaption></figure>
+<figure class="bracket"><img src="technical/install-hab.jpg" alt="Diagrama de instalação: sistema de descida sob uma viga em H inclinada com suporte de ângulo HAB" loading="lazy" width="331" height="376"><figcaption><h3>Viga em H inclinada — HAB</h3></figcaption></figure>
+<figure class="bracket"><img src="technical/install-pmb.jpg" alt="Diagrama de instalação: sistema de descida pendurado num tubo redondo com suporte PMB de parafuso em U" loading="lazy" width="294" height="376"><figcaption><h3>Tubo — PMB</h3></figcaption></figure>
+<figure class="bracket"><img src="technical/install-apb.jpg" alt="Diagrama de instalação: sistema de descida sob um teto de painel em arco com APB" loading="lazy" width="421" height="376"><figcaption><h3>Painel em arco — APB</h3></figcaption></figure>
+</div>
+
+<p class="disclaimer">A instalação é da responsabilidade do cliente; estes exemplos são para referência de ideias. Confirme o método final para a estrutura do seu teto com Steve Lee.</p>
+</section>
+
+<section id="data-sheets">
+<!-- data-sheets:start -->
+<div class="data-sheets" style="margin:28px 0"><h2 style="color:#10233f;font-size:24px;margin-bottom:6px">Fichas técnicas</h2><p style="color:#46586f;font-size:16px;margin-bottom:16px">Descarregue a ficha técnica de cada tipo de produto (PDF).</p><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px"><a href="downloads/reel-tech-data-sheet-mini-pt.pdf" download target="_blank" rel="noopener" style="display:block;background:#f2f7fd;border:1px solid #d7e3f0;border-top:4px solid #ffd34d;border-radius:12px;padding:16px 18px;text-decoration:none;color:#10233f"><span style="display:block;font-weight:800;font-size:17px;line-height:1.35">Mini</span><span style="display:block;margin-top:6px;color:#8a6400;font-weight:700;font-size:14px">Descarregar PDF ↓</span></a><a href="downloads/reel-tech-data-sheet-compact-pt.pdf" download target="_blank" rel="noopener" style="display:block;background:#f2f7fd;border:1px solid #d7e3f0;border-top:4px solid #ffd34d;border-radius:12px;padding:16px 18px;text-decoration:none;color:#10233f"><span style="display:block;font-weight:800;font-size:17px;line-height:1.35">Compact</span><span style="display:block;margin-top:6px;color:#8a6400;font-weight:700;font-size:14px">Descarregar PDF ↓</span></a><a href="downloads/reel-tech-data-sheet-hook-up-pt.pdf" download target="_blank" rel="noopener" style="display:block;background:#f2f7fd;border:1px solid #d7e3f0;border-top:4px solid #ffd34d;border-radius:12px;padding:16px 18px;text-decoration:none;color:#10233f"><span style="display:block;font-weight:800;font-size:17px;line-height:1.35">Hook-up</span><span style="display:block;margin-top:6px;color:#8a6400;font-weight:700;font-size:14px">Descarregar PDF ↓</span></a><a href="downloads/reel-tech-data-sheet-heavy-duty-basic-pt.pdf" download target="_blank" rel="noopener" style="display:block;background:#f2f7fd;border:1px solid #d7e3f0;border-top:4px solid #ffd34d;border-radius:12px;padding:16px 18px;text-decoration:none;color:#10233f"><span style="display:block;font-weight:800;font-size:17px;line-height:1.35">Heavy Duty Basic</span><span style="display:block;margin-top:6px;color:#8a6400;font-weight:700;font-size:14px">Descarregar PDF ↓</span></a><a href="downloads/reel-tech-data-sheet-heavy-duty-multi-contact-pt.pdf" download target="_blank" rel="noopener" style="display:block;background:#f2f7fd;border:1px solid #d7e3f0;border-top:4px solid #ffd34d;border-radius:12px;padding:16px 18px;text-decoration:none;color:#10233f"><span style="display:block;font-weight:800;font-size:17px;line-height:1.35">Heavy Duty Multi-contact</span><span style="display:block;margin-top:6px;color:#8a6400;font-weight:700;font-size:14px">Descarregar PDF ↓</span></a><a href="downloads/reel-tech-data-sheet-super-heavy-duty-pt.pdf" download target="_blank" rel="noopener" style="display:block;background:#f2f7fd;border:1px solid #d7e3f0;border-top:4px solid #ffd34d;border-radius:12px;padding:16px 18px;text-decoration:none;color:#10233f"><span style="display:block;font-weight:800;font-size:17px;line-height:1.35">Super Heavy Duty</span><span style="display:block;margin-top:6px;color:#8a6400;font-weight:700;font-size:14px">Descarregar PDF ↓</span></a></div></div>
+<!-- data-sheets:end -->
+</section>
+
+<div class="cta">
+<p>A planear um projeto com tetos altos?</p>
+<p>Envie-me a sua altura total, altura de trabalho e distância de suspensão através da <a href="contact-pt.html">página de contacto</a>, ou email <a href="mailto:steve@reeltech.co.kr">steve@reeltech.co.kr</a>, e ajudá-lo-ei a encontrar o sistema de descida certo para o seu espaço.</p>
+</div>
+</main>
+
+<footer>
+<p>Steve Lee · Diretor de Vendas Internacionais · REEL TECH CO., LTD. · <a href="mailto:steve@reeltech.co.kr">steve@reeltech.co.kr</a> · <a href="https://www.reeltech.co.kr/">www.reeltech.co.kr</a></p>
+<p>Esta é a página pessoal de Steve Lee, não a página oficial da REEL TECH.</p>
+</footer>
+
+
+<!-- floating-contact:start -->
+<style>
+.fc-stack{position:fixed;right:14px;bottom:calc(14px + env(safe-area-inset-bottom));z-index:9999;display:flex;flex-direction:column;gap:8px;align-items:center}
+.fc-btn{width:44px;height:44px;border-radius:50%;display:flex;align-items:center;justify-content:center;text-decoration:none;box-shadow:0 4px 14px rgba(16,35,63,.25);border:1px solid rgba(16,35,63,.15);cursor:pointer;padding:0}
+.fc-btn svg{width:22px;height:22px;fill:currentColor;display:block}
+.fc-wa{background:#25d366;color:#fff}
+.fc-mail{background:#10233f;color:#fff}
+.fc-linkedin{background:#0a66c2;color:#fff}
+.fc-label{background:#10233f;color:#fff;font-size:12px;font-weight:700;line-height:1;padding:7px 10px;border-radius:999px;box-shadow:0 4px 14px rgba(16,35,63,.25);white-space:nowrap;position:relative}
+.fc-label::after{content:"";position:absolute;left:50%;bottom:-4px;width:8px;height:8px;background:#10233f;transform:translateX(-50%) rotate(45deg)}
+.fc-top{background:#fff;color:#10233f;opacity:0;pointer-events:none;transform:translateY(6px);transition:opacity .25s,transform .25s}
+.fc-top.fc-show{opacity:1;pointer-events:auto;transform:none}
+@media(max-width:640px){.fc-stack{right:10px;bottom:calc(10px + env(safe-area-inset-bottom))}.fc-btn{width:40px;height:40px}.fc-btn svg{width:20px;height:20px}}
+</style>
+<div class="fc-stack" aria-label="Contacto rápido">
+<div class="fc-label">Contacto</div>
+<a class="fc-btn fc-wa" href="https://wa.me/821040171117" target="_blank" rel="noopener" aria-label="Conversar no WhatsApp" title="WhatsApp"><svg viewbox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.3z"></path></svg></a>
+<a class="fc-btn fc-mail" href="mailto:steve@reeltech.co.kr" aria-label="Email steve@reeltech.co.kr" title="steve@reeltech.co.kr"><svg viewbox="0 0 24 24" aria-hidden="true"><path d="M2 5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5zm10 7.4L4.2 6h15.6L12 12.4zM4 8.1V18h16V8.1l-8 6.6-8-6.6z"></path></svg></a>
+<a class="fc-btn fc-linkedin" href="https://www.linkedin.com/in/vitabin5/" target="_blank" rel="noopener" aria-label="Steve Lee no LinkedIn" title="LinkedIn"><svg viewbox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"></path></svg></a>
+<button class="fc-btn fc-top" id="fcTop" type="button" aria-label="Voltar ao topo" title="Topo"><svg viewbox="0 0 24 24" aria-hidden="true"><path d="M12 5l7 7-1.4 1.4L13 8.8V20h-2V8.8l-4.6 4.6L5 12l7-7z"></path></svg></button>
+</div>
+<script>
+(function(){var b=document.getElementById('fcTop');function t(){b.classList.toggle('fc-show',window.scrollY>400);}window.addEventListener('scroll',t,{passive:true});t();b.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});})();
+</script>
+<!-- floating-contact:end -->
+</body></html>

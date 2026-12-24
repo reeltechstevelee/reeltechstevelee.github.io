@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="hu"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CCTV kameraemelő — Engedje le a PTZ kamerákat a talajra | REEL TECH</title>
+<meta name="description" content="A REEL TECH CCTV kameraemelője oszlopokról és magas helyekről engedi le a CCTV és PTZ kamerákat a talajra, létra vagy emelőkosaras jármű nélküli biztonságos karbantartáshoz.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&amp;family=Inter:wght@400;600;800&amp;display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&amp;family=Inter:wght@400;600;800&amp;display=swap" rel="stylesheet"></noscript>
+<style>
+*{margin:0;box-sizing:border-box}
+body{font-family:Inter,Arial,sans-serif;color:#16233a;line-height:1.75;background:#fff;font-size:19px}
+nav{position:sticky;top:0;z-index:10;background:#10233f;color:#fff;padding:14px 6vw}
+.navrow{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.logo{font-weight:800;letter-spacing:.04em}.logo a{color:#fff;text-decoration:none}
+.menu{display:flex;flex-wrap:wrap;gap:4px 18px}.menu a{color:#d7dee8;text-decoration:none;font-size:15px;font-weight:600}
+.menu a:hover{color:#ffd34d}.menu a.active{color:#ffd34d;border-bottom:3px solid #ffd34d;padding-bottom:2px}
+.langs{display:flex;flex-wrap:wrap;gap:4px 0;margin-top:8px}.langs a{color:#aebdd2;text-decoration:none;margin-right:14px;font-size:13.5px}
+.langs a:hover{color:#ffd34d}.langs a.active{color:#fff;font-weight:800;border-bottom:3px solid #ffd34d;padding-bottom:2px}
+main{max-width:1100px;margin:0 auto;padding:56px 6vw 72px}
+.kicker{display:inline-block;background:#10233f;color:#ffd34d;padding:6px 16px;border-radius:999px;letter-spacing:.16em;text-transform:uppercase;font-size:14px;font-weight:900}
+h1{font-size:clamp(32px,5vw,52px);line-height:1.12;color:#10233f;margin:20px 0 12px}
+.subtitle{font-family:Caveat,cursive;font-size:clamp(24px,3vw,32px);color:#e0a800;line-height:1.4;margin-bottom:20px}
+.intro{color:#243a57;max-width:820px;margin-bottom:36px}
+section{margin-bottom:48px;scroll-margin-top:110px}
+section h2{font-size:clamp(24px,3.4vw,34px);color:#10233f;margin-bottom:8px}
+section .note{color:#46586f;font-size:16px;margin-bottom:22px}
+.diagram{background:#fff;border:1px solid #e1e9f2;border-top:5px solid #ffd34d;border-radius:14px;overflow:hidden;box-shadow:0 8px 22px rgba(16,35,63,.08);margin-bottom:28px}
+.diagram img{width:100%;height:auto;display:block}
+.diagram figcaption{padding:10px 14px;font-size:14px;font-weight:600;color:#243a57;background:linear-gradient(180deg,#fff,#f2f7fd)}
+.defs{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-bottom:28px}
+.def{background:#f2f7fd;border:1px solid #e1e9f2;border-radius:14px;padding:20px 22px}
+.def h3{font-size:18px;color:#10233f;margin-bottom:6px}
+.def p{color:#243a57;font-size:16.5px}
+.formula{background:#10233f;color:#fff;border-radius:16px;padding:28px;margin-bottom:28px}
+.formula .label{color:#ffd34d;font-size:14px;font-weight:900;letter-spacing:.14em;text-transform:uppercase;margin-bottom:8px}
+.formula .eq{font-size:clamp(20px,3.2vw,30px);font-weight:800;line-height:1.4}
+.formula .example{color:#d7dee8;margin-top:14px;font-size:17px}
+.formula .example strong{color:#ffd34d}
+.brackets{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px;margin-bottom:24px}
+.bracket{background:#f2f7fd;border:1px solid #e1e9f2;border-radius:14px;overflow:hidden}
+.bracket img{width:100%;height:auto;display:block;background:#fff}
+.bracket figcaption{padding:12px 16px}
+.bracket h3{font-size:17px;color:#10233f;margin-bottom:4px}
+.bracket p{color:#243a57;font-size:15px;line-height:1.55}
+.install-types{display:grid;gap:22px;margin-bottom:36px}
+.install-type{background:#f2f7fd;border:1px solid #e1e9f2;border-radius:14px;overflow:hidden}
+.install-type img{width:100%;height:auto;display:block;background:#fff}
+.install-type figcaption{padding:14px 18px}
+.install-type h3{font-size:19px;color:#10233f}
+.install-type p{color:#46586f;font-size:15px}
+.subhead{font-size:22px;color:#10233f;margin:8px 0 16px}
+.disclaimer{background:#fff8e1;border:1px solid #f0d98c;border-radius:14px;padding:20px 24px;color:#243a57;font-size:16.5px}
+.safety{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.safety-card{background:#f2f7fd;border:1px solid #e1e9f2;border-radius:14px;overflow:hidden}
+.safety-card img{width:100%;height:auto;display:block;background:#fff}
+.safety-card figcaption{padding:14px 18px}
+.safety-card h3{font-size:17px;color:#10233f;margin-bottom:4px}
+.safety-card p{color:#243a57;font-size:15px;line-height:1.55}
+.safety-card.core{grid-column:span 2;background:#10233f;border-color:#10233f}
+.safety-card.core figcaption{padding:20px 24px}
+.safety-card.core h3{color:#ffd34d;font-size:22px}
+.safety-card.core p{color:#eef3fa;font-size:17px}
+@media(max-width:640px){.safety-card.core{grid-column:span 1}}
+.control{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.control-card{background:#f2f7fd;border:1px solid #e1e9f2;border-radius:14px;overflow:hidden}
+.control-card img{width:100%;height:260px;object-fit:contain;display:block;background:#fff;padding:14px}
+.control-card figcaption{padding:16px 18px}
+.control-card h3{font-size:18px;color:#10233f;margin-bottom:6px}
+.control-card p{color:#243a57;font-size:15.5px;line-height:1.6}
+.cta{margin-top:44px;padding:28px;background:#10233f;border-radius:16px;color:#fff}
+.cta p{color:#d7dee8;margin-bottom:14px}.cta a{color:#ffd34d;font-weight:700}
+footer{background:#fff;color:#46586f;padding:36px 6vw;font-size:14.5px;border-top:1px solid #e1e9f2}
+footer a{color:#0d5cab}
+@media(max-width:820px){body{font-size:17.5px}.menu{gap:4px 12px}}
+
+.warn-banner{background:#c62828;color:#fff;border-radius:16px;padding:26px 28px;margin-bottom:32px}
+.warn-banner h2{color:#fff;font-size:clamp(24px,3.6vw,36px);line-height:1.25;margin-bottom:6px}
+.warn-banner p{color:#ffe9e9;font-size:18px;font-weight:700}
+.caution-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px;margin-bottom:32px}
+.caution-card{background:#fff8e1;border:1px solid #f0d98c;border-top:5px solid #c62828;border-radius:14px;overflow:hidden}
+.caution-card.wide{grid-column:span 2}
+@media(max-width:700px){.caution-card.wide{grid-column:span 1}}
+.caution-card img{width:100%;height:250px;object-fit:contain;display:block;background:#fff}
+.caution-card.wide img{object-fit:cover}
+.caution-card figcaption{padding:16px 18px}
+.caution-card h3{font-size:18px;color:#8e1414;line-height:1.45}
+</style><style>/* nav-visibility-v1 */
+nav{position:sticky!important;top:0;left:auto;right:auto;z-index:1000;background:rgba(255,255,255,.97)!important;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:0 2px 16px rgba(16,35,63,.20);color:#10233f!important;padding:12px 6vw!important;display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center;justify-content:space-between}
+.navrow{flex:1 1 100%}
+.logo,.logo a{color:#10233f!important;font-size:16px;font-weight:800}
+.menu{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center}
+.menu a{color:#10233f!important;font-size:16px;font-weight:750;text-decoration:none;padding:4px 2px;border-bottom:3px solid transparent}
+.menu a:hover{color:#10233f!important;border-bottom-color:#ffd34d}
+.menu a.active{color:#10233f!important;border-bottom:3px solid #ffd34d}
+.langs{display:flex;flex-wrap:wrap;gap:4px 0;align-items:center}
+.langs a{color:#243a57!important;font-size:14px;font-weight:600;text-decoration:none}
+.langs a:hover{color:#8a6400!important}
+.langs a.active{color:#10233f!important;font-weight:800;border-bottom:3px solid #ffd34d}
+.hero{padding-top:56px!important;min-height:calc(100vh - 64px)}
+[id]{scroll-margin-top:120px}
+@media(max-width:820px){nav{padding:10px 4vw!important;gap:6px 14px}.menu{gap:4px 14px}.menu a{font-size:15px}.langs a{font-size:13px}.hero{padding-top:40px!important}[id]{scroll-margin-top:170px}}
+</style><style>.menu a[href$="contact.html"],.menu a[href*="contact-"]{background:#f5b301;color:#0a2540!important;font-weight:800;padding:6px 14px;border-radius:999px}.menu a[href$="contact.html"]:hover{background:#ffcf3f}</style><style>
+.faq-item{background:#f2f7fd;border:1px solid #e1e9f2;border-radius:14px;padding:20px 24px;margin-bottom:16px}
+.faq-item h3{font-size:19px;color:#10233f;margin-bottom:8px;line-height:1.45}
+.faq-item p{color:#243a57;font-size:16.5px}
+</style><link rel="canonical" href="https://reeltechstevelee.github.io/cctv-camera-lifter-hu.html"><link rel="alternate" hreflang="en" href="https://reeltechstevelee.github.io/cctv-camera-lifter.html"><link rel="alternate" hreflang="it" href="https://reeltechstevelee.github.io/cctv-camera-lifter-it.html"><link rel="alternate" hreflang="es" href="https://reeltechstevelee.github.io/cctv-camera-lifter-es.html"><link rel="alternate" hreflang="ar" href="https://reeltechstevelee.github.io/cctv-camera-lifter-ar.html"><link rel="alternate" hreflang="ja" href="https://reeltechstevelee.github.io/cctv-camera-lifter-ja.html"><link rel="alternate" hreflang="zh" href="https://reeltechstevelee.github.io/cctv-camera-lifter-zh.html"><link rel="alternate" hreflang="de" href="https://reeltechstevelee.github.io/cctv-camera-lifter-de.html"><link rel="alternate" hreflang="fr" href="https://reeltechstevelee.github.io/cctv-camera-lifter-fr.html"><link rel="alternate" hreflang="sk" href="https://reeltechstevelee.github.io/cctv-camera-lifter-sk.html"><link rel="alternate" hreflang="hu" href="https://reeltechstevelee.github.io/cctv-camera-lifter-hu.html"><link rel="alternate" hreflang="cs" href="https://reeltechstevelee.github.io/cctv-camera-lifter-cs.html"><link rel="alternate" hreflang="hr" href="https://reeltechstevelee.github.io/cctv-camera-lifter-hr.html"><link rel="alternate" hreflang="pl" href="https://reeltechstevelee.github.io/cctv-camera-lifter-pl.html"><link rel="alternate" hreflang="pt" href="https://reeltechstevelee.github.io/cctv-camera-lifter-pt.html"><link rel="alternate" hreflang="nl" href="https://reeltechstevelee.github.io/cctv-camera-lifter-nl.html"><link rel="alternate" hreflang="da" href="https://reeltechstevelee.github.io/cctv-camera-lifter-da.html"><link rel="alternate" hreflang="vi" href="https://reeltechstevelee.github.io/cctv-camera-lifter-vi.html"><link rel="alternate" hreflang="ms" href="https://reeltechstevelee.github.io/cctv-camera-lifter-ms.html"><link rel="alternate" hreflang="hi" href="https://reeltechstevelee.github.io/cctv-camera-lifter-hi.html"><link rel="alternate" hreflang="tr" href="https://reeltechstevelee.github.io/cctv-camera-lifter-tr.html"><link rel="alternate" hreflang="x-default" href="https://reeltechstevelee.github.io/cctv-camera-lifter.html"><meta property="og:type" content="website"><meta property="og:title" content="CCTV kameraemelő — Engedje le a PTZ kamerákat a talajra | REEL TECH"><meta property="og:description" content="A REEL TECH CCTV kameraemelője oszlopokról és magas helyekről engedi le a CCTV és PTZ kamerákat a talajra, létra vagy emelőkosaras jármű nélküli biztonságos karbantartáshoz."><meta property="og:url" content="https://reeltechstevelee.github.io/cctv-camera-lifter-hu.html"><meta property="og:image" content="https://reeltechstevelee.github.io/photos/cctv-lifter-reel-tech-reference-08.jpg"><meta property="og:image:width" content="960"><meta property="og:image:height" content="720"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="CCTV kameraemelő — Engedje le a PTZ kamerákat a talajra | REEL TECH"><meta name="twitter:description" content="A REEL TECH CCTV kameraemelője oszlopokról és magas helyekről engedi le a CCTV és PTZ kamerákat a talajra, létra vagy emelőkosaras jármű nélküli biztonságos karbantartáshoz."><meta name="twitter:image" content="https://reeltechstevelee.github.io/photos/cctv-lifter-reel-tech-reference-08.jpg"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Product", "name": "REEL TECH CCTV kameraemelő", "description": "A REEL TECH CCTV kameraemelője oszlopokról és magas helyekről engedi le a CCTV és PTZ kamerákat a talajra, létra vagy emelőkosaras jármű nélküli biztonságos karbantartáshoz.", "brand": {"@type": "Brand", "name": "REEL TECH"}, "category": "CCTV kameraleengedő rendszer", "url": "https://reeltechstevelee.github.io/cctv-camera-lifter-hu.html"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Mi az a CCTV kameraemelő?", "acceptedAnswer": {"@type": "Answer", "text": "A CCTV kameraemelő távirányítással engedi le a CCTV vagy PTZ kamerát egy oszlopról vagy magas helyről a talajra tisztításhoz, javításhoz és cseréhez, majd létra vagy emelőkosaras jármű nélkül visszaemeli."}}, {"@type": "Question", "name": "Használható kültéren a CCTV emelő?", "acceptedAnswer": {"@type": "Answer", "text": "A kültéri CCTV emelőket főként házzal és eresszel szerelik fel az eső, a szél és a por ellen. Ház a Mini, Compact és Hook-up típusokhoz érhető el; először küldje el Steve-nek a helyszín környezetét."}}, {"@type": "Question", "name": "Milyen információkra van szükség CCTV kameraemelő kiválasztásához?", "acceptedAnswer": {"@type": "Answer", "text": "Küldje el a kamera modelljét, a házzal és tartóval együtt számított összsúlyt, a leengedési magasságot, a táp- és hálózati megoldást, a mennyiséget és a projekt helyszínét. Steve elbírálja a megfelelő emelőtípust."}}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Főoldal", "item": "https://reeltechstevelee.github.io/"}, {"@type": "ListItem", "position": 2, "name": "CCTV kameraemelő", "item": "https://reeltechstevelee.github.io/cctv-camera-lifter.html"}]}</script><!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-J4M040M4T9"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-J4M040M4T9');
+</script>
+<style>img{height:auto}.navrow{align-items:center;gap:8px 18px}.langs{margin-inline-start:auto;flex:none}.langs select{font:inherit;font-size:14px;font-weight:700;color:#10233f;background:#fff;border:1px solid #d7e1ec;border-radius:999px;padding:6px 30px 6px 12px;cursor:pointer}</style><style>.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:34px;align-items:center;margin-bottom:48px}.hero-grid img{width:100%;height:auto;border-radius:16px;box-shadow:0 10px 28px rgba(16,35,63,.16)}.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}.btn{display:inline-block;background:#f5b301;color:#10233f!important;font-weight:800;text-decoration:none;padding:12px 20px;border-radius:999px}.btn.secondary{background:#10233f;color:#fff!important}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}.card{background:#f2f7fd;border:1px solid #e1e9f2;border-top:5px solid #ffd34d;border-radius:14px;padding:20px}.card h3{color:#10233f;margin-bottom:6px}.card p{color:#243a57;font-size:16px}table{width:100%;border-collapse:collapse;background:#fff;border:1px solid #d7e3f0;border-radius:14px;overflow:hidden}th,td{padding:14px 16px;border-bottom:1px solid #e1e9f2;text-align:left}th{background:#10233f;color:#fff}td{color:#243a57}.photos{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}.photos figure{background:#f2f7fd;border:1px solid #e1e9f2;border-radius:14px;overflow:hidden}.photos img{width:100%;height:240px;object-fit:cover;display:block}.photos figcaption{padding:12px 16px;font-size:15px;color:#243a57}.quote{background:#fff8e1;border:1px solid #f0d98c;border-radius:14px;padding:22px 26px}.quote ol{margin-left:22px;color:#243a57}@media(max-width:820px){.hero-grid{grid-template-columns:1fr}table{font-size:15px}th,td{padding:10px}}</style></head><body>
+
+<nav>
+<div class="navrow">
+<div class="logo"><a href="hu.html">Steve Lee · REEL TECH</a></div>
+<div class="menu">
+<a href="hu.html">Főoldal</a><a href="hu.html#models">Modellek</a><a href="articles-hu.html">Cikkek</a><a href="news-hu.html">Hírek</a><a href="videos-hu.html">Videók</a><a href="photos-hu.html">Referenciák</a><a href="technical-hu.html">Műszaki információk</a><a href="caution-hu.html">Figyelmeztetések</a><a href="downloads-hu.html">Letöltések</a><a href="faq-hu.html">GYIK</a><a href="contact-hu.html">Kapcsolat</a>
+</div>
+<div class="langs"><select aria-label="Nyelv" onchange="if(this.value)location.href=this.value"><option value="cctv-camera-lifter.html">English</option><option value="cctv-camera-lifter-it.html">Italiano</option><option value="cctv-camera-lifter-es.html">Español</option><option value="cctv-camera-lifter-ar.html">العربية</option><option value="cctv-camera-lifter-ja.html">日本語</option><option value="cctv-camera-lifter-zh.html">中文</option><option value="cctv-camera-lifter-de.html">Deutsch</option><option value="cctv-camera-lifter-fr.html">Français</option><option value="cctv-camera-lifter-sk.html">Slovenčina</option><option value="cctv-camera-lifter-hu.html" selected>Magyar</option><option value="cctv-camera-lifter-cs.html">Čeština</option><option value="cctv-camera-lifter-hr.html">Hrvatski</option><option value="cctv-camera-lifter-pl.html">Polski</option><option value="cctv-camera-lifter-pt.html">Português</option><option value="cctv-camera-lifter-nl.html">Nederlands</option><option value="cctv-camera-lifter-da.html">Dansk</option><option value="cctv-camera-lifter-vi.html">Tiếng Việt</option><option value="cctv-camera-lifter-ms.html">Bahasa Melayu</option><option value="cctv-camera-lifter-hi.html">हिन्दी</option><option value="cctv-camera-lifter-tr.html">Türkçe</option></select></div></div>
+</nav>
+
+<main>
+<div class="hero-grid"><div>
+<span class="kicker">CCTV kameraemelő</span>
+<h1>CCTV kameraemelő oszlopokhoz, épületekhez és ipari területekhez</h1>
+<p class="subtitle">Engedje le a kamerát. Tartsa karban a talajról.</p>
+<p class="intro">Egy REEL TECH <strong>CCTV kameraemelő</strong> távirányítással engedi le a CCTV és PTZ kamerákat magas oszlopokról, épületekről, állomásokról, parkolóterületekről és ipari területekről a talajra. Tisztítsa meg a lencsét, javítsa vagy cserélje ki a kamerát szemmagasságban — létra vagy emelőkosaras jármű nélkül.</p>
+<div class="btns"><a class="btn" href="https://forms.gle/hPtkjec8QPpPT4z69" target="_blank" rel="noopener">Érdeklődés küldése</a><a class="btn secondary" href="photos-hu.html#cctv-lifter">CCTV referenciák megtekintése</a></div>
+</div><img src="photos/cctv-lifter-reel-tech-reference-08.jpg" alt="Kültéri CCTV kamera oszlopon, REEL TECH CCTV kameraemelővel" width="960" height="720"></div>
+
+<section><h2>Miért használnak a helyszínek CCTV kameraleengedő rendszert?</h2><p class="note">A kamera magasan marad. A karbantartás lejön.</p>
+<div class="cards">
+<div class="card"><h3>Magas oszlopok és parkolóterületek</h3><p>Engedje le az oszlopkamerákat a talajra ahelyett, hogy minden tisztításhoz vagy javításhoz emelőkosaras járművet szervezne.</p></div>
+<div class="card"><h3>Állomások és középületek</h3><p>Szervizelje a kamerákat forgalmas közterületeken kevesebb berendezéssel, kevesebb zavarással és biztonságosabb talajszintű munkával.</p></div>
+<div class="card"><h3>Ipari területek</h3><p>Tartsa karban a kamerákat üzemek és udvarok körül, ahol a hozzáférési berendezés nehézkes, vagy a működés nem állhat le.</p></div>
+<div class="card"><h3>Gyorsabb hibareagálás</h3><p>Amikor egy kamera meghibásodik, engedje le, vizsgálja meg szemmagasságban, és állítsa helyre hamarabb a megfigyelést.</p></div>
+</div></section>
+
+<section><h2>Kültéri ház, irány és jelvezetékek</h2>
+<p class="intro">Az emelő alapvetően beltéri termék. Kültéren a CCTV emelőt főként <strong>házzal és eresszel</strong> szerelik fel az eső, a szél és a por ellen. Ház a következőkhöz érhető el: <strong>Mini, Compact és Hook-up típusok</strong> — Heavy vagy Super Heavy Duty típusokhoz nem.</p>
+<p class="intro">A kamera iránya számít. Az egyvezetékes emelő mozgás közben elfordul, ezért CCTV kamerák esetén érdemes megfontolni a <strong>többérintkezős funkciót</strong> : ez visszaállítja a kamerát a felszerelt irányába, és a tápellátás mellett jelvezetékeket is vezet. A táp- és hálózati megoldások kameránként és helyszínenként eltérnek, ezért rendelés előtt küldje el Steve-nek a kamera modelljét és a táp-/hálózati megoldását elbírálásra.</p></section>
+
+<section><h2>Biztonsági reteszelő eszköz: a vezeték parkoláskor pihen</h2>
+<p class="intro">Kiinduló helyzetben a REEL TECH <strong>biztonsági reteszelő eszköze</strong> beül és viseli a terhet, így a felfüggesztő vezeték meglazul, amíg a kamera parkol. A vezeték csak mozgás közben van feszültség alatt. Az emelő automatikusan megáll akkor is, ha a mozgás megszakad, vagy a kamera eléri a talajt.</p></section>
+
+<section><h2>CCTV kameraemelő kiválasztása</h2><p class="note">Kezdje az összsúllyal és a leengedési magassággal — a házzal és a tartóval együtt.</p>
+<table><thead><tr><th>Először ellenőrizze</th><th>Miért fontos ez?</th></tr></thead><tbody>
+<tr><td><strong>Kamera modellje</strong></td><td>A méret, a rögzítés és a táp-/hálózati megoldás modellenként eltér.</td></tr>
+<tr><td><strong>Összsúly (kg)</strong></td><td>A kamera + ház + tartó együtt határozza meg az emelő típusát.</td></tr>
+<tr><td><strong>Leengedési magasság (m)</strong></td><td>A tényleges mozgási távolság a felszerelt helyzettől a szervizhelyzetig.</td></tr>
+<tr><td><strong>Környezet</strong></td><td>A kültéri, poros vagy beltéri körülmények határozzák meg a házat és az ereszt.</td></tr>
+</tbody></table>
+<p class="intro" style="margin-top:18px">A Mini, Compact és Hook-up típusok a legtöbb kamerasúlyt lefedik, és a helyszín adottságaitól függően testre szabott súly vagy leengedési magasság is lehetséges lehet — de nem minden lehetséges. Küldje el Steve-nek az alábbi részleteket, és ő elbírálja a megfelelő típust. Lásd még: <a href="technical-hu.html">műszaki információk</a>, <a href="high-bay-light-lifter-hu.html">csarnokvilágítás-emelő rendszer</a>, <a href="chandelier-lifter-hu.html">csilláremelő rendszer</a> és <a href="downloads-hu.html">katalógusletöltések</a>.</p></section>
+
+<section><h2>CCTV kameraemelő referenciák</h2>
+<div class="photos">
+<figure><img src="photos/cctv-lifter-reel-tech-reference-06.jpg" alt="CCTV kameraleengedő rendszer referenciája magas oszlopon" loading="lazy" width="960" height="720"><figcaption>Oszlopkamera-referencia.</figcaption></figure>
+<figure><img src="photos/cctv-lifter-reel-tech-reference-07.jpg" alt="Kültéri PTZ kameraemelő telepítési referencia" loading="lazy" width="960" height="720"><figcaption>Kültéri kamera referencia.</figcaption></figure>
+<figure><img src="photos/cctv-lifter-reel-tech-reference-30.jpg" alt="CCTV emelő referencia talajszintű kamerakarbantartáshoz" loading="lazy" width="941" height="699"><figcaption>Kamerakarbantartási referencia.</figcaption></figure>
+<figure><img src="photos/cctv-lifter-reel-tech-reference-40.jpg" alt="REEL TECH CCTV kameraemelő helyszíni referencia" loading="lazy" width="941" height="705"><figcaption>Helyszíni referencia.</figcaption></figure>
+</div>
+<p class="intro" style="margin-top:18px">További fényképek: <a href="photos-hu.html#cctv-lifter">CCTV emelő referenciák (40)</a> · <a href="faq-hu.html">Világításemelő rendszer GYIK</a></p></section>
+
+<section><h2>Mire van szüksége Steve-nek az árajánlathoz?</h2>
+<div class="quote"><ol>
+<li>Projekt részletei</li><li>Kamera modellje és részletei</li><li>Leengedési magasság (m)</li><li>Teljes terhelési súly házzal/tartóval együtt (kg)</li><li>Táp- és hálózati megoldás (V/Hz)</li><li>Mennyiség</li><li>Projekt helyszíne (város, ország)</li><li>Bármi egyéb, például hőmérséklet vagy kültéri környezet</li>
+</ol></div>
+<div class="cta"><p>Kérdezze közvetlenül Steve Lee-t: <a href="mailto:steve@reeltech.co.kr">steve@reeltech.co.kr</a> · <a href="https://wa.me/821040171117" target="_blank" rel="noopener">WhatsApp +82-10-4017-1117</a> · <a href="https://forms.gle/hPtkjec8QPpPT4z69" target="_blank" rel="noopener">Érdeklődési űrlap</a></p><p>Ez Steve Lee személyes oldala, nem a hivatalos REEL TECH honlap.</p></div>
+</section>
+</main>
+
+<footer>
+<p>Steve Lee · Külkereskedelmi vezető · REEL TECH CO., LTD. · <a href="mailto:steve@reeltech.co.kr">steve@reeltech.co.kr</a> · <a href="https://www.reeltech.co.kr/">www.reeltech.co.kr</a></p>
+<p>Ez Steve Lee személyes oldala, nem a hivatalos REEL TECH honlap.</p>
+</footer>
+
+
+<!-- floating-contact:start -->
+<style>
+.fc-stack{position:fixed;right:14px;bottom:calc(14px + env(safe-area-inset-bottom));z-index:9999;display:flex;flex-direction:column;gap:8px;align-items:center}
+.fc-btn{width:44px;height:44px;border-radius:50%;display:flex;align-items:center;justify-content:center;text-decoration:none;box-shadow:0 4px 14px rgba(16,35,63,.25);border:1px solid rgba(16,35,63,.15);cursor:pointer;padding:0}
+.fc-btn svg{width:22px;height:22px;fill:currentColor;display:block}
+.fc-wa{background:#25d366;color:#fff}
+.fc-mail{background:#10233f;color:#fff}
+.fc-linkedin{background:#0a66c2;color:#fff}
+.fc-label{background:#10233f;color:#fff;font-size:12px;font-weight:700;line-height:1;padding:7px 10px;border-radius:999px;box-shadow:0 4px 14px rgba(16,35,63,.25);white-space:nowrap;position:relative}
+.fc-label::after{content:"";position:absolute;left:50%;bottom:-4px;width:8px;height:8px;background:#10233f;transform:translateX(-50%) rotate(45deg)}
+.fc-top{background:#fff;color:#10233f;opacity:0;pointer-events:none;transform:translateY(6px);transition:opacity .25s,transform .25s}
+.fc-top.fc-show{opacity:1;pointer-events:auto;transform:none}
+@media(max-width:640px){.fc-stack{right:10px;bottom:calc(10px + env(safe-area-inset-bottom))}.fc-btn{width:40px;height:40px}.fc-btn svg{width:20px;height:20px}}
+</style>
+<div class="fc-stack" aria-label="Gyors kapcsolat">
+<div class="fc-label">Kapcsolat</div>
+<a class="fc-btn fc-wa" href="https://wa.me/821040171117" target="_blank" rel="noopener" aria-label="Csevegés WhatsAppon" title="WhatsApp"><svg viewbox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.3z"></path></svg></a>
+<a class="fc-btn fc-mail" href="mailto:steve@reeltech.co.kr" aria-label="E-mail: steve@reeltech.co.kr" title="steve@reeltech.co.kr"><svg viewbox="0 0 24 24" aria-hidden="true"><path d="M2 5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5zm10 7.4L4.2 6h15.6L12 12.4zM4 8.1V18h16V8.1l-8 6.6-8-6.6z"></path></svg></a>
+<a class="fc-btn fc-linkedin" href="https://www.linkedin.com/in/vitabin5/" target="_blank" rel="noopener" aria-label="Steve Lee a LinkedInen" title="LinkedIn"><svg viewbox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"></path></svg></a>
+<button class="fc-btn fc-top" id="fcTop" type="button" aria-label="Vissza a tetejére" title="Fel"><svg viewbox="0 0 24 24" aria-hidden="true"><path d="M12 5l7 7-1.4 1.4L13 8.8V20h-2V8.8l-4.6 4.6L5 12l7-7z"></path></svg></button>
+</div>
+<script>
+(function(){var b=document.getElementById('fcTop');function t(){b.classList.toggle('fc-show',window.scrollY>400);}window.addEventListener('scroll',t,{passive:true});t();b.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});})();
+</script>
+<!-- floating-contact:end -->
+</body></html>
