@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Elevador para arañas — Baje arañas grandes con seguridad | Steve Lee · REEL TECH</title>
+<meta name="description" content="El elevador para arañas de REEL TECH baja arañas de viviendas, hoteles, salones de baile y mezquitas hasta el suelo para su limpieza y la sustitución de lámparas sin andamios. El PFI-85 es adecuado para arañas residenciales pequeñas.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Inter:wght@400;600;800&display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Inter:wght@400;600;800&display=swap" rel="stylesheet"></noscript>
+<style>
+*{margin:0;box-sizing:border-box}
+body{font-family:Inter,Arial,sans-serif;color:#16233a;line-height:1.75;background:#fff;font-size:19px}
+nav{position:sticky;top:0;z-index:10;background:#10233f;color:#fff;padding:14px 6vw}
+.navrow{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.logo{font-weight:800;letter-spacing:.04em}.logo a{color:#fff;text-decoration:none}
+.menu{display:flex;flex-wrap:wrap;gap:4px 18px}.menu a{color:#d7dee8;text-decoration:none;font-size:15px;font-weight:600}
+.menu a:hover{color:#ffd34d}.menu a.active{color:#ffd34d;border-bottom:3px solid #ffd34d;padding-bottom:2px}
+.langs{display:flex;flex-wrap:wrap;gap:4px 0;margin-top:8px}.langs a{color:#aebdd2;text-decoration:none;margin-right:14px;font-size:13.5px}
+.langs a:hover{color:#ffd34d}.langs a.active{color:#fff;font-weight:800;border-bottom:3px solid #ffd34d;padding-bottom:2px}
+main{max-width:1100px;margin:0 auto;padding:56px 6vw 72px}
+.kicker{display:inline-block;background:#10233f;color:#ffd34d;padding:6px 16px;border-radius:999px;letter-spacing:.16em;text-transform:uppercase;font-size:14px;font-weight:900}
+h1{font-size:clamp(32px,5vw,52px);line-height:1.12;color:#10233f;margin:20px 0 12px}
+.subtitle{font-family:Caveat,cursive;font-size:clamp(24px,3vw,32px);color:#e0a800;line-height:1.4;margin-bottom:20px}
+.intro{color:#243a57;max-width:820px;margin-bottom:36px}
+section{margin-bottom:48px;scroll-margin-top:110px}
+section h2{font-size:clamp(24px,3.4vw,34px);color:#10233f;margin-bottom:8px}
+section .note{color:#46586f;font-size:16px;margin-bottom:22px}
+.diagram{background:#fff;border:1px solid #e1e9f2;border-top:5px solid #ffd34d;border-radius:14px;overflow:hidden;box-shadow:0 8px 22px rgba(16,35,63,.08);margin-bottom:28px}
+.diagram img{width:100%;height:auto;display:block}
+.diagram figcaption{padding:10px 14px;font-size:14px;font-weight:600;color:#243a57;background:linear-gradient(180deg,#fff,#f2f7fd)}
+.defs{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-bottom:28px}
+.def{background:#f2f7fd;border:1px solid #e1e9f2;border-radius:14px;padding:20px 22px}
+.def h3{font-size:18px;color:#10233f;margin-bottom:6px}
+.def p{color:#243a57;font-size:16.5px}
+.formula{background:#10233f;color:#fff;border-radius:16px;padding:28px;margin-bottom:28px}
+.formula .label{color:#ffd34d;font-size:14px;font-weight:900;letter-spacing:.14em;text-transform:uppercase;margin-bottom:8px}
+.formula .eq{font-size:clamp(20px,3.2vw,30px);font-weight:800;line-height:1.4}
+.formula .example{color:#d7dee8;margin-top:14px;font-size:17px}
+.formula .example strong{color:#ffd34d}
+.brackets{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px;margin-bottom:24px}
+.bracket{background:#f2f7fd;border:1px solid #e1e9f2;border-radius:14px;overflow:hidden}
+.bracket img{width:100%;height:auto;display:block;background:#fff}
+.bracket figcaption{padding:12px 16px}
+.bracket h3{font-size:17px;color:#10233f;margin-bottom:4px}
+.bracket p{color:#243a57;font-size:15px;line-height:1.55}
+.install-types{display:grid;gap:22px;margin-bottom:36px}
+.install-type{background:#f2f7fd;border:1px solid #e1e9f2;border-radius:14px;overflow:hidden}
+.install-type img{width:100%;height:auto;display:block;background:#fff}
+.install-type figcaption{padding:14px 18px}
+.install-type h3{font-size:19px;color:#10233f}
+.install-type p{color:#46586f;font-size:15px}
+.subhead{font-size:22px;color:#10233f;margin:8px 0 16px}
+.disclaimer{background:#fff8e1;border:1px solid #f0d98c;border-radius:14px;padding:20px 24px;color:#243a57;font-size:16.5px}
+.safety{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.safety-card{background:#f2f7fd;border:1px solid #e1e9f2;border-radius:14px;overflow:hidden}
+.safety-card img{width:100%;height:auto;display:block;background:#fff}
+.safety-card figcaption{padding:14px 18px}
+.safety-card h3{font-size:17px;color:#10233f;margin-bottom:4px}
+.safety-card p{color:#243a57;font-size:15px;line-height:1.55}
+.safety-card.core{grid-column:span 2;background:#10233f;border-color:#10233f}
+.safety-card.core figcaption{padding:20px 24px}
+.safety-card.core h3{color:#ffd34d;font-size:22px}
+.safety-card.core p{color:#eef3fa;font-size:17px}
+@media(max-width:640px){.safety-card.core{grid-column:span 1}}
+.control{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.control-card{background:#f2f7fd;border:1px solid #e1e9f2;border-radius:14px;overflow:hidden}
+.control-card img{width:100%;height:260px;object-fit:contain;display:block;background:#fff;padding:14px}
+.control-card figcaption{padding:16px 18px}
+.control-card h3{font-size:18px;color:#10233f;margin-bottom:6px}
+.control-card p{color:#243a57;font-size:15.5px;line-height:1.6}
+.cta{margin-top:44px;padding:28px;background:#10233f;border-radius:16px;color:#fff}
+.cta p{color:#d7dee8;margin-bottom:14px}.cta a{color:#ffd34d;font-weight:700}
+footer{background:#fff;color:#46586f;padding:36px 6vw;font-size:14.5px;border-top:1px solid #e1e9f2}
+footer a{color:#0d5cab}
+@media(max-width:820px){body{font-size:17.5px}.menu{gap:4px 12px}}
+
+.warn-banner{background:#c62828;color:#fff;border-radius:16px;padding:26px 28px;margin-bottom:32px}
+.warn-banner h2{color:#fff;font-size:clamp(24px,3.6vw,36px);line-height:1.25;margin-bottom:6px}
+.warn-banner p{color:#ffe9e9;font-size:18px;font-weight:700}
+.caution-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px;margin-bottom:32px}
+.caution-card{background:#fff8e1;border:1px solid #f0d98c;border-top:5px solid #c62828;border-radius:14px;overflow:hidden}
+.caution-card.wide{grid-column:span 2}
+@media(max-width:700px){.caution-card.wide{grid-column:span 1}}
+.caution-card img{width:100%;height:250px;object-fit:contain;display:block;background:#fff}
+.caution-card.wide img{object-fit:cover}
+.caution-card figcaption{padding:16px 18px}
+.caution-card h3{font-size:18px;color:#8e1414;line-height:1.45}
+</style><style>/* nav-visibility-v1 */
+nav{position:sticky!important;top:0;left:auto;right:auto;z-index:1000;background:rgba(255,255,255,.97)!important;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:0 2px 16px rgba(16,35,63,.20);color:#10233f!important;padding:12px 6vw!important;display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center;justify-content:space-between}
+.navrow{flex:1 1 100%}
+.logo,.logo a{color:#10233f!important;font-size:16px;font-weight:800}
+.menu{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center}
+.menu a{color:#10233f!important;font-size:16px;font-weight:750;text-decoration:none;padding:4px 2px;border-bottom:3px solid transparent}
+.menu a:hover{color:#10233f!important;border-bottom-color:#ffd34d}
+.menu a.active{color:#10233f!important;border-bottom:3px solid #ffd34d}
+.langs{display:flex;flex-wrap:wrap;gap:4px 0;align-items:center}
+.langs a{color:#243a57!important;font-size:14px;font-weight:600;text-decoration:none}
+.langs a:hover{color:#8a6400!important}
+.langs a.active{color:#10233f!important;font-weight:800;border-bottom:3px solid #ffd34d}
+.hero{padding-top:56px!important;min-height:calc(100vh - 64px)}
+[id]{scroll-margin-top:120px}
+@media(max-width:820px){nav{padding:10px 4vw!important;gap:6px 14px}.menu{gap:4px 14px}.menu a{font-size:15px}.langs a{font-size:13px}.hero{padding-top:40px!important}[id]{scroll-margin-top:170px}}
+</style><style>.menu a[href$="contact.html"],.menu a[href*="contact-"]{background:#f5b301;color:#0a2540!important;font-weight:800;padding:6px 14px;border-radius:999px}.menu a[href$="contact.html"]:hover{background:#ffcf3f}</style><style>
+.faq-item{background:#f2f7fd;border:1px solid #e1e9f2;border-radius:14px;padding:20px 24px;margin-bottom:16px}
+.faq-item h3{font-size:19px;color:#10233f;margin-bottom:8px;line-height:1.45}
+.faq-item p{color:#243a57;font-size:16.5px}
+</style><link rel="canonical" href="https://reeltechstevelee.github.io/chandelier-lifter-es.html"><link rel="alternate" hreflang="en" href="https://reeltechstevelee.github.io/chandelier-lifter.html"><link rel="alternate" hreflang="it" href="https://reeltechstevelee.github.io/chandelier-lifter-it.html"><link rel="alternate" hreflang="es" href="https://reeltechstevelee.github.io/chandelier-lifter-es.html"><link rel="alternate" hreflang="ar" href="https://reeltechstevelee.github.io/chandelier-lifter-ar.html"><link rel="alternate" hreflang="ja" href="https://reeltechstevelee.github.io/chandelier-lifter-ja.html"><link rel="alternate" hreflang="zh" href="https://reeltechstevelee.github.io/chandelier-lifter-zh.html"><link rel="alternate" hreflang="x-default" href="https://reeltechstevelee.github.io/chandelier-lifter.html"><meta property="og:type" content="website"><meta property="og:title" content="Elevador para arañas — Baje arañas grandes con seguridad"><meta property="og:description" content="El elevador para arañas de REEL TECH baja arañas de viviendas, hoteles, salones de baile y mezquitas hasta el suelo para su limpieza y la sustitución de lámparas sin andamios. El PFI-85 es adecuado para arañas residenciales pequeñas."><meta property="og:url" content="https://reeltechstevelee.github.io/chandelier-lifter-es.html"><meta property="og:image" content="https://reeltechstevelee.github.io/article-01/hotel-lobby-chandeliers.jpg"><meta property="og:image:width" content="1400"><meta property="og:image:height" content="788"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Elevador para arañas — Baje arañas grandes con seguridad"><meta name="twitter:description" content="El elevador para arañas de REEL TECH baja arañas de viviendas, hoteles, salones de baile y mezquitas hasta el suelo para su limpieza y la sustitución de lámparas sin andamios. El PFI-85 es adecuado para arañas residenciales pequeñas."><meta name="twitter:image" content="https://reeltechstevelee.github.io/article-01/hotel-lobby-chandeliers.jpg"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Product", "name": "Elevador para arañas REEL TECH", "description": "El elevador para arañas de REEL TECH baja arañas de viviendas, hoteles, salones de baile y mezquitas hasta el suelo para su limpieza y la sustitución de lámparas sin andamios. El PFI-85 es adecuado para arañas residenciales pequeñas.", "image": "https://reeltechstevelee.github.io/article-01/hotel-lobby-chandeliers.jpg", "brand": {"@type": "Brand", "name": "REEL TECH"}, "url": "https://reeltechstevelee.github.io/chandelier-lifter-es.html", "category": "Elevador para arañas / sistema remoto de descenso de luminarias"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Qué es un elevador para arañas?", "acceptedAnswer": {"@type": "Answer", "text": "Un elevador para arañas se fija al techo y baja una araña hasta el suelo mediante control remoto para su limpieza, la sustitución de lámparas y su inspección, y luego la vuelve a subir sin andamios."}}, {"@type": "Question", "name": "¿Qué peso de araña pueden bajar los elevadores REEL TECH?", "acceptedAnswer": {"@type": "Answer", "text": "El PFI-85 (8-85 kg, 7 m, Heavy Duty, 4 cables) es adecuado para arañas residenciales pequeñas / del hogar. Los modelos Super Heavy Duty desde el PFI-100 en adelante abarcan el PFI-100 de 50-100 kg, el PFI-200 de 60-200 kg, el PFI-300 de 100-300 kg y el PFI-500 de 100-500 kg. El PFI-1000 es un modelo de proyecto / a medida. Es posible que se puedan ofrecer especificaciones a medida después de que Steve revise las condiciones del lugar."}}, {"@type": "Question", "name": "¿Qué mantiene segura la araña cuando está estacionada en el techo?", "acceptedAnswer": {"@type": "Answer", "text": "Un safety locking device se asienta y soporta la carga en la posición inicial, de modo que el cable de suspensión queda flojo mientras está estacionada y solo está bajo tensión mientras se mueve."}}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://reeltechstevelee.github.io/es.html"}, {"@type": "ListItem", "position": 2, "name": "Elevador para arañas", "item": "https://reeltechstevelee.github.io/chandelier-lifter-es.html"}]}</script><!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-J4M040M4T9"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-J4M040M4T9');
+</script>
+<style>img{height:auto}.navrow{align-items:center;gap:8px 18px}.langs{margin-inline-start:auto;flex:none}.langs select{font:inherit;font-size:14px;font-weight:700;color:#10233f;background:#fff;border:1px solid #d7e1ec;border-radius:999px;padding:6px 30px 6px 12px;cursor:pointer}</style><style>.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:34px;align-items:center;margin-bottom:48px}.hero-grid img{width:100%;height:auto;border-radius:16px;box-shadow:0 10px 28px rgba(16,35,63,.16)}.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}.btn{display:inline-block;background:#f5b301;color:#10233f!important;font-weight:800;text-decoration:none;padding:12px 20px;border-radius:999px}.btn.secondary{background:#10233f;color:#fff!important}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}.card{background:#f2f7fd;border:1px solid #e1e9f2;border-top:5px solid #ffd34d;border-radius:14px;padding:20px}.card h3{color:#10233f;margin-bottom:6px}.card p{color:#243a57;font-size:16px}table{width:100%;border-collapse:collapse;background:#fff;border:1px solid #d7e3f0;border-radius:14px;overflow:hidden}th,td{padding:14px 16px;border-bottom:1px solid #e1e9f2;text-align:left}th{background:#10233f;color:#fff}td{color:#243a57}.photos{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}.photos figure{background:#f2f7fd;border:1px solid #e1e9f2;border-radius:14px;overflow:hidden}.photos img{width:100%;height:240px;object-fit:cover;display:block}.photos figcaption{padding:12px 16px;font-size:15px;color:#243a57}.quote{background:#fff8e1;border:1px solid #f0d98c;border-radius:14px;padding:22px 26px}.quote ol{margin-left:22px;color:#243a57}@media(max-width:820px){.hero-grid{grid-template-columns:1fr}table{font-size:15px}th,td{padding:10px}}</style></head><body>
+
+<nav>
+<div class="navrow">
+<div class="logo"><a href="es.html">Steve Lee · REEL TECH</a></div>
+<div class="menu"><a href="es.html">Inicio</a><a href="es.html#models">Modelos</a><a href="articles-es.html">Artículos</a><a href="news-es.html">Noticias</a><a href="videos-es.html">Videos</a><a href="photos-es.html">Referencias</a><a href="technical-es.html">Técnico</a><a href="caution-es.html">Precauciones</a><a href="downloads-es.html">Descargas</a><a href="faq-es.html">FAQ</a><a href="contact-es.html">Contacto</a></div>
+<div class="langs"><select aria-label="Language" onchange="if(this.value)location.href=this.value"><option value="chandelier-lifter.html">English</option><option value="chandelier-lifter-it.html">Italiano</option><option value="chandelier-lifter-es.html" selected>Español</option><option value="chandelier-lifter-ar.html">العربية</option><option value="chandelier-lifter-ja.html">日本語</option><option value="chandelier-lifter-zh.html">中文</option></select></div></div>
+</nav>
+
+<main>
+<div class="hero-grid"><div>
+<span class="kicker">Elevador para arañas</span>
+<h1>Elevador para arañas para hoteles, salones de baile y mezquitas</h1>
+<p class="subtitle">Baje la araña. Límpiela desde el suelo.</p>
+<p class="intro">Un <strong>elevador para arañas</strong> de REEL TECH baja una araña desde un techo alto hasta el suelo mediante control remoto, para que su equipo pueda limpiar los cristales, sustituir las lámparas e inspeccionar la luminaria a la altura de los ojos, sin andamios, escaleras ni cerrar el salón durante días. Cuando el trabajo termina, la araña vuelve a subir a su sitio. Para una araña residencial pequeña / del hogar, el <strong>PFI-85</strong> también es un elevador para arañas adecuado.</p>
+<div class="btns"><a class="btn" href="https://forms.gle/hPtkjec8QPpPT4z69" target="_blank" rel="noopener">Enviar una consulta</a><a class="btn secondary" href="photos-es.html#hotel-ballroom">Ver referencias de hoteles</a></div>
+</div><img src="article-01/hotel-lobby-chandeliers.jpg" alt="Arañas grandes del vestíbulo de un hotel mantenidas con un elevador para arañas REEL TECH" width="1400" height="788"></div>
+
+<section><h2>Por qué los hoteles y salones de banquetes utilizan un elevador para arañas</h2><p class="note">La araña es la pieza central de la sala, y la luminaria más difícil de mantener.</p>
+<div class="cards">
+<div class="card"><h3>Sin andamios en el salón de baile</h3><p>No monte andamios sobre mesas, alfombras y pistas de baile. Baje la araña, realice su mantenimiento y vuelva a subirla.</p></div>
+<div class="card"><h3>Limpieza a la altura de los ojos</h3><p>Los cristales, brazos y lámparas se limpian y sustituyen de pie en el suelo, donde el trabajo puede comprobarse correctamente.</p></div>
+<div class="card"><h3>Más seguro para las personas y la luminaria</h3><p>Los trabajadores permanecen en el suelo, y la araña se desplaza con una suspensión controlada de 4 cables que la mantiene nivelada y estable.</p></div>
+<div class="card"><h3>También para edificios existentes</h3><p>Un elevador puede instalarse posteriormente en un hotel, salón de banquetes, mezquita o gran recinto privado existente, conservando la araña actual.</p></div>
+</div></section>
+
+<section><h2>Safety locking device: el cable descansa cuando está estacionado</h2>
+<p class="intro">En la posición inicial, el <strong>safety locking device</strong> de REEL TECH se asienta y soporta la carga, de modo que el cable de suspensión queda flojo mientras la araña está estacionada. El cable solo está bajo tensión mientras se mueve. Esta doble protección es el núcleo del diseño de REEL TECH. El elevador también se detiene automáticamente si el movimiento se interrumpe o la luminaria llega al suelo.</p></section>
+
+<section><h2>Modelos de elevador para arañas</h2><p class="note">El PFI-85 es Heavy Duty y adecuado para arañas residenciales pequeñas / del hogar; desde el PFI-100 en adelante son Super Heavy Duty. Todos los modelos PFI siguientes utilizan suspensión de 4 cables. La altura de descenso es la distancia real de recorrido, no simplemente la altura del techo.</p>
+<table><thead><tr><th>Modelo</th><th>Peso de carga</th><th>Altura de descenso</th><th>Suspensión</th></tr></thead><tbody>
+<tr><td><strong>PFI-85</strong></td><td>8–85 kg</td><td>7 m</td><td>4 cables</td></tr>
+<tr><td><strong>PFI-100</strong></td><td>50–100 kg</td><td>30 m</td><td>4 cables</td></tr>
+<tr><td><strong>PFI-200</strong></td><td>60–200 kg</td><td>20 m</td><td>4 cables</td></tr>
+<tr><td><strong>PFI-300</strong></td><td>100–300 kg</td><td>20 m</td><td>4 cables</td></tr>
+<tr><td><strong>PFI-500</strong></td><td>100–500 kg</td><td>15 m</td><td>4 cables</td></tr>
+<tr><td><strong>PFI-1000</strong></td><td>Modelo de proyecto / a medida</td><td>10 m</td><td>4 cables</td></tr>
+</tbody></table>
+<p class="intro" style="margin-top:18px">El peso o la altura de descenso más allá de la especificación estándar pueden adaptarse a medida según las condiciones del lugar, aunque no todo es posible. Envíe a Steve el peso total de la araña, incluidos los accesorios, y la distancia de recorrido necesaria, y él valorará el modelo adecuado. Consulte también: <a href="es.html#models">modelos representativos</a>, <a href="technical-es.html">información técnica</a> y <a href="downloads-es.html">descargas del catálogo</a>.</p></section>
+
+<section><h2>Referencias de elevadores para arañas</h2>
+<div class="photos">
+<figure><img src="article-01/chandelier-lifter.jpg" alt="Elevador para arañas REEL TECH bajando una araña grande para su mantenimiento" loading="lazy" width="235" height="373"><figcaption>Descenso de una araña para su mantenimiento desde el suelo.</figcaption></figure>
+<figure><img src="photos/hotel-ballroom-reel-tech-reference-02.jpg" alt="Referencia de elevador de iluminación para araña en salón de baile de hotel" loading="lazy" width="1000" height="750"><figcaption>Referencia de hotel y salón de baile.</figcaption></figure>
+<figure><img src="photos/hotel-ballroom-reel-tech-reference-03.jpg" alt="Arañas de salón de banquetes con sistema remoto de elevador de iluminación" loading="lazy" width="1000" height="666"><figcaption>Arañas de salón de banquetes.</figcaption></figure>
+<figure><img src="photos/hotel-ballroom-reel-tech-reference-01.jpg" alt="Araña grande en un salón de techo alto con sistema de descenso de arañas" loading="lazy" width="580" height="385"><figcaption>Referencia de salón de techo alto.</figcaption></figure>
+</div>
+<p class="intro" style="margin-top:18px">Más fotos: <a href="photos-es.html#hotel-ballroom">Referencias de hoteles y salones de baile</a> · <a href="faq-es.html">FAQ del elevador de iluminación</a></p></section>
+
+<section><h2>Lo que Steve necesita para una cotización</h2>
+<div class="quote"><ol>
+<li>Detalles del proyecto</li><li>Detalles de la araña / luminaria</li><li>Altura de descenso (m)</li><li>Peso total de carga (kg), incluidos los accesorios</li><li>Alimentación (V/Hz)</li><li>Cantidad</li><li>Ubicación del proyecto (ciudad, país)</li><li>Cualquier otro dato, como la temperatura o la conexión al panel de control</li>
+</ol></div>
+<div class="cta"><p>Pregunte directamente a Steve Lee: <a href="mailto:steve@reeltech.co.kr">steve@reeltech.co.kr</a> · <a href="https://wa.me/821040171117" target="_blank" rel="noopener">WhatsApp +82-10-4017-1117</a> · <a href="https://forms.gle/hPtkjec8QPpPT4z69" target="_blank" rel="noopener">Formulario de consulta</a></p><p>Esta es la página personal de Steve Lee, no la página oficial de REEL TECH.</p></div>
+</section>
+</main>
+
+<footer>
+<p>Steve Lee · Gerente de ventas internacionales · REEL TECH CO., LTD. · <a href="mailto:steve@reeltech.co.kr">steve@reeltech.co.kr</a> · <a href="https://www.reeltech.co.kr/">www.reeltech.co.kr</a></p>
+<p>Esta es la página personal de Steve Lee, no la página oficial de REEL TECH.</p>
+</footer>
+
+
+<!-- floating-contact:start -->
+<style>
+.fc-stack{position:fixed;right:14px;bottom:calc(14px + env(safe-area-inset-bottom));z-index:9999;display:flex;flex-direction:column;gap:8px;align-items:center}
+.fc-btn{width:44px;height:44px;border-radius:50%;display:flex;align-items:center;justify-content:center;text-decoration:none;box-shadow:0 4px 14px rgba(16,35,63,.25);border:1px solid rgba(16,35,63,.15);cursor:pointer;padding:0}
+.fc-btn svg{width:22px;height:22px;fill:currentColor;display:block}
+.fc-wa{background:#25d366;color:#fff}
+.fc-mail{background:#10233f;color:#fff}
+.fc-linkedin{background:#0a66c2;color:#fff}
+.fc-label{background:#10233f;color:#fff;font-size:12px;font-weight:700;line-height:1;padding:7px 10px;border-radius:999px;box-shadow:0 4px 14px rgba(16,35,63,.25);white-space:nowrap;position:relative}
+.fc-label::after{content:"";position:absolute;left:50%;bottom:-4px;width:8px;height:8px;background:#10233f;transform:translateX(-50%) rotate(45deg)}
+.fc-top{background:#fff;color:#10233f;opacity:0;pointer-events:none;transform:translateY(6px);transition:opacity .25s,transform .25s}
+.fc-top.fc-show{opacity:1;pointer-events:auto;transform:none}
+@media(max-width:640px){.fc-stack{right:10px;bottom:calc(10px + env(safe-area-inset-bottom))}.fc-btn{width:40px;height:40px}.fc-btn svg{width:20px;height:20px}}
+</style>
+<div class="fc-stack" aria-label="Contacto rápido">
+<div class="fc-label">Contacto</div>
+<a class="fc-btn fc-wa" href="https://wa.me/821040171117" target="_blank" rel="noopener" aria-label="Chatear por WhatsApp" title="WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.3z"/></svg></a>
+<a class="fc-btn fc-mail" href="mailto:steve@reeltech.co.kr" aria-label="Enviar un correo a steve@reeltech.co.kr" title="steve@reeltech.co.kr"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5zm10 7.4L4.2 6h15.6L12 12.4zM4 8.1V18h16V8.1l-8 6.6-8-6.6z"/></svg></a>
+<a class="fc-btn fc-linkedin" href="https://www.linkedin.com/in/vitabin5/" target="_blank" rel="noopener" aria-label="Steve Lee en LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg></a>
+<button class="fc-btn fc-top" id="fcTop" type="button" aria-label="Volver arriba" title="Arriba"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5l7 7-1.4 1.4L13 8.8V20h-2V8.8l-4.6 4.6L5 12l7-7z"/></svg></button>
+</div>
+<script>
+(function(){var b=document.getElementById('fcTop');function t(){b.classList.toggle('fc-show',window.scrollY>400);}window.addEventListener('scroll',t,{passive:true});t();b.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});})();
+</script>
+<!-- floating-contact:end -->
+</body></html>

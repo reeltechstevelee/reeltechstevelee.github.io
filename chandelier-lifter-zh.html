@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>吊灯升降器 — 安全降下大型吊灯 | Steve Lee · REEL TECH</title>
+<meta name="description" content="REEL TECH 吊灯升降器可将住宅、酒店、宴会厅和清真寺的吊灯降到地面进行清洁和更换灯泡，无需搭建脚手架。PFI-85 适合小型住宅吊灯。">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Inter:wght@400;600;800&display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Inter:wght@400;600;800&display=swap" rel="stylesheet"></noscript>
+<style>
+*{margin:0;box-sizing:border-box}
+body{font-family:Inter,Arial,sans-serif;color:#16233a;line-height:1.75;background:#fff;font-size:19px}
+nav{position:sticky;top:0;z-index:10;background:#10233f;color:#fff;padding:14px 6vw}
+.navrow{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.logo{font-weight:800;letter-spacing:.04em}.logo a{color:#fff;text-decoration:none}
+.menu{display:flex;flex-wrap:wrap;gap:4px 18px}.menu a{color:#d7dee8;text-decoration:none;font-size:15px;font-weight:600}
+.menu a:hover{color:#ffd34d}.menu a.active{color:#ffd34d;border-bottom:3px solid #ffd34d;padding-bottom:2px}
+.langs{display:flex;flex-wrap:wrap;gap:4px 0;margin-top:8px}.langs a{color:#aebdd2;text-decoration:none;margin-right:14px;font-size:13.5px}
+.langs a:hover{color:#ffd34d}.langs a.active{color:#fff;font-weight:800;border-bottom:3px solid #ffd34d;padding-bottom:2px}
+main{max-width:1100px;margin:0 auto;padding:56px 6vw 72px}
+.kicker{display:inline-block;background:#10233f;color:#ffd34d;padding:6px 16px;border-radius:999px;letter-spacing:.16em;text-transform:uppercase;font-size:14px;font-weight:900}
+h1{font-size:clamp(32px,5vw,52px);line-height:1.12;color:#10233f;margin:20px 0 12px}
+.subtitle{font-family:Caveat,cursive;font-size:clamp(24px,3vw,32px);color:#e0a800;line-height:1.4;margin-bottom:20px}
+.intro{color:#243a57;max-width:820px;margin-bottom:36px}
+section{margin-bottom:48px;scroll-margin-top:110px}
+section h2{font-size:clamp(24px,3.4vw,34px);color:#10233f;margin-bottom:8px}
+section .note{color:#46586f;font-size:16px;margin-bottom:22px}
+.diagram{background:#fff;border:1px solid #e1e9f2;border-top:5px solid #ffd34d;border-radius:14px;overflow:hidden;box-shadow:0 8px 22px rgba(16,35,63,.08);margin-bottom:28px}
+.diagram img{width:100%;height:auto;display:block}
+.diagram figcaption{padding:10px 14px;font-size:14px;font-weight:600;color:#243a57;background:linear-gradient(180deg,#fff,#f2f7fd)}
+.defs{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-bottom:28px}
+.def{background:#f2f7fd;border:1px solid #e1e9f2;border-radius:14px;padding:20px 22px}
+.def h3{font-size:18px;color:#10233f;margin-bottom:6px}
+.def p{color:#243a57;font-size:16.5px}
+.formula{background:#10233f;color:#fff;border-radius:16px;padding:28px;margin-bottom:28px}
+.formula .label{color:#ffd34d;font-size:14px;font-weight:900;letter-spacing:.14em;text-transform:uppercase;margin-bottom:8px}
+.formula .eq{font-size:clamp(20px,3.2vw,30px);font-weight:800;line-height:1.4}
+.formula .example{color:#d7dee8;margin-top:14px;font-size:17px}
+.formula .example strong{color:#ffd34d}
+.brackets{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px;margin-bottom:24px}
+.bracket{background:#f2f7fd;border:1px solid #e1e9f2;border-radius:14px;overflow:hidden}
+.bracket img{width:100%;height:auto;display:block;background:#fff}
+.bracket figcaption{padding:12px 16px}
+.bracket h3{font-size:17px;color:#10233f;margin-bottom:4px}
+.bracket p{color:#243a57;font-size:15px;line-height:1.55}
+.install-types{display:grid;gap:22px;margin-bottom:36px}
+.install-type{background:#f2f7fd;border:1px solid #e1e9f2;border-radius:14px;overflow:hidden}
+.install-type img{width:100%;height:auto;display:block;background:#fff}
+.install-type figcaption{padding:14px 18px}
+.install-type h3{font-size:19px;color:#10233f}
+.install-type p{color:#46586f;font-size:15px}
+.subhead{font-size:22px;color:#10233f;margin:8px 0 16px}
+.disclaimer{background:#fff8e1;border:1px solid #f0d98c;border-radius:14px;padding:20px 24px;color:#243a57;font-size:16.5px}
+.safety{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.safety-card{background:#f2f7fd;border:1px solid #e1e9f2;border-radius:14px;overflow:hidden}
+.safety-card img{width:100%;height:auto;display:block;background:#fff}
+.safety-card figcaption{padding:14px 18px}
+.safety-card h3{font-size:17px;color:#10233f;margin-bottom:4px}
+.safety-card p{color:#243a57;font-size:15px;line-height:1.55}
+.safety-card.core{grid-column:span 2;background:#10233f;border-color:#10233f}
+.safety-card.core figcaption{padding:20px 24px}
+.safety-card.core h3{color:#ffd34d;font-size:22px}
+.safety-card.core p{color:#eef3fa;font-size:17px}
+@media(max-width:640px){.safety-card.core{grid-column:span 1}}
+.control{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.control-card{background:#f2f7fd;border:1px solid #e1e9f2;border-radius:14px;overflow:hidden}
+.control-card img{width:100%;height:260px;object-fit:contain;display:block;background:#fff;padding:14px}
+.control-card figcaption{padding:16px 18px}
+.control-card h3{font-size:18px;color:#10233f;margin-bottom:6px}
+.control-card p{color:#243a57;font-size:15.5px;line-height:1.6}
+.cta{margin-top:44px;padding:28px;background:#10233f;border-radius:16px;color:#fff}
+.cta p{color:#d7dee8;margin-bottom:14px}.cta a{color:#ffd34d;font-weight:700}
+footer{background:#fff;color:#46586f;padding:36px 6vw;font-size:14.5px;border-top:1px solid #e1e9f2}
+footer a{color:#0d5cab}
+@media(max-width:820px){body{font-size:17.5px}.menu{gap:4px 12px}}
+
+.warn-banner{background:#c62828;color:#fff;border-radius:16px;padding:26px 28px;margin-bottom:32px}
+.warn-banner h2{color:#fff;font-size:clamp(24px,3.6vw,36px);line-height:1.25;margin-bottom:6px}
+.warn-banner p{color:#ffe9e9;font-size:18px;font-weight:700}
+.caution-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px;margin-bottom:32px}
+.caution-card{background:#fff8e1;border:1px solid #f0d98c;border-top:5px solid #c62828;border-radius:14px;overflow:hidden}
+.caution-card.wide{grid-column:span 2}
+@media(max-width:700px){.caution-card.wide{grid-column:span 1}}
+.caution-card img{width:100%;height:250px;object-fit:contain;display:block;background:#fff}
+.caution-card.wide img{object-fit:cover}
+.caution-card figcaption{padding:16px 18px}
+.caution-card h3{font-size:18px;color:#8e1414;line-height:1.45}
+</style><style>/* nav-visibility-v1 */
+nav{position:sticky!important;top:0;left:auto;right:auto;z-index:1000;background:rgba(255,255,255,.97)!important;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:0 2px 16px rgba(16,35,63,.20);color:#10233f!important;padding:12px 6vw!important;display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center;justify-content:space-between}
+.navrow{flex:1 1 100%}
+.logo,.logo a{color:#10233f!important;font-size:16px;font-weight:800}
+.menu{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center}
+.menu a{color:#10233f!important;font-size:16px;font-weight:750;text-decoration:none;padding:4px 2px;border-bottom:3px solid transparent}
+.menu a:hover{color:#10233f!important;border-bottom-color:#ffd34d}
+.menu a.active{color:#10233f!important;border-bottom:3px solid #ffd34d}
+.langs{display:flex;flex-wrap:wrap;gap:4px 0;align-items:center}
+.langs a{color:#243a57!important;font-size:14px;font-weight:600;text-decoration:none}
+.langs a:hover{color:#8a6400!important}
+.langs a.active{color:#10233f!important;font-weight:800;border-bottom:3px solid #ffd34d}
+.hero{padding-top:56px!important;min-height:calc(100vh - 64px)}
+[id]{scroll-margin-top:120px}
+@media(max-width:820px){nav{padding:10px 4vw!important;gap:6px 14px}.menu{gap:4px 14px}.menu a{font-size:15px}.langs a{font-size:13px}.hero{padding-top:40px!important}[id]{scroll-margin-top:170px}}
+</style><style>.menu a[href$="contact.html"],.menu a[href*="contact-"]{background:#f5b301;color:#0a2540!important;font-weight:800;padding:6px 14px;border-radius:999px}.menu a[href$="contact.html"]:hover{background:#ffcf3f}</style><style>
+.faq-item{background:#f2f7fd;border:1px solid #e1e9f2;border-radius:14px;padding:20px 24px;margin-bottom:16px}
+.faq-item h3{font-size:19px;color:#10233f;margin-bottom:8px;line-height:1.45}
+.faq-item p{color:#243a57;font-size:16.5px}
+</style><link rel="canonical" href="https://reeltechstevelee.github.io/chandelier-lifter-zh.html"><link rel="alternate" hreflang="en" href="https://reeltechstevelee.github.io/chandelier-lifter.html"><link rel="alternate" hreflang="it" href="https://reeltechstevelee.github.io/chandelier-lifter-it.html"><link rel="alternate" hreflang="es" href="https://reeltechstevelee.github.io/chandelier-lifter-es.html"><link rel="alternate" hreflang="ar" href="https://reeltechstevelee.github.io/chandelier-lifter-ar.html"><link rel="alternate" hreflang="ja" href="https://reeltechstevelee.github.io/chandelier-lifter-ja.html"><link rel="alternate" hreflang="zh" href="https://reeltechstevelee.github.io/chandelier-lifter-zh.html"><link rel="alternate" hreflang="x-default" href="https://reeltechstevelee.github.io/chandelier-lifter.html"><meta property="og:type" content="website"><meta property="og:title" content="吊灯升降器 — 安全降下大型吊灯"><meta property="og:description" content="REEL TECH 吊灯升降器可将住宅、酒店、宴会厅和清真寺的吊灯降到地面进行清洁和更换灯泡，无需搭建脚手架。PFI-85 适合小型住宅吊灯。"><meta property="og:url" content="https://reeltechstevelee.github.io/chandelier-lifter-zh.html"><meta property="og:image" content="https://reeltechstevelee.github.io/article-01/hotel-lobby-chandeliers.jpg"><meta property="og:image:width" content="1400"><meta property="og:image:height" content="788"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="吊灯升降器 — 安全降下大型吊灯"><meta name="twitter:description" content="REEL TECH 吊灯升降器可将住宅、酒店、宴会厅和清真寺的吊灯降到地面进行清洁和更换灯泡，无需搭建脚手架。PFI-85 适合小型住宅吊灯。"><meta name="twitter:image" content="https://reeltechstevelee.github.io/article-01/hotel-lobby-chandeliers.jpg"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Product", "name": "REEL TECH 吊灯升降器", "description": "REEL TECH 吊灯升降器可将住宅、酒店、宴会厅和清真寺的吊灯降到地面进行清洁和更换灯泡，无需搭建脚手架。PFI-85 适合小型住宅吊灯。", "image": "https://reeltechstevelee.github.io/article-01/hotel-lobby-chandeliers.jpg", "brand": {"@type": "Brand", "name": "REEL TECH"}, "url": "https://reeltechstevelee.github.io/chandelier-lifter-zh.html", "category": "吊灯升降器 / 遥控照明升降系统"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "什么是吊灯升降器？", "acceptedAnswer": {"@type": "Answer", "text": "吊灯升降器固定在天花板上，通过遥控将吊灯降到地面进行清洁、更换灯泡和检查，然后再升回原位，无需搭建脚手架。"}}, {"@type": "Question", "name": "REEL TECH 升降器能降下多重的吊灯？", "acceptedAnswer": {"@type": "Answer", "text": "PFI-85（8–85 kg、7 m、重型、4 线）适合小型住宅/家用吊灯。PFI-100 及以上的超重型型号包括 PFI-100（50–100 kg）、PFI-200（60–200 kg）、PFI-300（100–300 kg）和 PFI-500（100–500 kg）。PFI-1000 为项目/定制型号。Steve 审核现场条件后，也可能提供定制规格。"}}, {"@type": "Question", "name": "吊灯停放在天花板处时，是什么保障它的安全？", "acceptedAnswer": {"@type": "Answer", "text": "安全锁定装置在顶部原位就位并承载负载，因此悬挂钢丝绳在停放时处于松弛状态，只在移动时才承受张力。"}}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首页", "item": "https://reeltechstevelee.github.io/zh.html"}, {"@type": "ListItem", "position": 2, "name": "吊灯升降器", "item": "https://reeltechstevelee.github.io/chandelier-lifter-zh.html"}]}</script><!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-J4M040M4T9"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-J4M040M4T9');
+</script>
+<style>img{height:auto}.navrow{align-items:center;gap:8px 18px}.langs{margin-inline-start:auto;flex:none}.langs select{font:inherit;font-size:14px;font-weight:700;color:#10233f;background:#fff;border:1px solid #d7e1ec;border-radius:999px;padding:6px 30px 6px 12px;cursor:pointer}</style><style>.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:34px;align-items:center;margin-bottom:48px}.hero-grid img{width:100%;height:auto;border-radius:16px;box-shadow:0 10px 28px rgba(16,35,63,.16)}.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}.btn{display:inline-block;background:#f5b301;color:#10233f!important;font-weight:800;text-decoration:none;padding:12px 20px;border-radius:999px}.btn.secondary{background:#10233f;color:#fff!important}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}.card{background:#f2f7fd;border:1px solid #e1e9f2;border-top:5px solid #ffd34d;border-radius:14px;padding:20px}.card h3{color:#10233f;margin-bottom:6px}.card p{color:#243a57;font-size:16px}table{width:100%;border-collapse:collapse;background:#fff;border:1px solid #d7e3f0;border-radius:14px;overflow:hidden}th,td{padding:14px 16px;border-bottom:1px solid #e1e9f2;text-align:left}th{background:#10233f;color:#fff}td{color:#243a57}.photos{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}.photos figure{background:#f2f7fd;border:1px solid #e1e9f2;border-radius:14px;overflow:hidden}.photos img{width:100%;height:240px;object-fit:cover;display:block}.photos figcaption{padding:12px 16px;font-size:15px;color:#243a57}.quote{background:#fff8e1;border:1px solid #f0d98c;border-radius:14px;padding:22px 26px}.quote ol{margin-left:22px;color:#243a57}@media(max-width:820px){.hero-grid{grid-template-columns:1fr}table{font-size:15px}th,td{padding:10px}}</style></head><body>
+
+<nav>
+<div class="navrow">
+<div class="logo"><a href="zh.html">Steve Lee · REEL TECH</a></div>
+<div class="menu"><a href="zh.html">首页</a><a href="zh.html#models">产品型号</a><a href="articles-zh.html">文章</a><a href="news-zh.html">新闻动态</a><a href="videos-zh.html">视频</a><a href="photos-zh.html">安装案例</a><a href="technical-zh.html">技术</a><a href="caution-zh.html">注意事项</a><a href="downloads-zh.html">下载资料</a><a href="faq-zh.html">常见问题</a><a href="contact-zh.html">联系我们</a></div>
+<div class="langs"><select aria-label="Language" onchange="if(this.value)location.href=this.value"><option value="chandelier-lifter.html">English</option><option value="chandelier-lifter-it.html">Italiano</option><option value="chandelier-lifter-es.html">Español</option><option value="chandelier-lifter-ar.html">العربية</option><option value="chandelier-lifter-ja.html">日本語</option><option value="chandelier-lifter-zh.html" selected>中文</option></select></div></div>
+</nav>
+
+<main>
+<div class="hero-grid"><div>
+<span class="kicker">吊灯升降器</span>
+<h1>适用于酒店、宴会厅和清真寺的吊灯升降器</h1>
+<p class="subtitle">把吊灯降下来，站在地面清洁。</p>
+<p class="intro">REEL TECH <strong>吊灯升降器</strong>可通过遥控将吊灯从高高的天花板降到地面，让您的团队在视线高度清洁水晶、更换灯泡并检查灯具——无需脚手架或梯子，也不必让大厅停用数日。维护完成后，吊灯再升回原位。对于小型住宅/家用吊灯，<strong>PFI-85</strong> 同样是一款合适的吊灯升降器。</p>
+<div class="btns"><a class="btn" href="https://forms.gle/hPtkjec8QPpPT4z69" target="_blank" rel="noopener">发送咨询</a><a class="btn secondary" href="photos-zh.html#hotel-ballroom">查看酒店安装案例</a></div>
+</div><img src="article-01/hotel-lobby-chandeliers.jpg" alt="使用 REEL TECH 吊灯升降器维护的酒店大堂大型吊灯" width="1400" height="788"></div>
+
+<section><h2>酒店和宴会厅为什么使用吊灯升降器</h2><p class="note">吊灯是整个空间的中心——也是最难维护的灯具。</p>
+<div class="cards">
+<div class="card"><h3>宴会厅内无需搭建脚手架</h3><p>不必在餐桌、地毯和舞池上方搭建脚手架。降下吊灯、完成维护，再升回去即可。</p></div>
+<div class="card"><h3>在视线高度清洁</h3><p>站在地面即可清洁和更换水晶、灯臂与灯泡，维护效果也能仔细检查。</p></div>
+<div class="card"><h3>对人员和灯具都更安全</h3><p>工作人员始终站在地面，吊灯则由受控的 4 线悬挂系统升降，保持水平与稳定。</p></div>
+<div class="card"><h3>也适用于现有建筑</h3><p>升降器可以加装到现有的酒店、宴会厅、清真寺或大型私人场所中，并保留现有的吊灯。</p></div>
+</div></section>
+
+<section><h2>安全锁定装置：停放时钢丝绳不受力</h2>
+<p class="intro">在顶部原位，REEL TECH 的<strong>安全锁定装置</strong>会就位并承载负载，因此吊灯停放时悬挂钢丝绳会变松弛。钢丝绳只在移动时才承受张力。这种双重保护是 REEL TECH 设计的核心。如果移动被中断，或灯具到达地面，升降器也会自动停止。</p></section>
+
+<section><h2>吊灯升降器型号</h2><p class="note">PFI-85 为重型，适合小型住宅/家用吊灯；PFI-100 及以上为超重型。以下所有 PFI 型号均采用 4 线悬挂。下降高度是实际移动距离，并不只是天花板高度。</p>
+<table><thead><tr><th>型号</th><th>负载重量</th><th>下降高度</th><th>悬挂方式</th></tr></thead><tbody>
+<tr><td><strong>PFI-85</strong></td><td>8–85 kg</td><td>7 m</td><td>4 线</td></tr>
+<tr><td><strong>PFI-100</strong></td><td>50–100 kg</td><td>30 m</td><td>4 线</td></tr>
+<tr><td><strong>PFI-200</strong></td><td>60–200 kg</td><td>20 m</td><td>4 线</td></tr>
+<tr><td><strong>PFI-300</strong></td><td>100–300 kg</td><td>20 m</td><td>4 线</td></tr>
+<tr><td><strong>PFI-500</strong></td><td>100–500 kg</td><td>15 m</td><td>4 线</td></tr>
+<tr><td><strong>PFI-1000</strong></td><td>项目 / 定制型号</td><td>10 m</td><td>4 线</td></tr>
+</tbody></table>
+<p class="intro" style="margin-top:18px">超出标准规格的重量或下降高度，可根据现场条件定制——但并非所有要求都能实现。请将包含配件在内的吊灯总重量和所需移动距离发给 Steve，他会判断合适的型号。另请参阅<a href="zh.html#models">代表型号</a>、<a href="technical-zh.html">技术信息</a>和<a href="downloads-zh.html">产品目录下载</a>。</p></section>
+
+<section><h2>吊灯升降器安装案例</h2>
+<div class="photos">
+<figure><img src="article-01/chandelier-lifter.jpg" alt="REEL TECH 吊灯升降器正在降下大型吊灯以便维护" loading="lazy" width="235" height="373"><figcaption>将吊灯降下，站在地面进行维护。</figcaption></figure>
+<figure><img src="photos/hotel-ballroom-reel-tech-reference-02.jpg" alt="酒店宴会厅吊灯照明升降器安装案例" loading="lazy" width="1000" height="750"><figcaption>酒店与宴会厅安装案例。</figcaption></figure>
+<figure><img src="photos/hotel-ballroom-reel-tech-reference-03.jpg" alt="配有遥控照明升降系统的宴会厅吊灯" loading="lazy" width="1000" height="666"><figcaption>宴会厅吊灯。</figcaption></figure>
+<figure><img src="photos/hotel-ballroom-reel-tech-reference-01.jpg" alt="高天花板大厅中配有吊灯升降系统的大型吊灯" loading="lazy" width="580" height="385"><figcaption>高天花板大厅安装案例。</figcaption></figure>
+</div>
+<p class="intro" style="margin-top:18px">更多照片：<a href="photos-zh.html#hotel-ballroom">酒店与宴会厅安装案例</a> · <a href="faq-zh.html">照明升降器常见问题</a></p></section>
+
+<section><h2>Steve 报价所需信息</h2>
+<div class="quote"><ol>
+<li>项目详情</li><li>吊灯/灯具详情</li><li>下降高度（m）</li><li>总负载重量（kg，包含配件）</li><li>电源（V/Hz）</li><li>数量</li><li>项目地点（城市、国家）</li><li>其他信息，例如温度或控制面板连接</li>
+</ol></div>
+<div class="cta"><p>中国地区咨询请联系 Monica：<a href="mailto:postmaster@reeltech.co.kr">postmaster@reeltech.co.kr</a> · <a href="contact-zh.html">微信二维码（联系我们页面）</a> · <a href="https://forms.gle/hPtkjec8QPpPT4z69" target="_blank" rel="noopener">咨询表单</a></p><p>这是 Steve Lee 的个人页面，并非 REEL TECH 官方网站。</p></div>
+</section>
+</main>
+
+<footer>
+<p>Steve Lee · 海外销售经理 · REEL TECH CO., LTD. · <a href="mailto:steve@reeltech.co.kr">steve@reeltech.co.kr</a> · <a href="https://www.reeltech.co.kr/">www.reeltech.co.kr</a></p>
+<p>这是 Steve Lee 的个人页面，并非 REEL TECH 官方网站。</p>
+</footer>
+
+
+<!-- floating-contact:start -->
+<style>
+.fc-stack{position:fixed;right:14px;bottom:calc(14px + env(safe-area-inset-bottom));z-index:9999;display:flex;flex-direction:column;gap:8px;align-items:center}
+.fc-btn{width:44px;height:44px;border-radius:50%;display:flex;align-items:center;justify-content:center;text-decoration:none;box-shadow:0 4px 14px rgba(16,35,63,.25);border:1px solid rgba(16,35,63,.15);cursor:pointer;padding:0}
+.fc-btn svg{width:22px;height:22px;fill:currentColor;display:block}
+.fc-wa{background:#25d366;color:#fff}
+.fc-mail{background:#10233f;color:#fff}
+.fc-linkedin{background:#0a66c2;color:#fff}
+.fc-label{background:#10233f;color:#fff;font-size:12px;font-weight:700;line-height:1;padding:7px 10px;border-radius:999px;box-shadow:0 4px 14px rgba(16,35,63,.25);white-space:nowrap;position:relative}
+.fc-label::after{content:"";position:absolute;left:50%;bottom:-4px;width:8px;height:8px;background:#10233f;transform:translateX(-50%) rotate(45deg)}
+.fc-top{background:#fff;color:#10233f;opacity:0;pointer-events:none;transform:translateY(6px);transition:opacity .25s,transform .25s}
+.fc-top.fc-show{opacity:1;pointer-events:auto;transform:none}
+@media(max-width:640px){.fc-stack{right:10px;bottom:calc(10px + env(safe-area-inset-bottom))}.fc-btn{width:40px;height:40px}.fc-btn svg{width:20px;height:20px}}
+</style>
+<div class="fc-stack" aria-label="快捷联系">
+<div class="fc-label">联系我们</div>
+<a class="fc-btn fc-wa" href="https://wa.me/821040171117" target="_blank" rel="noopener" aria-label="通过 WhatsApp 聊天" title="WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.3z"/></svg></a>
+<a class="fc-btn fc-mail" href="mailto:steve@reeltech.co.kr" aria-label="发送邮件至 steve@reeltech.co.kr" title="steve@reeltech.co.kr"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5zm10 7.4L4.2 6h15.6L12 12.4zM4 8.1V18h16V8.1l-8 6.6-8-6.6z"/></svg></a>
+<a class="fc-btn fc-linkedin" href="https://www.linkedin.com/in/vitabin5/" target="_blank" rel="noopener" aria-label="Steve Lee 的 LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg></a>
+<button class="fc-btn fc-top" id="fcTop" type="button" aria-label="返回顶部" title="顶部"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5l7 7-1.4 1.4L13 8.8V20h-2V8.8l-4.6 4.6L5 12l7-7z"/></svg></button>
+</div>
+<script>
+(function(){var b=document.getElementById('fcTop');function t(){b.classList.toggle('fc-show',window.scrollY>400);}window.addEventListener('scroll',t,{passive:true});t();b.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});})();
+</script>
+<!-- floating-contact:end -->
+</body></html>
