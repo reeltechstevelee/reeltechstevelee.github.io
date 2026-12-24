@@ -13,6 +13,7 @@
 - [Home](https://reeltechstevelee.github.io/): Overview, applications, models from 1kg to 1,000kg, origin story and inquiry form.
 - [Chandelier Lifter](https://reeltechstevelee.github.io/chandelier-lifter.html): Lower large hotel, ballroom and mosque chandeliers to the floor for cleaning and lamp replacement without scaffolding; Super Heavy Duty PFI-100/200/300/500 and PFI-1000 project model, 4-wire suspension.
 - [High Bay Light Lifter](https://reeltechstevelee.github.io/high-bay-light-lifter.html): Lower factory, warehouse, logistics center and gym high-bay lights to the floor for maintenance without scaffolding; CSI-12, HSI-18, PDI-50, PFI-85 and heavier PFI options.
+- [CCTV Camera Lifter](https://reeltechstevelee.github.io/cctv-camera-lifter.html): Lower CCTV and PTZ cameras from poles and high positions to the ground for maintenance without ladders or bucket trucks; outdoor housing for Mini/Compact/Hook-up types, multi-contact direction and signal lines.
 - [FAQ](https://reeltechstevelee.github.io/faq.html): 20 frequently asked questions on choosing, safety, control, installation and quotation.
 - [Models](https://reeltechstevelee.github.io/#models): Representative models CSI-12, HSI-18, PDI-50, PFI-85, PFI-300, PFI-500.
 - [Articles](https://reeltechstevelee.github.io/articles.html): Articles on high-ceiling lighting maintenance; latest article shown in full.
@@ -26,4 +27,4 @@
 - [Contact](https://reeltechstevelee.github.io/contact.html): Email, WhatsApp and inquiry form.
 
 ## Languages
-English, Italian (https://reeltechstevelee.github.io/it.html), Spanish (https://reeltechstevelee.github.io/es.html), Arabic (https://reeltechstevelee.github.io/ar.html), Japanese (https://reeltechstevelee.github.io/ja.html), Chinese (https://reeltechstevelee.github.io/zh.html). Each main page type is available in all six languages; keyword landing pages such as Chandelier Lifter and High Bay Light Lifter are English first.
+English, Italian (https://reeltechstevelee.github.io/it.html), Spanish (https://reeltechstevelee.github.io/es.html), Arabic (https://reeltechstevelee.github.io/ar.html), Japanese (https://reeltechstevelee.github.io/ja.html), Chinese (https://reeltechstevelee.github.io/zh.html). Each main page type is available in all six languages; keyword landing pages such as Chandelier Lifter, High Bay Light Lifter and CCTV Camera Lifter are English first.
