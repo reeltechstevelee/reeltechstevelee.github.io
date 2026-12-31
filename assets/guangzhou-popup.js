@@ -44,7 +44,7 @@
     + '.rt-gz-back{position:fixed;inset:0;background:rgba(43,20,8,.66);backdrop-filter:blur(3px);z-index:99990;display:flex;align-items:center;justify-content:center;padding:16px;box-sizing:border-box}'
     + '.rt-gz-card{position:relative;background:#fffaf2;color:#3a2415;max-width:384px;width:100%;max-height:94vh;overflow-y:auto;border-radius:20px;box-shadow:0 28px 70px rgba(59,29,10,.5);font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",sans-serif;box-sizing:border-box;animation:rtgz .35s ease-out}'
     + '@keyframes rtgz{from{opacity:0;transform:translateY(14px) scale(.98)}to{opacity:1;transform:none}}'
-    + '.rt-gz-head{position:relative;overflow:hidden;background:linear-gradient(135deg,#2e1507 0%,#6b2d0e 55%,#a85418 100%);color:#fff;padding:18px 20px 16px}'
+    + '.rt-gz-head{cursor:pointer;position:relative;overflow:hidden;background:linear-gradient(135deg,#2e1507 0%,#6b2d0e 55%,#a85418 100%);color:#fff;padding:18px 20px 16px}'
     + '.rt-gz-head:before{content:"";position:absolute;right:-70px;top:-90px;width:230px;height:230px;border-radius:50%;background:radial-gradient(circle,rgba(255,196,64,.28),rgba(255,196,64,0) 68%)}'
     + '.rt-gz-head:after{content:"";position:absolute;left:-40px;bottom:-110px;width:200px;height:200px;border-radius:50%;border:1px solid rgba(255,255,255,.14)}'
     + '.rt-gz-top{position:relative;z-index:1;display:flex;justify-content:space-between;align-items:center;gap:12px;padding-right:46px}'
@@ -132,6 +132,10 @@
     document.addEventListener('keydown', onKey);
     back.addEventListener('click', function (e) { if (e.target === back) close(); });
     back.querySelector('.rt-gz-x').addEventListener('click', close);
+    back.querySelector('.rt-gz-head').addEventListener('click', function (e) {
+      if (e.target.closest('.rt-gz-x')) return;
+      window.location.href = base + '../guangzhou-2027' + (lang === 'en' ? '' : '-' + lang) + '.html';
+    });
     back.querySelector('#rt-gz-close').addEventListener('click', close);
     back.querySelector('#rt-gz-hide').addEventListener('click', function () {
       try { localStorage.setItem(KEY, String(Date.now() + 24 * 60 * 60 * 1000)); } catch (e) {}
