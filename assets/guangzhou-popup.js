@@ -41,45 +41,33 @@
   var rtl = lang === 'ar';
 
   var css = ''
-    + '.rt-gz-back{position:fixed;inset:0;background:rgba(43,20,8,.66);backdrop-filter:blur(3px);z-index:99990;display:flex;align-items:center;justify-content:center;padding:16px;box-sizing:border-box}'
-    + '.rt-gz-card{position:relative;background:#fffaf2;color:#3a2415;max-width:384px;width:100%;max-height:94vh;overflow-y:auto;border-radius:20px;box-shadow:0 28px 70px rgba(59,29,10,.5);font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",sans-serif;box-sizing:border-box;animation:rtgz .35s ease-out}'
+    + '.rt-gz-back{position:fixed;inset:0;background:rgba(43,20,8,.55);backdrop-filter:blur(3px);z-index:99990;display:flex;align-items:center;justify-content:center;padding:16px;box-sizing:border-box}'
+    + '.rt-gz-card{position:relative;background:#fff8ee;color:#26221e;max-width:580px;width:100%;max-height:94vh;overflow-y:auto;border:1px solid #e6d7c3;border-radius:18px;box-shadow:0 28px 70px rgba(59,29,10,.45);font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",sans-serif;box-sizing:border-box;padding:26px 28px 20px;animation:rtgz .35s ease-out}'
     + '@keyframes rtgz{from{opacity:0;transform:translateY(14px) scale(.98)}to{opacity:1;transform:none}}'
-    + '.rt-gz-head{cursor:pointer;position:relative;overflow:hidden;background:linear-gradient(135deg,#2e1507 0%,#6b2d0e 55%,#a85418 100%);color:#fff;padding:18px 20px 16px}'
-    + '.rt-gz-head:before{content:"";position:absolute;right:-70px;top:-90px;width:230px;height:230px;border-radius:50%;background:radial-gradient(circle,rgba(255,196,64,.28),rgba(255,196,64,0) 68%)}'
-    + '.rt-gz-head:after{content:"";position:absolute;left:-40px;bottom:-110px;width:200px;height:200px;border-radius:50%;border:1px solid rgba(255,255,255,.14)}'
-    + '.rt-gz-top{position:relative;z-index:1;display:flex;justify-content:space-between;align-items:center;gap:12px;padding-right:46px}'
-    + '.rt-gz-logo{font-weight:800;letter-spacing:.14em;font-size:15px;color:#fff!important}.rt-gz-logo b{color:#ffc440!important}'
-    + '.rt-gz-badge{font-size:9.5px;font-weight:700;letter-spacing:.14em;color:#f3d3ae!important;text-transform:uppercase;white-space:nowrap}'
-    + '.rt-gz-hero{position:relative;z-index:1;display:flex;align-items:center;gap:10px;margin-top:10px}'
-    + '.rt-gz-hero-text{flex:1;min-width:0}'
-    + '.rt-gz-card h2{margin:0!important;font-size:21px;line-height:1.18;font-weight:800;letter-spacing:-.01em;color:#fff!important}'
-    + '.rt-gz-sub{margin:7px 0 0!important;font-size:13.5px;line-height:1.45;color:#f7e3cb!important}'
-    + '.rt-gz-art{flex:0 0 96px;text-align:center;background:#fff;border-radius:14px;padding:6px 6px 4px;box-sizing:border-box;box-shadow:0 10px 24px rgba(0,0,0,.28)}'+'.rt-gz-art img{width:100%;height:82px;object-fit:contain;display:block;border-radius:10px}'+'.rt-gz-art small{display:block;font-size:10px;font-weight:800;letter-spacing:.12em;color:#6b2d0e!important;margin-top:3px}'
-    + '.rt-gz-when{position:relative;z-index:1;display:flex;gap:10px;margin-top:12px}'
-    + '.rt-gz-when>div{flex:1 1 0;min-width:0;box-sizing:border-box;background:rgba(255,244,226,.13);border:1px solid rgba(255,214,170,.4);border-radius:12px;padding:10px 12px}'
-    + '.rt-gz-when small{display:block;font-size:10px;font-weight:700;letter-spacing:.18em;color:#f0c493!important;text-transform:uppercase;margin-bottom:3px}'
-    + '.rt-gz-date{display:block;font-size:15.5px;font-weight:800;color:#fff!important;line-height:1.3;overflow-wrap:break-word}'
-    + '.rt-gz-place{display:block;font-size:15.5px;font-weight:800;color:#ffc440!important;line-height:1.3;overflow-wrap:break-word}'
-    + '.rt-gz-body{padding:12px 18px 12px}'
-    + '.rt-gz-line{margin:0 0 16px;font-size:14px;line-height:1.55;color:#3d526c;text-align:center}'
-    + '.rt-gz-qrs{display:flex;gap:12px}'
-    + '.rt-gz-qr{flex:1;text-align:center;border:1px solid #f0ddc4;border-radius:14px;padding:10px 8px 8px;background:#fff}'
-    + '.rt-gz-qr img{width:96px;height:96px;max-width:100%;object-fit:contain;display:block;margin:0 auto}'
-    + '.rt-gz-qr b{display:block;margin-top:8px;font-size:14px}'
-    + '.rt-gz-qr .rt-gz-wa-t{color:#128c4a}.rt-gz-qr .rt-gz-wc-t{color:#07a653}'
-    + '.rt-gz-qr small{display:block;margin-top:2px;font-size:11.5px;color:#71859c;line-height:1.4}'
-    + '.rt-gz-btns{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:10px}'
-    + '.rt-gz-btn{display:block;text-align:center;text-decoration:none;font-weight:700;font-size:13.5px;line-height:1.3;border-radius:11px;padding:12px 8px;cursor:pointer;border:0;font-family:inherit;box-sizing:border-box;transition:filter .15s}'
-    + '.rt-gz-btn:hover{filter:brightness(1.08)}'
-    + '.rt-gz-wa{background:#1faa55;color:#fff}.rt-gz-wc{background:#07c160;color:#fff}'
-    + '.rt-gz-mail{grid-column:1/-1;background:#6b2d0e;color:#fff}'
-    + '.rt-gz-btn small{display:block;font-weight:500;font-size:11.5px;opacity:.92;margin-top:2px}'
-    + '.rt-gz-copied{font-size:13px;color:#0a7a42;font-weight:700;min-height:17px;margin-top:8px;text-align:center}'
-    + '.rt-gz-foot{display:flex;justify-content:space-between;align-items:center;gap:10px;border-top:1px solid #f0ddc4;padding-top:10px}'
+    + '.rt-gz-save{font-size:12px;font-weight:800;letter-spacing:.18em;color:#c4622d;text-transform:uppercase}'
+    + '.rt-gz-main{display:flex;gap:18px;align-items:flex-start}'
+    + '.rt-gz-left{flex:1;min-width:0}'
+    + '.rt-gz-card h2{margin:8px 0 0!important;font-size:30px;line-height:1.15;font-weight:800;letter-spacing:-.01em;color:#26221e!important}'
+    + '.rt-gz-sub{margin:10px 0 0!important;font-size:15px;line-height:1.45;color:#6e645a!important}'
+    + '.rt-gz-when{margin-top:10px;font-size:15px;font-weight:700;color:#26221e}'
+    + '.rt-gz-art{flex:0 0 170px;background:#fff;border-radius:14px;padding:8px;box-sizing:border-box}'
+    + '.rt-gz-art img{width:100%;height:170px;object-fit:contain;display:block}'
+    + '.rt-gz-art small{display:block;text-align:center;font-size:10px;font-weight:800;letter-spacing:.12em;color:#c4622d;margin-top:4px}'
+    + '.rt-gz-cta{display:inline-block;margin-top:16px;background:#c4622d;color:#fff!important;text-decoration:none;font-weight:800;font-size:15px;border-radius:12px;padding:13px 22px;cursor:pointer}'
+    + '.rt-gz-qrs{display:flex;gap:26px;margin-top:20px}'
+    + '.rt-gz-qr{text-align:left}'
+    + '.rt-gz-qr img{width:92px;height:92px;object-fit:contain;display:block;background:#fff}'
+    + '.rt-gz-qr b{display:block;margin-top:6px;font-size:13.5px;color:#26221e}'
+    + '.rt-gz-qr small{display:block;font-size:11.5px;color:#6e645a}'
+    + '.rt-gz-btns{display:flex;gap:9px;margin-top:16px;flex-wrap:wrap}'
+    + '.rt-gz-btn{text-decoration:none;font-weight:700;font-size:13px;border-radius:10px;padding:10px 14px;cursor:pointer;border:0;font-family:inherit}'
+    + '.rt-gz-wa{background:#1faa55;color:#fff}.rt-gz-wc{background:#07c160;color:#fff}.rt-gz-mail{background:#26221e;color:#fff}'
+    + '.rt-gz-copied{font-size:13px;color:#0a7a42;font-weight:700;min-height:17px;margin-top:8px}'
+    + '.rt-gz-foot{display:flex;justify-content:space-between;align-items:center;gap:10px;border-top:1px solid #ead9c2;padding-top:10px;margin-top:6px}'
     + '.rt-gz-hide{background:none;border:0;color:#9a7a5c;font-size:13px;cursor:pointer;font-family:inherit;padding:4px}'
-    + '.rt-gz-hide:hover{color:#6b2d0e}'
-    + '.rt-gz-x{position:absolute;top:10px;' + (rtl ? 'left:12px' : 'right:12px') + ';z-index:2;background:rgba(255,255,255,.14);border:0;width:40px;height:40px;border-radius:50%;font-size:19px;line-height:1;color:#fff;cursor:pointer}'
-    + '@media(max-width:420px){.rt-gz-head{padding:20px 20px 18px}.rt-gz-body{padding:16px 20px 14px}.rt-gz-card h2{font-size:22px}.rt-gz-art{flex-basis:92px}.rt-gz-art img{height:80px}.rt-gz-date,.rt-gz-place{font-size:13.5px}.rt-gz-qr img{width:92px;height:92px}.rt-gz-btn{padding:15px 8px;font-size:14.5px}}';
+    + '.rt-gz-x{position:absolute;top:12px;' + (rtl ? 'left:14px' : 'right:14px') + ';z-index:2;background:none;border:0;width:38px;height:38px;font-size:26px;line-height:1;color:#6e645a;cursor:pointer}'
+    + '@media(max-width:560px){.rt-gz-card{padding:22px 20px 16px}.rt-gz-main{flex-direction:column}.rt-gz-art{flex-basis:auto;width:180px}.rt-gz-card h2{font-size:26px}}';
+
 
   function show() {
     var style = document.createElement('style');
@@ -92,50 +80,33 @@
     back.innerHTML =
       '<div class="rt-gz-card" role="dialog" aria-modal="true" aria-label="' + t.title + '">' +
         '<button type="button" class="rt-gz-x" aria-label="' + t.close + '">&times;</button>' +
-        '<div class="rt-gz-head">' +
-          '<div class="rt-gz-top"><span class="rt-gz-logo">REEL<b>TECH</b></span>' +
-          '<span class="rt-gz-badge">Guangzhou · 2027</span></div>' +
-          '<div class="rt-gz-hero"><div class="rt-gz-hero-text">' +
-            '<h2>' + t.title + '</h2><p class="rt-gz-sub">' + t.sub + '</p></div>' +
-            '<div class="rt-gz-art"><img src="' + base + '../models/pfi-300-v2.jpg" alt="REEL TECH PFI-300 lighting lifter"><small>PFI-300</small></div>' +
-          '</div>' +
-          '<div class="rt-gz-when">' +
-            '<div><small>Date</small><span class="rt-gz-date">' + t.date + '</span></div>' +
-            '<div><small>Booth</small><span class="rt-gz-place">' + (t.booth || t.place) + '</span></div>' +
-          '</div>' +
+        '<div class="rt-gz-save">Save the date</div>' +
+        '<div class="rt-gz-main"><div class="rt-gz-left">' +
+          '<h2>' + t.sub + '</h2>' +
+          '<div class="rt-gz-when">' + t.date + ' · ' + (t.booth || t.place) + '</div>' +
+          '<p class="rt-gz-sub">' + t.line + '</p>' +
+          '<a class="rt-gz-cta" href="' + base + '../guangzhou-2027' + (lang === 'en' ? '' : '-' + lang) + '.html">' + t.meet + ' &gt;</a>' +
         '</div>' +
-        '<div class="rt-gz-body">' +
+        '<div class="rt-gz-art"><img src="' + base + '../models/pfi-300-v2.jpg" alt="REEL TECH PFI-300 lighting lifter"><small>PFI-300</small></div></div>' +
         '<div class="rt-gz-qrs">' +
-          '<div class="rt-gz-qr"><img src="' + base + 'WhatsApp_QR_Steve_Lee.png" alt="WhatsApp QR — Steve Lee">' +
-            '<b class="rt-gz-wa-t">WhatsApp</b><small>Steve Lee · English / Global<br>+82 10-4017-1117 · ' + t.scan + '</small></div>' +
-          '<div class="rt-gz-qr"><img src="' + base + 'monica-wechat-qr.jpg" alt="WeChat QR — Monica">' +
-            '<b class="rt-gz-wc-t">WeChat</b><small>Monica · 中文咨询<br>REELTECH-Monica · ' + t.scan + '</small></div>' +
+          '<div class="rt-gz-qr"><img width="92" height="92" loading="eager" decoding="async" src="' + base + 'WhatsApp_QR_Steve_Lee.png" alt="WhatsApp QR — Steve Lee"><b>WhatsApp · Steve</b><small>+82 10-4017-1117</small></div>' +
+          '<div class="rt-gz-qr"><img width="92" height="92" loading="eager" decoding="async" src="' + base + 'monica-wechat-qr.jpg" alt="WeChat QR — Monica"><b>WeChat · Monica</b><small>REELTECH-Monica</small></div>' +
         '</div>' +
         '<div class="rt-gz-btns">' +
-          '<a class="rt-gz-btn rt-gz-wa" href="https://wa.me/821040171117?text=' +
-            encodeURIComponent('Hello Steve, I will visit REEL TECH at Guangzhou Lighting Exhibition 2027 (Hall 2.1, Booth A56).') +
-            '" target="_blank" rel="noopener">WhatsApp · ' + t.meet + '<small>+82 10-4017-1117</small></a>' +
-          '<button type="button" class="rt-gz-btn rt-gz-wc" id="rt-gz-wechat">WeChat · Monica<small>REELTECH-Monica</small></button>' +
-          '<a class="rt-gz-btn rt-gz-mail" href="mailto:steve@reeltech.co.kr?subject=' +
-            encodeURIComponent('Guangzhou Lighting Exhibition 2027 — Booth A56 meeting') +
-            '">Email · Steve Lee<small>steve@reeltech.co.kr</small></a>' +
+          '<a class="rt-gz-btn rt-gz-wa" href="https://wa.me/821040171117?text=' + encodeURIComponent('Hello Steve, I will visit REEL TECH at Guangzhou Lighting Exhibition 2027 (Hall 2.1, Booth A56).') + '" target="_blank" rel="noopener">WhatsApp</a>' +
+          '<button type="button" class="rt-gz-btn rt-gz-wc" id="rt-gz-wechat">WeChat</button>' +
+          '<a class="rt-gz-btn rt-gz-mail" href="mailto:steve@reeltech.co.kr?subject=' + encodeURIComponent('Guangzhou Lighting Exhibition 2027 — Booth A56 meeting') + '">Email · Steve Lee</a>' +
         '</div>' +
         '<div class="rt-gz-copied" id="rt-gz-copied" aria-live="polite"></div>' +
         '<div class="rt-gz-foot"><button type="button" class="rt-gz-hide" id="rt-gz-hide">' + t.hide + '</button>' +
         '<button type="button" class="rt-gz-hide" id="rt-gz-close">' + t.close + '</button></div>' +
-        '</div>' +
       '</div>';
-    document.body.appendChild(back);
 
     function close() { back.remove(); document.removeEventListener('keydown', onKey); }
     function onKey(e) { if (e.key === 'Escape') close(); }
     document.addEventListener('keydown', onKey);
     back.addEventListener('click', function (e) { if (e.target === back) close(); });
     back.querySelector('.rt-gz-x').addEventListener('click', close);
-    back.querySelector('.rt-gz-head').addEventListener('click', function (e) {
-      if (e.target.closest('.rt-gz-x')) return;
-      window.location.href = base + '../guangzhou-2027' + (lang === 'en' ? '' : '-' + lang) + '.html';
-    });
     back.querySelector('#rt-gz-close').addEventListener('click', close);
     back.querySelector('#rt-gz-hide').addEventListener('click', function () {
       try { localStorage.setItem(KEY, String(Date.now() + 24 * 60 * 60 * 1000)); } catch (e) {}
