@@ -48,18 +48,18 @@
     + '.rt-gz-head:before{content:"";position:absolute;right:-70px;top:-90px;width:230px;height:230px;border-radius:50%;background:radial-gradient(circle,rgba(255,196,64,.28),rgba(255,196,64,0) 68%)}'
     + '.rt-gz-head:after{content:"";position:absolute;left:-40px;bottom:-110px;width:200px;height:200px;border-radius:50%;border:1px solid rgba(255,255,255,.14)}'
     + '.rt-gz-top{position:relative;z-index:1;display:flex;justify-content:space-between;align-items:center;gap:12px;padding-right:38px}'
-    + '.rt-gz-logo{font-weight:800;letter-spacing:.14em;font-size:15px}.rt-gz-logo b{color:#ffc440}'
-    + '.rt-gz-badge{font-size:10.5px;font-weight:700;letter-spacing:.22em;color:#bcd7f2;text-transform:uppercase}'
-    + '.rt-gz-hero{position:relative;z-index:1;display:flex;align-items:center;gap:14px;margin-top:14px}'
+    + '.rt-gz-logo{font-weight:800;letter-spacing:.14em;font-size:15px;color:#fff!important}.rt-gz-logo b{color:#ffc440!important}'
+    + '.rt-gz-badge{font-size:10.5px;font-weight:700;letter-spacing:.22em;color:#bcd7f2!important;text-transform:uppercase;white-space:nowrap}'
+    + '.rt-gz-hero{position:relative;z-index:1;display:flex;align-items:center;gap:10px;margin-top:14px}'
     + '.rt-gz-hero-text{flex:1;min-width:0}'
-    + '.rt-gz-card h2{margin:0;font-size:26px;line-height:1.18;font-weight:800;letter-spacing:-.01em}'
-    + '.rt-gz-sub{margin:7px 0 0;font-size:13.5px;line-height:1.45;color:#c9def3}'
-    + '.rt-gz-art{flex:0 0 92px}'
+    + '.rt-gz-card h2{margin:0!important;font-size:25px;line-height:1.18;font-weight:800;letter-spacing:-.01em;color:#fff!important}'
+    + '.rt-gz-sub{margin:7px 0 0!important;font-size:13.5px;line-height:1.45;color:#c9def3!important}'
+    + '.rt-gz-art{flex:0 0 76px;width:76px;height:auto}'
     + '.rt-gz-when{position:relative;z-index:1;display:flex;gap:10px;margin-top:18px}'
-    + '.rt-gz-when>div{flex:1;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:12px;padding:10px 12px}'
-    + '.rt-gz-when small{display:block;font-size:10px;font-weight:700;letter-spacing:.18em;color:#9fc3e8;text-transform:uppercase;margin-bottom:3px}'
-    + '.rt-gz-date{font-size:16.5px;font-weight:800;white-space:nowrap}'
-    + '.rt-gz-place{font-size:16.5px;font-weight:800;color:#ffc440;white-space:nowrap}'
+    + '.rt-gz-when>div{flex:1 1 0;min-width:0;box-sizing:border-box;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:12px;padding:10px 12px}'
+    + '.rt-gz-when small{display:block;font-size:10px;font-weight:700;letter-spacing:.18em;color:#9fc3e8!important;text-transform:uppercase;margin-bottom:3px}'
+    + '.rt-gz-date{display:block;font-size:15.5px;font-weight:800;color:#fff!important;line-height:1.3;overflow-wrap:break-word}'
+    + '.rt-gz-place{display:block;font-size:15.5px;font-weight:800;color:#ffc440!important;line-height:1.3;overflow-wrap:break-word}'
     + '.rt-gz-body{padding:18px 28px 16px}'
     + '.rt-gz-line{margin:0 0 16px;font-size:14px;line-height:1.55;color:#3d526c;text-align:center}'
     + '.rt-gz-qrs{display:flex;gap:12px}'
@@ -79,7 +79,7 @@
     + '.rt-gz-hide{background:none;border:0;color:#71859c;font-size:13px;cursor:pointer;font-family:inherit;padding:4px}'
     + '.rt-gz-hide:hover{color:#0a3d6e}'
     + '.rt-gz-x{position:absolute;top:10px;' + (rtl ? 'left:12px' : 'right:12px') + ';z-index:2;background:rgba(255,255,255,.14);border:0;width:40px;height:40px;border-radius:50%;font-size:19px;line-height:1;color:#fff;cursor:pointer}'
-    + '@media(max-width:420px){.rt-gz-head{padding:20px 20px 18px}.rt-gz-body{padding:16px 20px 14px}.rt-gz-card h2{font-size:22px}.rt-gz-art{flex-basis:72px}.rt-gz-date,.rt-gz-place{font-size:14.5px}.rt-gz-qr img{width:92px;height:92px}.rt-gz-btn{padding:15px 8px;font-size:14.5px}}';
+    + '@media(max-width:420px){.rt-gz-head{padding:20px 20px 18px}.rt-gz-body{padding:16px 20px 14px}.rt-gz-card h2{font-size:22px}.rt-gz-art{flex-basis:72px}.rt-gz-date,.rt-gz-place{font-size:13.5px}.rt-gz-qr img{width:92px;height:92px}.rt-gz-btn{padding:15px 8px;font-size:14.5px}}';
 
   function show() {
     var style = document.createElement('style');
@@ -105,7 +105,7 @@
           '<path d="M32 66a14 10 0 0 1 28 0z" fill="rgba(255,255,255,.16)" stroke="#fff" stroke-width="1.8"/>' +
           '<polygon points="34,68 58,68 72,102 20,102" fill="rgba(255,196,64,.18)"/>' +
           '<line x1="46" y1="72" x2="46" y2="96" stroke="rgba(255,196,64,.65)" stroke-width="1.4" stroke-dasharray="3 4"/>' +
-          '<circle cx="46" cy="100" r="2.4" fill="#ffc440"/></svg>' + +
+          '<circle cx="46" cy="100" r="2.4" fill="#ffc440"/></svg>' +
           '</div>' +
           '<div class="rt-gz-when">' +
             '<div><small>Date</small><span class="rt-gz-date">' + t.date + '</span></div>' +
