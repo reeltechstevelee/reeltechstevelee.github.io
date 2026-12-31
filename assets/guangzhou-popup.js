@@ -78,8 +78,8 @@
     + '.rt-gz-foot{display:flex;justify-content:space-between;align-items:center;gap:10px;border-top:1px solid #e6eef6;padding-top:10px}'
     + '.rt-gz-hide{background:none;border:0;color:#71859c;font-size:13px;cursor:pointer;font-family:inherit;padding:4px}'
     + '.rt-gz-hide:hover{color:#0a3d6e}'
-    + '.rt-gz-x{position:absolute;top:10px;' + (rtl ? 'left:12px' : 'right:12px') + ';z-index:2;background:rgba(255,255,255,.14);border:0;width:32px;height:32px;border-radius:50%;font-size:19px;line-height:1;color:#fff;cursor:pointer}'
-    + '@media(max-width:420px){.rt-gz-head{padding:20px 20px 18px}.rt-gz-body{padding:16px 20px 14px}.rt-gz-card h2{font-size:22px}.rt-gz-art{flex-basis:72px}.rt-gz-date,.rt-gz-place{font-size:14.5px}.rt-gz-qr img{width:112px;height:112px}}';
+    + '.rt-gz-x{position:absolute;top:10px;' + (rtl ? 'left:12px' : 'right:12px') + ';z-index:2;background:rgba(255,255,255,.14);border:0;width:40px;height:40px;border-radius:50%;font-size:19px;line-height:1;color:#fff;cursor:pointer}'
+    + '@media(max-width:420px){.rt-gz-head{padding:20px 20px 18px}.rt-gz-body{padding:16px 20px 14px}.rt-gz-card h2{font-size:22px}.rt-gz-art{flex-basis:72px}.rt-gz-date,.rt-gz-place{font-size:14.5px}.rt-gz-qr img{width:92px;height:92px}.rt-gz-btn{padding:15px 8px;font-size:14.5px}}';
 
   function show() {
     var style = document.createElement('style');
@@ -116,9 +116,9 @@
         '<p class="rt-gz-line">' + t.line + '</p>' +
         '<div class="rt-gz-qrs">' +
           '<div class="rt-gz-qr"><img src="' + base + 'WhatsApp_QR_Steve_Lee.png" alt="WhatsApp QR — Steve Lee">' +
-            '<b class="rt-gz-wa-t">WhatsApp</b><small>Steve Lee · +82 10-4017-1117<br>' + t.scan + '</small></div>' +
+            '<b class="rt-gz-wa-t">WhatsApp</b><small>Steve Lee · English / Global<br>+82 10-4017-1117 · ' + t.scan + '</small></div>' +
           '<div class="rt-gz-qr"><img src="' + base + 'monica-wechat-qr.jpg" alt="WeChat QR — Monica">' +
-            '<b class="rt-gz-wc-t">WeChat</b><small>Monica · REELTECH-Monica<br>' + t.scan + '</small></div>' +
+            '<b class="rt-gz-wc-t">WeChat</b><small>Monica · 中文咨询<br>REELTECH-Monica · ' + t.scan + '</small></div>' +
         '</div>' +
         '<div class="rt-gz-btns">' +
           '<a class="rt-gz-btn rt-gz-wa" href="https://wa.me/821040171117?text=' +
@@ -157,8 +157,8 @@
   }
 
   if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', function () { setTimeout(show, 700); });
+    document.addEventListener('DOMContentLoaded', function () { setTimeout(show, 1200); });
   } else {
-    setTimeout(show, 700);
+    setTimeout(show, 1200);
   }
 })();
